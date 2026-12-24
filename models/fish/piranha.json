@@ -9,7 +9,7 @@
       "by": "WanderDelve's creature builder"
     }
   ],
-  "height": 1.8288000226020813,
+  "height": 0.4572000056505203,
   "colorations": [
     "red-bellied",
     "black"
@@ -35,7 +35,7 @@
       "bust": 0.0,
       "rear": 0.3
     },
-    "scale": 0.6,
+    "scale": 0.15,
     "scaleMoves": [
       0.0,
       0.0,
@@ -2333,11 +2333,11 @@
         "breath": null
       },
       "Swim_Loop": {
-        "speed": 2.43840003,
+        "speed": 8.0,
         "breath": null
       },
       "Swim_Fast_Loop": {
-        "speed": 6.096000075,
+        "speed": 20.0,
         "breath": null
       },
       "Bite": {

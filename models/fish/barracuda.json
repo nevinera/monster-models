@@ -2333,11 +2333,11 @@
         "breath": null
       },
       "Swim_Loop": {
-        "speed": 2.43840003,
+        "speed": 8.0,
         "breath": null
       },
       "Swim_Fast_Loop": {
-        "speed": 6.096000075,
+        "speed": 20.0,
         "breath": null
       },
       "Bite": {

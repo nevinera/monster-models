@@ -9,7 +9,7 @@
       "by": "WanderDelve's creature builder"
     }
   ],
-  "height": 1.8288000226020813,
+  "height": 0.838343340702522,
   "colorations": [
     "green",
     "toad",
@@ -37,7 +37,7 @@
       "bust": 0.0,
       "rear": 0.3
     },
-    "scale": 5.104581673306773,
+    "scale": 2.34,
     "scaleMoves": [
       0.0,
       0.0,
@@ -4569,11 +4569,11 @@
         "breath": null
       },
       "Walk_Loop": {
-        "speed": 0.737616009,
+        "speed": 2.4200000000000004,
         "breath": null
       },
       "Run_Fwd_Loop": {
-        "speed": 2.346960029,
+        "speed": 7.700000000000001,
         "breath": null
       },
       "Bite": {

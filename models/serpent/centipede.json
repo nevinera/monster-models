@@ -9,7 +9,7 @@
       "by": "WanderDelve's creature builder"
     }
   ],
-  "height": 1.8288000226020813,
+  "height": 0.5196840064227582,
   "colorations": [
     "giant red",
     "tiger",
@@ -36,7 +36,7 @@
       "bust": 0.0,
       "rear": 0.3
     },
-    "scale": 3.8709677419354835,
+    "scale": 1.1,
     "scaleMoves": [
       0.0,
       0.0,
@@ -7194,11 +7194,11 @@
         "breath": null
       },
       "Walk_Loop": {
-        "speed": 0.80962501,
+        "speed": 2.65625,
         "breath": null
       },
       "Run_Fwd_Loop": {
-        "speed": 2.105025026,
+        "speed": 6.90625,
         "breath": null
       },
       "Strike": {

@@ -9,7 +9,7 @@
       "by": "WanderDelve's creature builder"
     }
   ],
-  "height": 1.8288000226020813,
+  "height": 6.417625039315225,
   "colorations": [
     "sand",
     "red sand"
@@ -35,7 +35,7 @@
       "bust": 0.0,
       "rear": 0.3
     },
-    "scale": 0.5300353356890459,
+    "scale": 1.86,
     "scaleMoves": [
       0.0,
       0.0,
@@ -3593,11 +3593,11 @@
         "breath": null
       },
       "Walk_Loop": {
-        "speed": 2.286000028,
+        "speed": 7.499999999999999,
         "breath": null
       },
       "Run_Fwd_Loop": {
-        "speed": 5.943600073,
+        "speed": 19.499999999999996,
         "breath": null
       },
       "Strike": {

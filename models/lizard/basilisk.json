@@ -9,7 +9,7 @@
       "by": "WanderDelve's creature builder"
     }
   ],
-  "height": 1.8288000226020813,
+  "height": 0.6392392059491175,
   "colorations": [
     "green",
     "violet"
@@ -35,7 +35,7 @@
       "bust": 0.0,
       "rear": 0.3
     },
-    "scale": 3.86221622130813,
+    "scale": 1.35,
     "scaleMoves": [
       0.0,
       0.0,
@@ -5287,11 +5287,11 @@
         "breath": null
       },
       "Walk_Loop": {
-        "speed": 0.356839029,
+        "speed": 1.1707317073170733,
         "breath": null
       },
       "Run_Fwd_Loop": {
-        "speed": 1.427356115,
+        "speed": 4.682926829268293,
         "breath": null
       },
       "Bite": {

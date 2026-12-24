@@ -9,7 +9,7 @@
       "by": "WanderDelve's creature builder"
     }
   ],
-  "height": 1.8288000226020813,
+  "height": 1.223695545599454,
   "colorations": [
     "emperor"
   ],
@@ -34,7 +34,7 @@
       "bust": 0.0,
       "rear": 0.3
     },
-    "scale": 1.8830566449024841,
+    "scale": 1.26,
     "scaleMoves": [
       0.0,
       0.0,
@@ -3772,11 +3772,11 @@
         "breath": null
       },
       "Walk_Loop": {
-        "speed": 0.243840003,
+        "speed": 0.8,
         "breath": null
       },
       "Run_Fwd_Loop": {
-        "speed": 0.762000009,
+        "speed": 2.5,
         "breath": null
       },
       "Peck": {

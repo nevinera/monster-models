@@ -9,7 +9,7 @@
       "by": "WanderDelve's creature builder"
     }
   ],
-  "height": 1.8288000226020813,
+  "height": 0.990600012242794,
   "colorations": [
     "green",
     "blue",
@@ -39,7 +39,7 @@
       "bust": 0.0,
       "rear": 0.3
     },
-    "scale": 6.0,
+    "scale": 3.25,
     "scaleMoves": [
       0.0,
       0.0,
@@ -895,11 +895,11 @@
         "breath": null
       },
       "Walk_Loop": {
-        "speed": 0.426720005,
+        "speed": 1.4,
         "breath": null
       },
       "Run_Fwd_Loop": {
-        "speed": 1.066800013,
+        "speed": 3.5,
         "breath": null
       },
       "Engulf": {

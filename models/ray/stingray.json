@@ -9,7 +9,7 @@
       "by": "WanderDelve's creature builder"
     }
   ],
-  "height": 1.8288000226020813,
+  "height": 1.975104024410248,
   "colorations": [
     "brown",
     "spotted"
@@ -35,7 +35,7 @@
       "bust": 0.0,
       "rear": 0.3
     },
-    "scale": 1.0,
+    "scale": 1.08,
     "scaleMoves": [
       0.0,
       0.0,
@@ -2333,11 +2333,11 @@
         "breath": null
       },
       "Swim_Loop": {
-        "speed": 1.828800023,
+        "speed": 6.0,
         "breath": null
       },
       "Swim_Fast_Loop": {
-        "speed": 4.267200053,
+        "speed": 14.0,
         "breath": null
       },
       "Sting": {
