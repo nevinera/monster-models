@@ -7,6 +7,8 @@ A tool that doesn't know them still shows the model correctly in its first color
 ## Units and rest pose
 
 - Meters, +y up, the creature facing +z.
+- Each creature is at its size in WanderDelve, before the game draws small ones bigger so they
+  read from afar. Its `height` is in the `.json`.
 - Bone `i` is node `i`, and the skin lists the bones in node order. Bones keep the game's names.
 - Bones rest unturned, each at its place against its parent's. A creature with wings rests with
   them spread straight out. Its idle clip stands it as it's meant to look.
@@ -61,7 +63,7 @@ Each model carries its own clips as glTF animations, sampled 30 times a second.
   "file": "wolf.glb",
   "license": "CC0-1.0",
   "credits": [{"what": "shape, paint and clips", "by": "WanderDelve's creature builder"}],
-  "height": 1.83,
+  "height": 0.84,
   "colorations": ["grey", "timber", "arctic", "black"],
   "game": {}
 }
@@ -69,5 +71,6 @@ Each model carries its own clips as glTF animations, sampled 30 times a second.
 
 - `height` is in meters.
 - `game` holds what WanderDelve needs besides: each slider's plain setting, how sliders move
-  the bones (`joints`, in meters), the body's own size (`scale`) and how sliders change it,
-  how its frame is painted, its options, and each clip's ground speed (meters a second).
+  the bones (`joints`, in meters), the size of the body's frame (`scale`, feet to a unit of
+  it) and how sliders change it, how its frame is painted, its options, and each clip's ground
+  speed (`speed`, in units of the frame a second: times `scale` it's feet a second).

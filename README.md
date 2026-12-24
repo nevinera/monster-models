@@ -6,7 +6,8 @@ they're made from.
 
 - 67 creatures in 16 families, low-poly and flat-shaded, each rigged with its own clips.
 - Each comes in several colorations, as glTF material variants.
-- Units are meters, +y up, facing +z.
+- Units are meters, +y up, facing +z, each creature at its size in the game: a 0.15 m
+  squirrel, a 0.84 m wolf, a 4.4 m dragon.
 - All of it is CC0: no rights reserved. See [LICENSE](LICENSE) and [CREDITS.md](CREDITS.md).
 
 ## Looking at them
