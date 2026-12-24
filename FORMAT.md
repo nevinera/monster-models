@@ -1,0 +1,73 @@
+# How the models are laid out
+
+Every model is a binary glTF 2.0 file (`.glb`) that follows the spec, so any glTF tool reads it.
+A few conventions on top of the spec carry what a game needs to repaint and reshape a creature.
+A tool that doesn't know them still shows the model correctly in its first coloration.
+
+## Units and rest pose
+
+- Meters, +y up, the creature facing +z.
+- Bone `i` is node `i`, and the skin lists the bones in node order. Bones keep the game's names.
+- Bones rest unturned, each at its place against its parent's. A creature with wings rests with
+  them spread straight out. Its idle clip stands it as it's meant to look.
+
+## Paint
+
+- **A material per area.** An area is a part of the coloring, such as `coat`, `belly`, `eyes`
+  or `scales`. A material's extras hold its `area` and its brightest `tone` on the model.
+- **Tones in the vertex colors.** `COLOR_0` is a grey: each corner's tone as a share of its
+  material's tone, in linear light. A face's color is its material's color times that grey.
+- **The `fixed` material** is white. Faces built in a color of their own use it, with their
+  color in `COLOR_0`.
+- A material's extras can also hold:
+  - `marks`: spots, stripes or bars the body draws itself, each with its `style`, `area`,
+    `tone`, `scale`, `a`, `b` and `seed`.
+  - `only`: `true` where those marks replace the coloration's own.
+  - `plain`: an area to paint the faces in instead, when the coloration patches that area.
+  - `lift`: what a near-black iris becomes, `brown` or `yellow`, so the pupil shows.
+  - `tint`: shares of the area's color, for faces colored that way rather than by tone. Their
+    `COLOR_0` holds the shares instead of a grey.
+
+## Colorations
+
+- Each coloration is a variant in `KHR_materials_variants`. The first is the materials' own.
+- A variant's extras hold the coloration's record and its pattern's `rules`: the colors,
+  tones and marks of each area. A game that draws marks reads them from here.
+
+## Serpents
+
+A serpent's corners also carry where each would sit with the body laid out straight along its
+spine, so its rings and bands follow the body:
+
+- `TEXCOORD_0` is across and along the spine, in meters.
+- `TEXCOORD_1` is up from it, in meters, and 0.
+
+## Shapes and options
+
+- Sliders are morph targets named `<slider>_lo` and `<slider>_hi`: the move from the middle
+  setting to 0 and to 1. Each mesh names its targets in its extras under `targetNames`.
+- An option is a mesh named `<part>|<key>=<value>`, left out of the scene.
+
+## Clips
+
+Each model carries its own clips as glTF animations, sampled 30 times a second.
+
+## The `.json` beside each model
+
+```json
+{
+  "name": "wolf",
+  "family": "canine",
+  "file": "wolf.glb",
+  "license": "CC0-1.0",
+  "credits": [{"what": "shape, paint and clips", "by": "WanderDelve's creature builder"}],
+  "height": 1.83,
+  "colorations": ["grey", "timber", "arctic", "black"],
+  "game": {}
+}
+```
+
+- `height` is in meters.
+- `game` holds what WanderDelve needs besides: each slider's plain setting, how sliders move
+  the bones (`joints`, in meters), the body's own size (`scale`) and how sliders change it,
+  how its frame is painted, its options, and each clip's ground speed (meters a second).

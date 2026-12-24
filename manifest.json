@@ -1,0 +1,762 @@
+{
+  "license": "CC0-1.0",
+  "units": "meters",
+  "models": [
+    {
+      "name": "ant",
+      "family": "crawler",
+      "model": "models/crawler/ant.glb",
+      "meta": "models/crawler/ant.json",
+      "colorations": [
+        "fire",
+        "black",
+        "brown"
+      ]
+    },
+    {
+      "name": "barracuda",
+      "family": "fish",
+      "model": "models/fish/barracuda.glb",
+      "meta": "models/fish/barracuda.json",
+      "colorations": [
+        "silver",
+        "yellowfin"
+      ]
+    },
+    {
+      "name": "basilisk",
+      "family": "lizard",
+      "model": "models/lizard/basilisk.glb",
+      "meta": "models/lizard/basilisk.json",
+      "colorations": [
+        "green",
+        "violet"
+      ]
+    },
+    {
+      "name": "bat",
+      "family": "bat",
+      "model": "models/bat/bat.glb",
+      "meta": "models/bat/bat.json",
+      "colorations": [
+        "brown",
+        "black",
+        "grey",
+        "albino"
+      ]
+    },
+    {
+      "name": "bear",
+      "family": "ursine",
+      "model": "models/ursine/bear.glb",
+      "meta": "models/ursine/bear.json",
+      "colorations": [
+        "brown",
+        "black",
+        "grizzly",
+        "polar"
+      ]
+    },
+    {
+      "name": "beetle",
+      "family": "crawler",
+      "model": "models/crawler/beetle.glb",
+      "meta": "models/crawler/beetle.json",
+      "colorations": [
+        "black",
+        "scarab",
+        "bronze",
+        "ladybird"
+      ]
+    },
+    {
+      "name": "boar",
+      "family": "hoofed",
+      "model": "models/hoofed/boar.glb",
+      "meta": "models/hoofed/boar.json",
+      "colorations": [
+        "wild",
+        "black",
+        "red"
+      ]
+    },
+    {
+      "name": "centipede",
+      "family": "serpent",
+      "model": "models/serpent/centipede.glb",
+      "meta": "models/serpent/centipede.json",
+      "colorations": [
+        "giant red",
+        "tiger",
+        "black"
+      ]
+    },
+    {
+      "name": "chicken",
+      "family": "bird",
+      "model": "models/bird/chicken.glb",
+      "meta": "models/bird/chicken.json",
+      "colorations": [
+        "white",
+        "red",
+        "black",
+        "speckled"
+      ]
+    },
+    {
+      "name": "chimera",
+      "family": "feline",
+      "model": "models/feline/chimera.glb",
+      "meta": "models/feline/chimera.json",
+      "colorations": [
+        "tawny",
+        "dark-maned"
+      ]
+    },
+    {
+      "name": "coalhound",
+      "family": "canine",
+      "model": "models/canine/coalhound.glb",
+      "meta": "models/canine/coalhound.json",
+      "colorations": [
+        "cinder",
+        "soot",
+        "smolder"
+      ]
+    },
+    {
+      "name": "coatl",
+      "family": "serpent",
+      "model": "models/serpent/coatl.glb",
+      "meta": "models/serpent/coatl.json",
+      "colorations": [
+        "jade",
+        "sky",
+        "sun"
+      ]
+    },
+    {
+      "name": "cobra",
+      "family": "serpent",
+      "model": "models/serpent/cobra.glb",
+      "meta": "models/serpent/cobra.json",
+      "colorations": [
+        "desert",
+        "black",
+        "king"
+      ]
+    },
+    {
+      "name": "cow",
+      "family": "hoofed",
+      "model": "models/hoofed/cow.glb",
+      "meta": "models/hoofed/cow.json",
+      "colorations": [
+        "piebald",
+        "brown",
+        "black",
+        "red and white"
+      ]
+    },
+    {
+      "name": "crab",
+      "family": "crawler",
+      "model": "models/crawler/crab.glb",
+      "meta": "models/crawler/crab.json",
+      "colorations": [
+        "red",
+        "blue",
+        "sand"
+      ]
+    },
+    {
+      "name": "crocodile",
+      "family": "lizard",
+      "model": "models/lizard/crocodile.glb",
+      "meta": "models/lizard/crocodile.json",
+      "colorations": [
+        "river",
+        "swamp"
+      ]
+    },
+    {
+      "name": "crow",
+      "family": "bird",
+      "model": "models/bird/crow.glb",
+      "meta": "models/bird/crow.json",
+      "colorations": [
+        "black",
+        "hooded"
+      ]
+    },
+    {
+      "name": "deer",
+      "family": "hoofed",
+      "model": "models/hoofed/deer.glb",
+      "meta": "models/hoofed/deer.json",
+      "colorations": [
+        "red",
+        "fallow",
+        "white"
+      ]
+    },
+    {
+      "name": "deshaug",
+      "family": "canine",
+      "model": "models/canine/deshaug.glb",
+      "meta": "models/canine/deshaug.json",
+      "colorations": [
+        "rust",
+        "scorched",
+        "ash"
+      ]
+    },
+    {
+      "name": "dragon",
+      "family": "dragon",
+      "model": "models/dragon/dragon.glb",
+      "meta": "models/dragon/dragon.json",
+      "colorations": [
+        "red",
+        "black",
+        "green",
+        "blue",
+        "white",
+        "gold",
+        "bronze",
+        "copper",
+        "silver",
+        "twilight"
+      ]
+    },
+    {
+      "name": "duneshk",
+      "family": "serpent",
+      "model": "models/serpent/duneshk.glb",
+      "meta": "models/serpent/duneshk.json",
+      "colorations": [
+        "sand",
+        "red sand"
+      ]
+    },
+    {
+      "name": "eagle",
+      "family": "bird",
+      "model": "models/bird/eagle.glb",
+      "meta": "models/bird/eagle.json",
+      "colorations": [
+        "sea",
+        "golden"
+      ]
+    },
+    {
+      "name": "eel",
+      "family": "serpent",
+      "model": "models/serpent/eel.glb",
+      "meta": "models/serpent/eel.json",
+      "colorations": [
+        "green moray",
+        "spotted",
+        "electric"
+      ]
+    },
+    {
+      "name": "elephant",
+      "family": "pachyderm",
+      "model": "models/pachyderm/elephant.glb",
+      "meta": "models/pachyderm/elephant.json",
+      "colorations": [
+        "grey"
+      ]
+    },
+    {
+      "name": "eyeshaug",
+      "family": "eyeshaug",
+      "model": "models/eyeshaug/eyeshaug.glb",
+      "meta": "models/eyeshaug/eyeshaug.json",
+      "colorations": [
+        "flesh",
+        "violet",
+        "mud",
+        "sea"
+      ]
+    },
+    {
+      "name": "frog",
+      "family": "lizard",
+      "model": "models/lizard/frog.glb",
+      "meta": "models/lizard/frog.json",
+      "colorations": [
+        "green",
+        "toad",
+        "blue dart",
+        "red dart"
+      ]
+    },
+    {
+      "name": "goat",
+      "family": "hoofed",
+      "model": "models/hoofed/goat.glb",
+      "meta": "models/hoofed/goat.json",
+      "colorations": [
+        "white",
+        "brown",
+        "black",
+        "pied"
+      ]
+    },
+    {
+      "name": "gorilla",
+      "family": "ursine",
+      "model": "models/ursine/gorilla.glb",
+      "meta": "models/ursine/gorilla.json",
+      "colorations": [
+        "black",
+        "silverback",
+        "snow"
+      ]
+    },
+    {
+      "name": "hippo",
+      "family": "pachyderm",
+      "model": "models/pachyderm/hippo.glb",
+      "meta": "models/pachyderm/hippo.json",
+      "colorations": [
+        "grey"
+      ]
+    },
+    {
+      "name": "hivari",
+      "family": "crawler",
+      "model": "models/crawler/hivari.glb",
+      "meta": "models/crawler/hivari.json",
+      "colorations": [
+        "amber",
+        "violet",
+        "moss"
+      ]
+    },
+    {
+      "name": "horse",
+      "family": "hoofed",
+      "model": "models/hoofed/horse.glb",
+      "meta": "models/hoofed/horse.json",
+      "colorations": [
+        "bay",
+        "chestnut",
+        "black",
+        "dapple grey",
+        "palomino",
+        "pinto"
+      ]
+    },
+    {
+      "name": "housecat",
+      "family": "feline",
+      "model": "models/feline/housecat.glb",
+      "meta": "models/feline/housecat.json",
+      "colorations": [
+        "orange tabby",
+        "grey tabby",
+        "black",
+        "tuxedo",
+        "calico",
+        "siamese"
+      ]
+    },
+    {
+      "name": "hydra",
+      "family": "lizard",
+      "model": "models/lizard/hydra.glb",
+      "meta": "models/lizard/hydra.json",
+      "colorations": [
+        "marsh",
+        "teal",
+        "violet"
+      ]
+    },
+    {
+      "name": "hyena",
+      "family": "canine",
+      "model": "models/canine/hyena.glb",
+      "meta": "models/canine/hyena.json",
+      "colorations": [
+        "spotted",
+        "pale",
+        "striped"
+      ]
+    },
+    {
+      "name": "lion",
+      "family": "feline",
+      "model": "models/feline/lion.glb",
+      "meta": "models/feline/lion.json",
+      "colorations": [
+        "tawny",
+        "black-maned",
+        "white"
+      ]
+    },
+    {
+      "name": "lizard",
+      "family": "lizard",
+      "model": "models/lizard/lizard.glb",
+      "meta": "models/lizard/lizard.json",
+      "colorations": [
+        "green",
+        "desert",
+        "banded"
+      ]
+    },
+    {
+      "name": "mammoth",
+      "family": "pachyderm",
+      "model": "models/pachyderm/mammoth.glb",
+      "meta": "models/pachyderm/mammoth.json",
+      "colorations": [
+        "woolly",
+        "frost"
+      ]
+    },
+    {
+      "name": "myoxa",
+      "family": "ursine",
+      "model": "models/ursine/myoxa.glb",
+      "meta": "models/ursine/myoxa.json",
+      "colorations": [
+        "fly agaric",
+        "bolete",
+        "amethyst",
+        "chanterelle"
+      ]
+    },
+    {
+      "name": "ostora",
+      "family": "strider",
+      "model": "models/strider/ostora.glb",
+      "meta": "models/strider/ostora.json",
+      "colorations": [
+        "dun",
+        "ash",
+        "sand",
+        "plum"
+      ]
+    },
+    {
+      "name": "owl",
+      "family": "bird",
+      "model": "models/bird/owl.glb",
+      "meta": "models/bird/owl.json",
+      "colorations": [
+        "tawny",
+        "barn",
+        "grey",
+        "snowy"
+      ]
+    },
+    {
+      "name": "owlbear",
+      "family": "ursine",
+      "model": "models/ursine/owlbear.glb",
+      "meta": "models/ursine/owlbear.json",
+      "colorations": [
+        "brown",
+        "tawny",
+        "snowy"
+      ]
+    },
+    {
+      "name": "panther",
+      "family": "feline",
+      "model": "models/feline/panther.glb",
+      "meta": "models/feline/panther.json",
+      "colorations": [
+        "black",
+        "leopard",
+        "snow leopard",
+        "jaguar"
+      ]
+    },
+    {
+      "name": "penguin",
+      "family": "bird",
+      "model": "models/bird/penguin.glb",
+      "meta": "models/bird/penguin.json",
+      "colorations": [
+        "emperor"
+      ]
+    },
+    {
+      "name": "piranha",
+      "family": "fish",
+      "model": "models/fish/piranha.glb",
+      "meta": "models/fish/piranha.json",
+      "colorations": [
+        "red-bellied",
+        "black"
+      ]
+    },
+    {
+      "name": "rabbit",
+      "family": "canine",
+      "model": "models/canine/rabbit.glb",
+      "meta": "models/canine/rabbit.json",
+      "colorations": [
+        "wild",
+        "brown",
+        "white",
+        "black"
+      ]
+    },
+    {
+      "name": "raptor",
+      "family": "strider",
+      "model": "models/strider/raptor.glb",
+      "meta": "models/strider/raptor.json",
+      "colorations": [
+        "green",
+        "tan",
+        "red",
+        "blue",
+        "obsidian"
+      ]
+    },
+    {
+      "name": "rat",
+      "family": "canine",
+      "model": "models/canine/rat.glb",
+      "meta": "models/canine/rat.json",
+      "colorations": [
+        "brown",
+        "grey",
+        "black",
+        "white"
+      ]
+    },
+    {
+      "name": "rhino",
+      "family": "pachyderm",
+      "model": "models/pachyderm/rhino.glb",
+      "meta": "models/pachyderm/rhino.json",
+      "colorations": [
+        "grey"
+      ]
+    },
+    {
+      "name": "scorpion",
+      "family": "crawler",
+      "model": "models/crawler/scorpion.glb",
+      "meta": "models/crawler/scorpion.json",
+      "colorations": [
+        "sand",
+        "black",
+        "red"
+      ]
+    },
+    {
+      "name": "seaturtle",
+      "family": "ray",
+      "model": "models/ray/seaturtle.glb",
+      "meta": "models/ray/seaturtle.json",
+      "colorations": [
+        "green",
+        "loggerhead"
+      ]
+    },
+    {
+      "name": "shark",
+      "family": "fish",
+      "model": "models/fish/shark.glb",
+      "meta": "models/fish/shark.json",
+      "colorations": [
+        "grey",
+        "blue",
+        "tiger"
+      ]
+    },
+    {
+      "name": "sheep",
+      "family": "hoofed",
+      "model": "models/hoofed/sheep.glb",
+      "meta": "models/hoofed/sheep.json",
+      "colorations": [
+        "white",
+        "black-faced",
+        "black",
+        "brown"
+      ]
+    },
+    {
+      "name": "slime",
+      "family": "slime",
+      "model": "models/slime/slime.glb",
+      "meta": "models/slime/slime.json",
+      "colorations": [
+        "green",
+        "blue",
+        "red",
+        "purple",
+        "amber",
+        "tar"
+      ]
+    },
+    {
+      "name": "snake",
+      "family": "serpent",
+      "model": "models/serpent/snake.glb",
+      "meta": "models/serpent/snake.json",
+      "colorations": [
+        "grass",
+        "olive",
+        "desert",
+        "coral",
+        "python"
+      ]
+    },
+    {
+      "name": "spider",
+      "family": "crawler",
+      "model": "models/crawler/spider.glb",
+      "meta": "models/crawler/spider.json",
+      "colorations": [
+        "widow",
+        "wolf",
+        "tarantula",
+        "cave"
+      ]
+    },
+    {
+      "name": "squirrel",
+      "family": "canine",
+      "model": "models/canine/squirrel.glb",
+      "meta": "models/canine/squirrel.json",
+      "colorations": [
+        "red",
+        "grey",
+        "black"
+      ]
+    },
+    {
+      "name": "stag",
+      "family": "hoofed",
+      "model": "models/hoofed/stag.glb",
+      "meta": "models/hoofed/stag.json",
+      "colorations": [
+        "red",
+        "dark",
+        "white"
+      ]
+    },
+    {
+      "name": "stingray",
+      "family": "ray",
+      "model": "models/ray/stingray.glb",
+      "meta": "models/ray/stingray.json",
+      "colorations": [
+        "brown",
+        "spotted"
+      ]
+    },
+    {
+      "name": "tiger",
+      "family": "feline",
+      "model": "models/feline/tiger.glb",
+      "meta": "models/feline/tiger.json",
+      "colorations": [
+        "bengal",
+        "siberian",
+        "white",
+        "golden"
+      ]
+    },
+    {
+      "name": "tortoise",
+      "family": "lizard",
+      "model": "models/lizard/tortoise.glb",
+      "meta": "models/lizard/tortoise.json",
+      "colorations": [
+        "desert",
+        "forest"
+      ]
+    },
+    {
+      "name": "turtle",
+      "family": "lizard",
+      "model": "models/lizard/turtle.glb",
+      "meta": "models/lizard/turtle.json",
+      "colorations": [
+        "pond",
+        "snapping"
+      ]
+    },
+    {
+      "name": "tyrant",
+      "family": "strider",
+      "model": "models/strider/tyrant.glb",
+      "meta": "models/strider/tyrant.json",
+      "colorations": [
+        "swamp",
+        "rust",
+        "moss"
+      ]
+    },
+    {
+      "name": "vulture",
+      "family": "bird",
+      "model": "models/bird/vulture.glb",
+      "meta": "models/bird/vulture.json",
+      "colorations": [
+        "griffon",
+        "black"
+      ]
+    },
+    {
+      "name": "wasp",
+      "family": "crawler",
+      "model": "models/crawler/wasp.glb",
+      "meta": "models/crawler/wasp.json",
+      "colorations": [
+        "yellowjacket",
+        "hornet",
+        "scarlet"
+      ]
+    },
+    {
+      "name": "wisp",
+      "family": "slime",
+      "model": "models/slime/wisp.glb",
+      "meta": "models/slime/wisp.json",
+      "colorations": [
+        "blue",
+        "green",
+        "violet",
+        "gold"
+      ]
+    },
+    {
+      "name": "wolf",
+      "family": "canine",
+      "model": "models/canine/wolf.glb",
+      "meta": "models/canine/wolf.json",
+      "colorations": [
+        "grey",
+        "timber",
+        "arctic",
+        "black"
+      ]
+    },
+    {
+      "name": "wyvern",
+      "family": "dragon",
+      "model": "models/dragon/wyvern.glb",
+      "meta": "models/dragon/wyvern.json",
+      "colorations": [
+        "forest",
+        "mud",
+        "slate",
+        "crimson",
+        "venom"
+      ]
+    }
+  ]
+}

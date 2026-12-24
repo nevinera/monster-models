@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monster models</title>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+<style>
+  :root { color-scheme: dark; font: 15px/1.4 system-ui, sans-serif; }
+  body { margin: 0; display: flex; height: 100vh; background: #1d1f22; color: #ddd; }
+  nav { width: 15rem; overflow-y: auto; padding: 0.75rem; background: #16181a; box-sizing: border-box; }
+  nav h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: #888; margin: 1rem 0 0.25rem; }
+  nav button { display: block; width: 100%; text-align: left; background: none; border: 0; color: inherit;
+    font: inherit; padding: 0.2rem 0.5rem; border-radius: 4px; cursor: pointer; }
+  nav button:hover { background: #2a2d31; }
+  nav button[aria-current] { background: #3a4a5e; color: #fff; }
+  main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  header { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; padding: 0.6rem 1rem; background: #222529; }
+  header h1 { font-size: 1.1rem; margin: 0 auto 0 0; }
+  label { display: flex; gap: 0.4rem; align-items: center; }
+  select { font: inherit; }
+  model-viewer { flex: 1; width: 100%; background: radial-gradient(#3a3f45, #1d1f22); }
+  footer { padding: 0.4rem 1rem; font-size: 0.8rem; color: #888; }
+  footer a { color: #9bc; }
+  @media (max-width: 40rem) {
+    body { flex-direction: column-reverse; }
+    nav { width: 100%; height: 30vh; }
+  }
+</style>
+</head>
+<body>
+<nav id="list" aria-label="Models"></nav>
+<main>
+  <header>
+    <h1 id="name">Monster models</h1>
+    <label>Coloration <select id="coloration"></select></label>
+    <label>Clip <select id="clip"></select></label>
+  </header>
+  <model-viewer id="view" camera-controls autoplay shadow-intensity="1" exposure="1.1"
+    environment-image="neutral" alt="A monster model"></model-viewer>
+  <footer>
+    CC0: no rights reserved. <a id="download" href="#">Download this model</a> ·
+    <a href="https://github.com/nevinera/monster-models">Source</a>
+  </footer>
+</main>
+<script type="module">
+const view = document.getElementById("view");
+const list = document.getElementById("list");
+const coloration = document.getElementById("coloration");
+const clip = document.getElementById("clip");
+
+const options = (select, names, chosen) => {
+  select.replaceChildren(...names.map((n) => new Option(n, n, false, n === chosen)));
+};
+
+function show(model, button) {
+  list.querySelectorAll("[aria-current]").forEach((b) => b.removeAttribute("aria-current"));
+  button.setAttribute("aria-current", "true");
+  document.getElementById("name").textContent = `${model.name} (${model.family})`;
+  document.getElementById("download").href = model.model;
+  view.src = model.model;
+  history.replaceState(null, "", `#${model.name}`);
+}
+
+view.addEventListener("load", () => {
+  options(coloration, view.availableVariants, view.availableVariants[0]);
+  // A body rests with its bones unturned, wings out; its idle clip stands it as it's meant to.
+  const clips = view.availableAnimations;
+  const idle = clips.find((c) => /idle/i.test(c)) ?? clips[0];
+  options(clip, clips, idle);
+  view.animationName = idle;
+  view.play();
+});
+coloration.addEventListener("change", () => { view.variantName = coloration.value; });
+clip.addEventListener("change", () => { view.animationName = clip.value; view.play(); });
+
+const manifest = await (await fetch("manifest.json")).json();
+const families = Map.groupBy(manifest.models, (m) => m.family);
+const wanted = decodeURIComponent(location.hash.slice(1));
+let first = null;
+for (const [family, models] of [...families].sort(([a], [b]) => a.localeCompare(b))) {
+  const heading = document.createElement("h2");
+  heading.textContent = family;
+  list.append(heading);
+  for (const model of models.sort((a, b) => a.name.localeCompare(b.name))) {
+    const button = document.createElement("button");
+    button.textContent = model.name;
+    button.addEventListener("click", () => show(model, button));
+    list.append(button);
+    if (!first || model.name === wanted) first = [model, button];
+  }
+}
+if (first) show(...first);
+</script>
+</body>
+</html>
