@@ -82,6 +82,16 @@
       ]
     },
     {
+      "name": "bloater",
+      "family": "revenant",
+      "model": "models/revenant/bloater.glb",
+      "meta": "models/revenant/bloater.json",
+      "colorations": [
+        "bile",
+        "bruise"
+      ]
+    },
+    {
       "name": "boar",
       "family": "hoofed",
       "model": "models/hoofed/boar.glb",
@@ -188,6 +198,16 @@
       ]
     },
     {
+      "name": "coffin-walker",
+      "family": "revenant",
+      "model": "models/revenant/coffin-walker.glb",
+      "meta": "models/revenant/coffin-walker.json",
+      "colorations": [
+        "oak",
+        "ebony"
+      ]
+    },
+    {
       "name": "corite",
       "family": "ite",
       "model": "models/ite/corite.glb",
@@ -226,6 +246,16 @@
         "red",
         "blue",
         "sand"
+      ]
+    },
+    {
+      "name": "crawler",
+      "family": "revenant",
+      "model": "models/revenant/crawler.glb",
+      "meta": "models/revenant/crawler.json",
+      "colorations": [
+        "grave",
+        "ash"
       ]
     },
     {
@@ -620,6 +650,16 @@
         "purple",
         "amber",
         "tar"
+      ]
+    },
+    {
+      "name": "ossuary",
+      "family": "revenant",
+      "model": "models/revenant/ossuary.glb",
+      "meta": "models/revenant/ossuary.json",
+      "colorations": [
+        "old bone",
+        "charnel"
       ]
     },
     {
