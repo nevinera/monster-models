@@ -81,6 +81,17 @@
       ]
     },
     {
+      "name": "cave-spider",
+      "family": "crawler",
+      "model": "models/crawler/cave-spider.glb",
+      "meta": "models/crawler/cave-spider.json",
+      "colorations": [
+        "pale",
+        "ghost",
+        "bone"
+      ]
+    },
+    {
       "name": "centipede",
       "family": "serpent",
       "model": "models/serpent/centipede.glb",
@@ -686,6 +697,17 @@
       ]
     },
     {
+      "name": "tarantula",
+      "family": "crawler",
+      "model": "models/crawler/tarantula.glb",
+      "meta": "models/crawler/tarantula.json",
+      "colorations": [
+        "brown",
+        "cobalt",
+        "red-rumped"
+      ]
+    },
+    {
       "name": "tiger",
       "family": "feline",
       "model": "models/feline/tiger.glb",
@@ -750,6 +772,17 @@
       ]
     },
     {
+      "name": "widow",
+      "family": "crawler",
+      "model": "models/crawler/widow.glb",
+      "meta": "models/crawler/widow.json",
+      "colorations": [
+        "black",
+        "brown",
+        "red-backed"
+      ]
+    },
+    {
       "name": "wisp",
       "family": "slime",
       "model": "models/slime/wisp.glb",
@@ -771,6 +804,17 @@
         "timber",
         "arctic",
         "black"
+      ]
+    },
+    {
+      "name": "wolf-spider",
+      "family": "crawler",
+      "model": "models/crawler/wolf-spider.glb",
+      "meta": "models/crawler/wolf-spider.json",
+      "colorations": [
+        "dusk",
+        "ash",
+        "sand"
       ]
     },
     {
