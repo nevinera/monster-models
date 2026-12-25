@@ -1,0 +1,272 @@
+{
+  "name": "zombie",
+  "family": "humanoid",
+  "file": "zombie.glb",
+  "license": "CC0-1.0",
+  "credits": [
+    {
+      "what": "shape, paint and clips",
+      "by": "WanderDelve's creature builder"
+    }
+  ],
+  "height": 1.7922240221500396,
+  "colorations": [
+    "zombie 1"
+  ],
+  "game": {
+    "sliders": {},
+    "scale": 0.98,
+    "scaleMoves": [],
+    "glow": false,
+    "shaderMarks": false,
+    "painter": null,
+    "options": [],
+    "joints": {},
+    "clips": {
+      "Chest_Open": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Consume": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Crouch_Fwd_Loop": {
+        "speed": 2.2,
+        "breath": null
+      },
+      "Crouch_Idle_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Dance_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Death01": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Farm_Harvest": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Farm_PlantSeed": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Farm_Watering": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Fixing_Kneeling": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Hit_Chest": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Hit_Head": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Hit_Knockback": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Idle_FoldArms_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Idle_Lantern_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Idle_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Idle_No_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Idle_Shield_Break": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Idle_Shield_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Idle_Talking_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Idle_Torch_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Interact": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Jog_Fwd_Loop": {
+        "speed": 5.54,
+        "breath": null
+      },
+      "Jump_Land": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Jump_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Jump_Start": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "LayToIdle": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Melee_Hook": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Melee_Hook_Rec": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "OverhandThrow": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "PickUp_Table": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Punch_Cross": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Punch_Enter": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Punch_Jab": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Push_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Roll": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Shield_OneShot": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Spell_Simple_Enter": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Spell_Simple_Exit": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Spell_Simple_Idle_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Spell_Simple_Shoot": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Sprint_Loop": {
+        "speed": 7.38,
+        "breath": null
+      },
+      "Swim_Fwd_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Swim_Idle_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Sword_Attack": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Sword_Block": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Sword_Idle": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Sword_Regular_A": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Sword_Regular_A_Rec": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Sword_Regular_B": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Sword_Regular_B_Rec": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Sword_Regular_C": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Sword_Regular_Combo": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "TreeChopping_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Walk_Carry_Loop": {
+        "speed": 2.16,
+        "breath": null
+      },
+      "Walk_Formal_Loop": {
+        "speed": 3.61,
+        "breath": null
+      },
+      "Walk_Loop": {
+        "speed": 3.36,
+        "breath": null
+      },
+      "Yes": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Zombie_Idle_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Zombie_Scratch": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Zombie_Walk_Fwd_Loop": {
+        "speed": 3.24,
+        "breath": null
+      }
+    }
+  }
+}

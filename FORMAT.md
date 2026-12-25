@@ -12,6 +12,9 @@ A tool that doesn't know them still shows the model correctly in its first color
 - Bone `i` is node `i`, and the skin lists the bones in node order. Bones keep the game's names.
 - Bones rest unturned, each at its place against its parent's. A creature with wings rests with
   them spread straight out. Its idle clip stands it as it's meant to look.
+- The `humanoid` family is built on a person's skeleton. Each is one fixed look, in its first
+  coloration with every face on the `fixed` material, with no sliders or options, carrying the
+  people's clips. The game builds these itself and doesn't read them back.
 
 ## Paint
 

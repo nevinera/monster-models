@@ -3,6 +3,33 @@
   "units": "meters",
   "models": [
     {
+      "name": "abomination",
+      "family": "humanoid",
+      "model": "models/humanoid/abomination.glb",
+      "meta": "models/humanoid/abomination.json",
+      "colorations": [
+        "abomination 1"
+      ]
+    },
+    {
+      "name": "aerite",
+      "family": "humanoid",
+      "model": "models/humanoid/aerite.glb",
+      "meta": "models/humanoid/aerite.json",
+      "colorations": [
+        "aerite 1"
+      ]
+    },
+    {
+      "name": "amphen",
+      "family": "humanoid",
+      "model": "models/humanoid/amphen.glb",
+      "meta": "models/humanoid/amphen.json",
+      "colorations": [
+        "amphen 1"
+      ]
+    },
+    {
       "name": "ant",
       "family": "crawler",
       "model": "models/crawler/ant.glb",
@@ -11,6 +38,15 @@
         "fire",
         "black",
         "brown"
+      ]
+    },
+    {
+      "name": "aquite",
+      "family": "humanoid",
+      "model": "models/humanoid/aquite.glb",
+      "meta": "models/humanoid/aquite.json",
+      "colorations": [
+        "aquite 1"
       ]
     },
     {
@@ -23,6 +59,15 @@
         "ember",
         "bile",
         "pallid"
+      ]
+    },
+    {
+      "name": "banshee",
+      "family": "humanoid",
+      "model": "models/humanoid/banshee.glb",
+      "meta": "models/humanoid/banshee.json",
+      "colorations": [
+        "banshee 1"
       ]
     },
     {
@@ -103,6 +148,51 @@
       ]
     },
     {
+      "name": "bog-body",
+      "family": "humanoid",
+      "model": "models/humanoid/bog-body.glb",
+      "meta": "models/humanoid/bog-body.json",
+      "colorations": [
+        "peat"
+      ]
+    },
+    {
+      "name": "bog-troll",
+      "family": "humanoid",
+      "model": "models/humanoid/bog-troll.glb",
+      "meta": "models/humanoid/bog-troll.json",
+      "colorations": [
+        "fen"
+      ]
+    },
+    {
+      "name": "boric",
+      "family": "humanoid",
+      "model": "models/humanoid/boric.glb",
+      "meta": "models/humanoid/boric.json",
+      "colorations": [
+        "boric 1"
+      ]
+    },
+    {
+      "name": "boulder-troll",
+      "family": "humanoid",
+      "model": "models/humanoid/boulder-troll.glb",
+      "meta": "models/humanoid/boulder-troll.json",
+      "colorations": [
+        "granite"
+      ]
+    },
+    {
+      "name": "bridge-troll",
+      "family": "humanoid",
+      "model": "models/humanoid/bridge-troll.glb",
+      "meta": "models/humanoid/bridge-troll.json",
+      "colorations": [
+        "river"
+      ]
+    },
+    {
       "name": "cairnite",
       "family": "ite",
       "model": "models/ite/cairnite.glb",
@@ -129,6 +219,24 @@
         "pale",
         "ghost",
         "bone"
+      ]
+    },
+    {
+      "name": "cave-troll",
+      "family": "humanoid",
+      "model": "models/humanoid/cave-troll.glb",
+      "meta": "models/humanoid/cave-troll.json",
+      "colorations": [
+        "pale"
+      ]
+    },
+    {
+      "name": "centaur",
+      "family": "humanoid",
+      "model": "models/humanoid/centaur.glb",
+      "meta": "models/humanoid/centaur.json",
+      "colorations": [
+        "centaur 1"
       ]
     },
     {
@@ -162,6 +270,15 @@
       "colorations": [
         "tawny",
         "dark-maned"
+      ]
+    },
+    {
+      "name": "cindershaug",
+      "family": "humanoid",
+      "model": "models/humanoid/cindershaug.glb",
+      "meta": "models/humanoid/cindershaug.json",
+      "colorations": [
+        "cindershaug 1"
       ]
     },
     {
@@ -279,6 +396,15 @@
       ]
     },
     {
+      "name": "deepshaug",
+      "family": "humanoid",
+      "model": "models/humanoid/deepshaug.glb",
+      "meta": "models/humanoid/deepshaug.json",
+      "colorations": [
+        "deepshaug 1"
+      ]
+    },
+    {
       "name": "deer",
       "family": "hoofed",
       "model": "models/hoofed/deer.glb",
@@ -316,6 +442,42 @@
         "copper",
         "silver",
         "twilight"
+      ]
+    },
+    {
+      "name": "drakel",
+      "family": "humanoid",
+      "model": "models/humanoid/drakel.glb",
+      "meta": "models/humanoid/drakel.json",
+      "colorations": [
+        "drakel 1"
+      ]
+    },
+    {
+      "name": "drakesh",
+      "family": "humanoid",
+      "model": "models/humanoid/drakesh.glb",
+      "meta": "models/humanoid/drakesh.json",
+      "colorations": [
+        "drakesh 1"
+      ]
+    },
+    {
+      "name": "drowned",
+      "family": "humanoid",
+      "model": "models/humanoid/drowned.glb",
+      "meta": "models/humanoid/drowned.json",
+      "colorations": [
+        "drowned 1"
+      ]
+    },
+    {
+      "name": "dryad",
+      "family": "humanoid",
+      "model": "models/humanoid/dryad.glb",
+      "meta": "models/humanoid/dryad.json",
+      "colorations": [
+        "dryad 1"
       ]
     },
     {
@@ -410,12 +572,39 @@
       ]
     },
     {
+      "name": "frost-troll",
+      "family": "humanoid",
+      "model": "models/humanoid/frost-troll.glb",
+      "meta": "models/humanoid/frost-troll.json",
+      "colorations": [
+        "glacier"
+      ]
+    },
+    {
       "name": "frothite",
       "family": "ite",
       "model": "models/ite/frothite.glb",
       "meta": "models/ite/frothite.json",
       "colorations": [
         "plain"
+      ]
+    },
+    {
+      "name": "furite",
+      "family": "humanoid",
+      "model": "models/humanoid/furite.glb",
+      "meta": "models/humanoid/furite.json",
+      "colorations": [
+        "furite 1"
+      ]
+    },
+    {
+      "name": "gargoyle",
+      "family": "humanoid",
+      "model": "models/humanoid/gargoyle.glb",
+      "meta": "models/humanoid/gargoyle.json",
+      "colorations": [
+        "gargoyle 1"
       ]
     },
     {
@@ -431,6 +620,51 @@
       ]
     },
     {
+      "name": "georite",
+      "family": "humanoid",
+      "model": "models/humanoid/georite.glb",
+      "meta": "models/humanoid/georite.json",
+      "colorations": [
+        "georite 1"
+      ]
+    },
+    {
+      "name": "ghost",
+      "family": "humanoid",
+      "model": "models/humanoid/ghost.glb",
+      "meta": "models/humanoid/ghost.json",
+      "colorations": [
+        "ghost 1"
+      ]
+    },
+    {
+      "name": "ghoul",
+      "family": "humanoid",
+      "model": "models/humanoid/ghoul.glb",
+      "meta": "models/humanoid/ghoul.json",
+      "colorations": [
+        "ghoul 1"
+      ]
+    },
+    {
+      "name": "giant",
+      "family": "humanoid",
+      "model": "models/humanoid/giant.glb",
+      "meta": "models/humanoid/giant.json",
+      "colorations": [
+        "giant 1"
+      ]
+    },
+    {
+      "name": "gnoll",
+      "family": "humanoid",
+      "model": "models/humanoid/gnoll.glb",
+      "meta": "models/humanoid/gnoll.json",
+      "colorations": [
+        "gnoll 1"
+      ]
+    },
+    {
       "name": "goat",
       "family": "hoofed",
       "model": "models/hoofed/goat.glb",
@@ -443,6 +677,24 @@
       ]
     },
     {
+      "name": "goblin",
+      "family": "humanoid",
+      "model": "models/humanoid/goblin.glb",
+      "meta": "models/humanoid/goblin.json",
+      "colorations": [
+        "goblin 1"
+      ]
+    },
+    {
+      "name": "golem",
+      "family": "humanoid",
+      "model": "models/humanoid/golem.glb",
+      "meta": "models/humanoid/golem.json",
+      "colorations": [
+        "golem 1"
+      ]
+    },
+    {
       "name": "gorilla",
       "family": "ursine",
       "model": "models/ursine/gorilla.glb",
@@ -451,6 +703,24 @@
         "black",
         "silverback",
         "snow"
+      ]
+    },
+    {
+      "name": "harpy",
+      "family": "humanoid",
+      "model": "models/humanoid/harpy.glb",
+      "meta": "models/humanoid/harpy.json",
+      "colorations": [
+        "harpy 1"
+      ]
+    },
+    {
+      "name": "headless-knight",
+      "family": "humanoid",
+      "model": "models/humanoid/headless-knight.glb",
+      "meta": "models/humanoid/headless-knight.json",
+      "colorations": [
+        "pale"
       ]
     },
     {
@@ -471,6 +741,33 @@
         "amber",
         "violet",
         "moss"
+      ]
+    },
+    {
+      "name": "hivelord",
+      "family": "humanoid",
+      "model": "models/humanoid/hivelord.glb",
+      "meta": "models/humanoid/hivelord.json",
+      "colorations": [
+        "hivelord 1"
+      ]
+    },
+    {
+      "name": "hollow-back",
+      "family": "humanoid",
+      "model": "models/humanoid/hollow-back.glb",
+      "meta": "models/humanoid/hollow-back.json",
+      "colorations": [
+        "oak"
+      ]
+    },
+    {
+      "name": "homari",
+      "family": "humanoid",
+      "model": "models/humanoid/homari.glb",
+      "meta": "models/humanoid/homari.json",
+      "colorations": [
+        "homari 1"
       ]
     },
     {
@@ -533,6 +830,15 @@
       ]
     },
     {
+      "name": "imp",
+      "family": "humanoid",
+      "model": "models/humanoid/imp.glb",
+      "meta": "models/humanoid/imp.json",
+      "colorations": [
+        "imp 1"
+      ]
+    },
+    {
       "name": "invershaug",
       "family": "shaug",
       "model": "models/shaug/invershaug.glb",
@@ -571,6 +877,24 @@
       ]
     },
     {
+      "name": "kobold",
+      "family": "humanoid",
+      "model": "models/humanoid/kobold.glb",
+      "meta": "models/humanoid/kobold.json",
+      "colorations": [
+        "kobold 1"
+      ]
+    },
+    {
+      "name": "lich",
+      "family": "humanoid",
+      "model": "models/humanoid/lich.glb",
+      "meta": "models/humanoid/lich.json",
+      "colorations": [
+        "lich 1"
+      ]
+    },
+    {
       "name": "lion",
       "family": "feline",
       "model": "models/feline/lion.glb",
@@ -593,6 +917,15 @@
       ]
     },
     {
+      "name": "lizardfolk",
+      "family": "humanoid",
+      "model": "models/humanoid/lizardfolk.glb",
+      "meta": "models/humanoid/lizardfolk.json",
+      "colorations": [
+        "lizardfolk 1"
+      ]
+    },
+    {
       "name": "lobeshaug",
       "family": "shaug",
       "model": "models/shaug/lobeshaug.glb",
@@ -602,6 +935,16 @@
         "ember",
         "bile",
         "pallid"
+      ]
+    },
+    {
+      "name": "long-arm",
+      "family": "giant",
+      "model": "models/giant/long-arm.glb",
+      "meta": "models/giant/long-arm.json",
+      "colorations": [
+        "moss",
+        "ash"
       ]
     },
     {
@@ -627,6 +970,43 @@
       ]
     },
     {
+      "name": "moss-troll",
+      "family": "humanoid",
+      "model": "models/humanoid/moss-troll.glb",
+      "meta": "models/humanoid/moss-troll.json",
+      "colorations": [
+        "moss"
+      ]
+    },
+    {
+      "name": "mountain-elder",
+      "family": "giant",
+      "model": "models/giant/mountain-elder.glb",
+      "meta": "models/giant/mountain-elder.json",
+      "colorations": [
+        "hill",
+        "winter"
+      ]
+    },
+    {
+      "name": "mummy",
+      "family": "humanoid",
+      "model": "models/humanoid/mummy.glb",
+      "meta": "models/humanoid/mummy.json",
+      "colorations": [
+        "mummy 1"
+      ]
+    },
+    {
+      "name": "mycosi",
+      "family": "humanoid",
+      "model": "models/humanoid/mycosi.glb",
+      "meta": "models/humanoid/mycosi.json",
+      "colorations": [
+        "mycosi 1"
+      ]
+    },
+    {
       "name": "myoxa",
       "family": "ursine",
       "model": "models/ursine/myoxa.glb",
@@ -636,6 +1016,24 @@
         "bolete",
         "amethyst",
         "chanterelle"
+      ]
+    },
+    {
+      "name": "naga",
+      "family": "humanoid",
+      "model": "models/humanoid/naga.glb",
+      "meta": "models/humanoid/naga.json",
+      "colorations": [
+        "naga 1"
+      ]
+    },
+    {
+      "name": "ogre",
+      "family": "humanoid",
+      "model": "models/humanoid/ogre.glb",
+      "meta": "models/humanoid/ogre.json",
+      "colorations": [
+        "ogre 1"
       ]
     },
     {
@@ -650,6 +1048,15 @@
         "purple",
         "amber",
         "tar"
+      ]
+    },
+    {
+      "name": "orc",
+      "family": "humanoid",
+      "model": "models/humanoid/orc.glb",
+      "meta": "models/humanoid/orc.json",
+      "colorations": [
+        "orc 1"
       ]
     },
     {
@@ -852,6 +1259,24 @@
       ]
     },
     {
+      "name": "sheep-thief",
+      "family": "humanoid",
+      "model": "models/humanoid/sheep-thief.glb",
+      "meta": "models/humanoid/sheep-thief.json",
+      "colorations": [
+        "heath"
+      ]
+    },
+    {
+      "name": "skeleton",
+      "family": "humanoid",
+      "model": "models/humanoid/skeleton.glb",
+      "meta": "models/humanoid/skeleton.json",
+      "colorations": [
+        "skeleton 1"
+      ]
+    },
+    {
       "name": "slime",
       "family": "slime",
       "model": "models/slime/slime.glb",
@@ -881,6 +1306,15 @@
       "meta": "models/ite/slurrite-acid.json",
       "colorations": [
         "plain"
+      ]
+    },
+    {
+      "name": "smoulder",
+      "family": "humanoid",
+      "model": "models/humanoid/smoulder.glb",
+      "meta": "models/humanoid/smoulder.json",
+      "colorations": [
+        "smoulder 1"
       ]
     },
     {
@@ -968,6 +1402,15 @@
       ]
     },
     {
+      "name": "succubus",
+      "family": "humanoid",
+      "model": "models/humanoid/succubus.glb",
+      "meta": "models/humanoid/succubus.json",
+      "colorations": [
+        "succubus 1"
+      ]
+    },
+    {
       "name": "surger",
       "family": "ite",
       "model": "models/ite/surger.glb",
@@ -1018,6 +1461,15 @@
       ]
     },
     {
+      "name": "tauric",
+      "family": "humanoid",
+      "model": "models/humanoid/tauric.glb",
+      "meta": "models/humanoid/tauric.json",
+      "colorations": [
+        "tauric 1"
+      ]
+    },
+    {
       "name": "tiger",
       "family": "feline",
       "model": "models/feline/tiger.glb",
@@ -1052,6 +1504,51 @@
       ]
     },
     {
+      "name": "treant",
+      "family": "humanoid",
+      "model": "models/humanoid/treant.glb",
+      "meta": "models/humanoid/treant.json",
+      "colorations": [
+        "treant 1"
+      ]
+    },
+    {
+      "name": "trog",
+      "family": "humanoid",
+      "model": "models/humanoid/trog.glb",
+      "meta": "models/humanoid/trog.json",
+      "colorations": [
+        "trog 1"
+      ]
+    },
+    {
+      "name": "troll",
+      "family": "humanoid",
+      "model": "models/humanoid/troll.glb",
+      "meta": "models/humanoid/troll.json",
+      "colorations": [
+        "troll 1"
+      ]
+    },
+    {
+      "name": "troll-crone",
+      "family": "humanoid",
+      "model": "models/humanoid/troll-crone.glb",
+      "meta": "models/humanoid/troll-crone.json",
+      "colorations": [
+        "hag"
+      ]
+    },
+    {
+      "name": "troll-whelp",
+      "family": "humanoid",
+      "model": "models/humanoid/troll-whelp.glb",
+      "meta": "models/humanoid/troll-whelp.json",
+      "colorations": [
+        "sprout"
+      ]
+    },
+    {
       "name": "turtle",
       "family": "lizard",
       "model": "models/lizard/turtle.glb",
@@ -1070,6 +1567,24 @@
         "swamp",
         "rust",
         "moss"
+      ]
+    },
+    {
+      "name": "tyrshaug",
+      "family": "humanoid",
+      "model": "models/humanoid/tyrshaug.glb",
+      "meta": "models/humanoid/tyrshaug.json",
+      "colorations": [
+        "tyrshaug 1"
+      ]
+    },
+    {
+      "name": "ursol",
+      "family": "humanoid",
+      "model": "models/humanoid/ursol.glb",
+      "meta": "models/humanoid/ursol.json",
+      "colorations": [
+        "ursol 1"
       ]
     },
     {
@@ -1164,6 +1679,15 @@
       ]
     },
     {
+      "name": "wraith",
+      "family": "humanoid",
+      "model": "models/humanoid/wraith.glb",
+      "meta": "models/humanoid/wraith.json",
+      "colorations": [
+        "green flame"
+      ]
+    },
+    {
       "name": "wyrmite",
       "family": "ite",
       "model": "models/ite/wyrmite.glb",
@@ -1192,6 +1716,15 @@
         "slate",
         "crimson",
         "venom"
+      ]
+    },
+    {
+      "name": "zombie",
+      "family": "humanoid",
+      "model": "models/humanoid/zombie.glb",
+      "meta": "models/humanoid/zombie.json",
+      "colorations": [
+        "zombie 1"
       ]
     }
   ]
