@@ -34,6 +34,7 @@
   <header>
     <h1 id="name">Monster models</h1>
     <label>Coloration <select id="coloration"></select></label>
+    <label>Faceted <input id="faceted" type="checkbox"></label>
     <label>Clip <select id="clip"></select></label>
   </header>
   <model-viewer id="view" camera-controls autoplay shadow-intensity="1" exposure="1.1"
@@ -72,6 +73,25 @@ view.addEventListener("load", () => {
   view.play();
 });
 coloration.addEventListener("change", () => { view.variantName = coloration.value; });
+
+// Faceted draws every face flat, as the game's option does; else the models' own normals shade
+// gentle curves smooth and keep sharp edges hard. <model-viewer> has no setting for it, so this
+// reaches its three.js scene, as model-viewer 4.4.0 keeps it.
+const faceted = document.getElementById("faceted");
+function shading() {
+  const key = Object.getOwnPropertySymbols(view).find((s) => s.description === "scene");
+  const scene = key && view[key];
+  if (!scene) return;
+  scene.traverse((m) => {
+    if (!m.isMesh || m.material.flatShading === faceted.checked) return;
+    m.material.flatShading = faceted.checked;
+    m.material.needsUpdate = true;
+  });
+  scene.queueRender?.();
+}
+faceted.addEventListener("change", shading);
+view.addEventListener("load", shading);
+view.addEventListener("variant-applied", shading);
 clip.addEventListener("change", () => { view.animationName = clip.value; view.play(); });
 
 const manifest = await (await fetch("manifest.json")).json();

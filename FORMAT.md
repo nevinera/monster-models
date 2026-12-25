@@ -44,6 +44,11 @@ spine, so its rings and bands follow the body:
 - `TEXCOORD_0` is across and along the spine, in meters.
 - `TEXCOORD_1` is up from it, in meters, and 0.
 
+## Shading
+
+Normals are the game's: smooth where faces meet at under 60°, hard at sharper edges. The game
+can also draw creatures faceted, every face flat; a tool's flat shading shows that look.
+
 ## Shapes and options
 
 - Sliders are morph targets named `<slider>_lo` and `<slider>_hi`: the move from the middle
