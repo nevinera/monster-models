@@ -14,6 +14,18 @@
       ]
     },
     {
+      "name": "avishaug",
+      "family": "shaug",
+      "model": "models/shaug/avishaug.glb",
+      "meta": "models/shaug/avishaug.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
       "name": "barracuda",
       "family": "fish",
       "model": "models/fish/barracuda.glb",
@@ -78,6 +90,24 @@
         "wild",
         "black",
         "red"
+      ]
+    },
+    {
+      "name": "cairnite",
+      "family": "ite",
+      "model": "models/ite/cairnite.glb",
+      "meta": "models/ite/cairnite.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "cairnite-metal",
+      "family": "ite",
+      "model": "models/ite/cairnite-metal.glb",
+      "meta": "models/ite/cairnite-metal.json",
+      "colorations": [
+        "plain"
       ]
     },
     {
@@ -155,6 +185,24 @@
         "desert",
         "black",
         "king"
+      ]
+    },
+    {
+      "name": "corite",
+      "family": "ite",
+      "model": "models/ite/corite.glb",
+      "meta": "models/ite/corite.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "corite-acid",
+      "family": "ite",
+      "model": "models/ite/corite-acid.glb",
+      "meta": "models/ite/corite-acid.json",
+      "colorations": [
+        "plain"
       ]
     },
     {
@@ -272,6 +320,33 @@
       ]
     },
     {
+      "name": "elemental-hound",
+      "family": "ite",
+      "model": "models/ite/elemental-hound.glb",
+      "meta": "models/ite/elemental-hound.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "elemental-hound-acid",
+      "family": "ite",
+      "model": "models/ite/elemental-hound-acid.glb",
+      "meta": "models/ite/elemental-hound-acid.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "elemental-hound-ice",
+      "family": "ite",
+      "model": "models/ite/elemental-hound-ice.glb",
+      "meta": "models/ite/elemental-hound-ice.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
       "name": "elephant",
       "family": "pachyderm",
       "model": "models/pachyderm/elephant.glb",
@@ -302,6 +377,27 @@
         "toad",
         "blue dart",
         "red dart"
+      ]
+    },
+    {
+      "name": "frothite",
+      "family": "ite",
+      "model": "models/ite/frothite.glb",
+      "meta": "models/ite/frothite.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "gemini",
+      "family": "shaug",
+      "model": "models/shaug/gemini.glb",
+      "meta": "models/shaug/gemini.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
       ]
     },
     {
@@ -376,6 +472,15 @@
       ]
     },
     {
+      "name": "husk",
+      "family": "ite",
+      "model": "models/ite/husk.glb",
+      "meta": "models/ite/husk.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
       "name": "hydra",
       "family": "dragon",
       "model": "models/dragon/hydra.glb",
@@ -398,183 +503,15 @@
       ]
     },
     {
-      "name": "ite-bubbles",
-      "family": "ite",
-      "model": "models/ite/ite-bubbles.glb",
-      "meta": "models/ite/ite-bubbles.json",
+      "name": "invershaug",
+      "family": "shaug",
+      "model": "models/shaug/invershaug.glb",
+      "meta": "models/shaug/invershaug.json",
       "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-cairn",
-      "family": "ite",
-      "model": "models/ite/ite-cairn.glb",
-      "meta": "models/ite/ite-cairn.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-cairn-metal",
-      "family": "ite",
-      "model": "models/ite/ite-cairn-metal.glb",
-      "meta": "models/ite/ite-cairn-metal.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-candle",
-      "family": "ite",
-      "model": "models/ite/ite-candle.glb",
-      "meta": "models/ite/ite-candle.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-candle-blue",
-      "family": "ite",
-      "model": "models/ite/ite-candle-blue.glb",
-      "meta": "models/ite/ite-candle-blue.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-cloud",
-      "family": "ite",
-      "model": "models/ite/ite-cloud.glb",
-      "meta": "models/ite/ite-cloud.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-hound",
-      "family": "ite",
-      "model": "models/ite/ite-hound.glb",
-      "meta": "models/ite/ite-hound.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-hound-acid",
-      "family": "ite",
-      "model": "models/ite/ite-hound-acid.glb",
-      "meta": "models/ite/ite-hound-acid.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-hound-ice",
-      "family": "ite",
-      "model": "models/ite/ite-hound-ice.glb",
-      "meta": "models/ite/ite-hound-ice.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-ooze",
-      "family": "ite",
-      "model": "models/ite/ite-ooze.glb",
-      "meta": "models/ite/ite-ooze.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-ooze-acid",
-      "family": "ite",
-      "model": "models/ite/ite-ooze-acid.glb",
-      "meta": "models/ite/ite-ooze-acid.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-orbit",
-      "family": "ite",
-      "model": "models/ite/ite-orbit.glb",
-      "meta": "models/ite/ite-orbit.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-orbit-acid",
-      "family": "ite",
-      "model": "models/ite/ite-orbit-acid.glb",
-      "meta": "models/ite/ite-orbit-acid.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-serpent",
-      "family": "ite",
-      "model": "models/ite/ite-serpent.glb",
-      "meta": "models/ite/ite-serpent.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-serpent-ice",
-      "family": "ite",
-      "model": "models/ite/ite-serpent-ice.glb",
-      "meta": "models/ite/ite-serpent-ice.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-shell",
-      "family": "ite",
-      "model": "models/ite/ite-shell.glb",
-      "meta": "models/ite/ite-shell.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-spider",
-      "family": "ite",
-      "model": "models/ite/ite-spider.glb",
-      "meta": "models/ite/ite-spider.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-spout",
-      "family": "ite",
-      "model": "models/ite/ite-spout.glb",
-      "meta": "models/ite/ite-spout.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-spout-ice",
-      "family": "ite",
-      "model": "models/ite/ite-spout-ice.glb",
-      "meta": "models/ite/ite-spout-ice.json",
-      "colorations": [
-        "plain"
-      ]
-    },
-    {
-      "name": "ite-wave",
-      "family": "ite",
-      "model": "models/ite/ite-wave.glb",
-      "meta": "models/ite/ite-wave.json",
-      "colorations": [
-        "plain"
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
       ]
     },
     {
@@ -589,6 +526,18 @@
         "purple",
         "amber",
         "tar"
+      ]
+    },
+    {
+      "name": "knuckleshaug",
+      "family": "shaug",
+      "model": "models/shaug/knuckleshaug.glb",
+      "meta": "models/shaug/knuckleshaug.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
       ]
     },
     {
@@ -614,6 +563,18 @@
       ]
     },
     {
+      "name": "lobeshaug",
+      "family": "shaug",
+      "model": "models/shaug/lobeshaug.glb",
+      "meta": "models/shaug/lobeshaug.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
       "name": "mammoth",
       "family": "pachyderm",
       "model": "models/pachyderm/mammoth.glb",
@@ -621,6 +582,18 @@
       "colorations": [
         "woolly",
         "frost"
+      ]
+    },
+    {
+      "name": "marionette",
+      "family": "shaug",
+      "model": "models/shaug/marionette.glb",
+      "meta": "models/shaug/marionette.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
       ]
     },
     {
@@ -697,6 +670,18 @@
       ]
     },
     {
+      "name": "pateshaug",
+      "family": "shaug",
+      "model": "models/shaug/pateshaug.glb",
+      "meta": "models/shaug/pateshaug.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
       "name": "penguin",
       "family": "bird",
       "model": "models/bird/penguin.glb",
@@ -762,6 +747,18 @@
       ]
     },
     {
+      "name": "salivshaug",
+      "family": "shaug",
+      "model": "models/shaug/salivshaug.glb",
+      "meta": "models/shaug/salivshaug.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
       "name": "scorpion",
       "family": "crawler",
       "model": "models/crawler/scorpion.glb",
@@ -783,6 +780,15 @@
       ]
     },
     {
+      "name": "shardite",
+      "family": "ite",
+      "model": "models/ite/shardite.glb",
+      "meta": "models/ite/shardite.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
       "name": "shark",
       "family": "fish",
       "model": "models/fish/shark.glb",
@@ -791,150 +797,6 @@
         "grey",
         "blue",
         "tiger"
-      ]
-    },
-    {
-      "name": "shaug-ears",
-      "family": "shaug",
-      "model": "models/shaug/shaug-ears.glb",
-      "meta": "models/shaug/shaug-ears.json",
-      "colorations": [
-        "abyss",
-        "ember",
-        "bile",
-        "pallid"
-      ]
-    },
-    {
-      "name": "shaug-faces",
-      "family": "shaug",
-      "model": "models/shaug/shaug-faces.glb",
-      "meta": "models/shaug/shaug-faces.json",
-      "colorations": [
-        "abyss",
-        "ember",
-        "bile",
-        "pallid"
-      ]
-    },
-    {
-      "name": "shaug-hand",
-      "family": "shaug",
-      "model": "models/shaug/shaug-hand.glb",
-      "meta": "models/shaug/shaug-hand.json",
-      "colorations": [
-        "abyss",
-        "ember",
-        "bile",
-        "pallid"
-      ]
-    },
-    {
-      "name": "shaug-heads",
-      "family": "shaug",
-      "model": "models/shaug/shaug-heads.glb",
-      "meta": "models/shaug/shaug-heads.json",
-      "colorations": [
-        "abyss",
-        "ember",
-        "bile",
-        "pallid"
-      ]
-    },
-    {
-      "name": "shaug-inverted",
-      "family": "shaug",
-      "model": "models/shaug/shaug-inverted.glb",
-      "meta": "models/shaug/shaug-inverted.json",
-      "colorations": [
-        "abyss",
-        "ember",
-        "bile",
-        "pallid"
-      ]
-    },
-    {
-      "name": "shaug-mouth",
-      "family": "shaug",
-      "model": "models/shaug/shaug-mouth.glb",
-      "meta": "models/shaug/shaug-mouth.json",
-      "colorations": [
-        "abyss",
-        "ember",
-        "bile",
-        "pallid"
-      ]
-    },
-    {
-      "name": "shaug-neck",
-      "family": "shaug",
-      "model": "models/shaug/shaug-neck.glb",
-      "meta": "models/shaug/shaug-neck.json",
-      "colorations": [
-        "abyss",
-        "ember",
-        "bile",
-        "pallid"
-      ]
-    },
-    {
-      "name": "shaug-puppet",
-      "family": "shaug",
-      "model": "models/shaug/shaug-puppet.glb",
-      "meta": "models/shaug/shaug-puppet.json",
-      "colorations": [
-        "abyss",
-        "ember",
-        "bile",
-        "pallid"
-      ]
-    },
-    {
-      "name": "shaug-ribcage",
-      "family": "shaug",
-      "model": "models/shaug/shaug-ribcage.glb",
-      "meta": "models/shaug/shaug-ribcage.json",
-      "colorations": [
-        "abyss",
-        "ember",
-        "bile",
-        "pallid"
-      ]
-    },
-    {
-      "name": "shaug-tongues",
-      "family": "shaug",
-      "model": "models/shaug/shaug-tongues.glb",
-      "meta": "models/shaug/shaug-tongues.json",
-      "colorations": [
-        "abyss",
-        "ember",
-        "bile",
-        "pallid"
-      ]
-    },
-    {
-      "name": "shaug-twins",
-      "family": "shaug",
-      "model": "models/shaug/shaug-twins.glb",
-      "meta": "models/shaug/shaug-twins.json",
-      "colorations": [
-        "abyss",
-        "ember",
-        "bile",
-        "pallid"
-      ]
-    },
-    {
-      "name": "shaug-wheel",
-      "family": "shaug",
-      "model": "models/shaug/shaug-wheel.glb",
-      "meta": "models/shaug/shaug-wheel.json",
-      "colorations": [
-        "abyss",
-        "ember",
-        "bile",
-        "pallid"
       ]
     },
     {
@@ -964,6 +826,24 @@
       ]
     },
     {
+      "name": "slurrite",
+      "family": "ite",
+      "model": "models/ite/slurrite.glb",
+      "meta": "models/ite/slurrite.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "slurrite-acid",
+      "family": "ite",
+      "model": "models/ite/slurrite-acid.glb",
+      "meta": "models/ite/slurrite-acid.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
       "name": "snake",
       "family": "serpent",
       "model": "models/serpent/snake.glb",
@@ -986,6 +866,24 @@
         "wolf",
         "tarantula",
         "cave"
+      ]
+    },
+    {
+      "name": "spirite",
+      "family": "ite",
+      "model": "models/ite/spirite.glb",
+      "meta": "models/ite/spirite.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "spirite-ice",
+      "family": "ite",
+      "model": "models/ite/spirite-ice.glb",
+      "meta": "models/ite/spirite-ice.json",
+      "colorations": [
+        "plain"
       ]
     },
     {
@@ -1021,6 +919,54 @@
       ]
     },
     {
+      "name": "stormite",
+      "family": "ite",
+      "model": "models/ite/stormite.glb",
+      "meta": "models/ite/stormite.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "surger",
+      "family": "ite",
+      "model": "models/ite/surger.glb",
+      "meta": "models/ite/surger.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "swanishaug",
+      "family": "shaug",
+      "model": "models/shaug/swanishaug.glb",
+      "meta": "models/shaug/swanishaug.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
+      "name": "tallow",
+      "family": "ite",
+      "model": "models/ite/tallow.glb",
+      "meta": "models/ite/tallow.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "tallow-blue",
+      "family": "ite",
+      "model": "models/ite/tallow-blue.glb",
+      "meta": "models/ite/tallow-blue.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
       "name": "tarantula",
       "family": "crawler",
       "model": "models/crawler/tarantula.glb",
@@ -1041,6 +987,18 @@
         "siberian",
         "white",
         "golden"
+      ]
+    },
+    {
+      "name": "torshaug",
+      "family": "shaug",
+      "model": "models/shaug/torshaug.glb",
+      "meta": "models/shaug/torshaug.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
       ]
     },
     {
@@ -1075,6 +1033,18 @@
       ]
     },
     {
+      "name": "visagic",
+      "family": "shaug",
+      "model": "models/shaug/visagic.glb",
+      "meta": "models/shaug/visagic.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
       "name": "vulture",
       "family": "bird",
       "model": "models/bird/vulture.glb",
@@ -1093,6 +1063,18 @@
         "yellowjacket",
         "hornet",
         "scarlet"
+      ]
+    },
+    {
+      "name": "wheelshaug",
+      "family": "shaug",
+      "model": "models/shaug/wheelshaug.glb",
+      "meta": "models/shaug/wheelshaug.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
       ]
     },
     {
@@ -1139,6 +1121,24 @@
         "dusk",
         "ash",
         "sand"
+      ]
+    },
+    {
+      "name": "wyrmite",
+      "family": "ite",
+      "model": "models/ite/wyrmite.glb",
+      "meta": "models/ite/wyrmite.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "wyrmite-ice",
+      "family": "ite",
+      "model": "models/ite/wyrmite-ice.glb",
+      "meta": "models/ite/wyrmite-ice.json",
+      "colorations": [
+        "plain"
       ]
     },
     {
