@@ -4,7 +4,7 @@ Animals and monsters as plain glTF 2.0 models, free for anyone to use for anythi
 the creatures of [WanderDelve](https://github.com/wanderdelve/wander_delve), and this is where
 they're made from.
 
-- 67 creatures in 16 families, low-poly and flat-shaded, each rigged with its own clips.
+- 69 creatures in 16 families, low-poly and flat-shaded, each rigged with its own clips.
 - Each comes in several colorations, as glTF material variants.
 - Units are meters, +y up, facing +z, each creature at its size in the game: a 0.15 m
   squirrel, a 0.84 m wolf, a 4.4 m dragon.

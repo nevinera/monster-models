@@ -9,7 +9,7 @@
       "by": "WanderDelve's creature builder"
     }
   ],
-  "height": 0.990600012242794,
+  "height": 0.41605200514197344,
   "colorations": [
     "green",
     "blue",
@@ -79,7 +79,7 @@
       0.0
     ],
     "glow": false,
-    "shaderMarks": false,
+    "shaderMarks": true,
     "painter": {
       "groups": [
         [

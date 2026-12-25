@@ -366,9 +366,9 @@
     },
     {
       "name": "hydra",
-      "family": "lizard",
-      "model": "models/lizard/hydra.glb",
-      "meta": "models/lizard/hydra.json",
+      "family": "dragon",
+      "model": "models/dragon/hydra.glb",
+      "meta": "models/dragon/hydra.json",
       "colorations": [
         "marsh",
         "teal",
@@ -384,6 +384,20 @@
         "spotted",
         "pale",
         "striped"
+      ]
+    },
+    {
+      "name": "jelly",
+      "family": "slime",
+      "model": "models/slime/jelly.glb",
+      "meta": "models/slime/jelly.json",
+      "colorations": [
+        "green",
+        "blue",
+        "red",
+        "purple",
+        "amber",
+        "tar"
       ]
     },
     {
@@ -428,6 +442,20 @@
         "bolete",
         "amethyst",
         "chanterelle"
+      ]
+    },
+    {
+      "name": "ooze",
+      "family": "slime",
+      "model": "models/slime/ooze.glb",
+      "meta": "models/slime/ooze.json",
+      "colorations": [
+        "green",
+        "blue",
+        "red",
+        "purple",
+        "amber",
+        "tar"
       ]
     },
     {
