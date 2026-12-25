@@ -398,6 +398,186 @@
       ]
     },
     {
+      "name": "ite-bubbles",
+      "family": "ite",
+      "model": "models/ite/ite-bubbles.glb",
+      "meta": "models/ite/ite-bubbles.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-cairn",
+      "family": "ite",
+      "model": "models/ite/ite-cairn.glb",
+      "meta": "models/ite/ite-cairn.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-cairn-metal",
+      "family": "ite",
+      "model": "models/ite/ite-cairn-metal.glb",
+      "meta": "models/ite/ite-cairn-metal.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-candle",
+      "family": "ite",
+      "model": "models/ite/ite-candle.glb",
+      "meta": "models/ite/ite-candle.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-candle-blue",
+      "family": "ite",
+      "model": "models/ite/ite-candle-blue.glb",
+      "meta": "models/ite/ite-candle-blue.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-cloud",
+      "family": "ite",
+      "model": "models/ite/ite-cloud.glb",
+      "meta": "models/ite/ite-cloud.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-hound",
+      "family": "ite",
+      "model": "models/ite/ite-hound.glb",
+      "meta": "models/ite/ite-hound.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-hound-acid",
+      "family": "ite",
+      "model": "models/ite/ite-hound-acid.glb",
+      "meta": "models/ite/ite-hound-acid.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-hound-ice",
+      "family": "ite",
+      "model": "models/ite/ite-hound-ice.glb",
+      "meta": "models/ite/ite-hound-ice.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-ooze",
+      "family": "ite",
+      "model": "models/ite/ite-ooze.glb",
+      "meta": "models/ite/ite-ooze.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-ooze-acid",
+      "family": "ite",
+      "model": "models/ite/ite-ooze-acid.glb",
+      "meta": "models/ite/ite-ooze-acid.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-orbit",
+      "family": "ite",
+      "model": "models/ite/ite-orbit.glb",
+      "meta": "models/ite/ite-orbit.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-orbit-acid",
+      "family": "ite",
+      "model": "models/ite/ite-orbit-acid.glb",
+      "meta": "models/ite/ite-orbit-acid.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-serpent",
+      "family": "ite",
+      "model": "models/ite/ite-serpent.glb",
+      "meta": "models/ite/ite-serpent.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-serpent-ice",
+      "family": "ite",
+      "model": "models/ite/ite-serpent-ice.glb",
+      "meta": "models/ite/ite-serpent-ice.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-shell",
+      "family": "ite",
+      "model": "models/ite/ite-shell.glb",
+      "meta": "models/ite/ite-shell.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-spider",
+      "family": "ite",
+      "model": "models/ite/ite-spider.glb",
+      "meta": "models/ite/ite-spider.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-spout",
+      "family": "ite",
+      "model": "models/ite/ite-spout.glb",
+      "meta": "models/ite/ite-spout.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-spout-ice",
+      "family": "ite",
+      "model": "models/ite/ite-spout-ice.glb",
+      "meta": "models/ite/ite-spout-ice.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
+      "name": "ite-wave",
+      "family": "ite",
+      "model": "models/ite/ite-wave.glb",
+      "meta": "models/ite/ite-wave.json",
+      "colorations": [
+        "plain"
+      ]
+    },
+    {
       "name": "jelly",
       "family": "slime",
       "model": "models/slime/jelly.glb",
@@ -611,6 +791,150 @@
         "grey",
         "blue",
         "tiger"
+      ]
+    },
+    {
+      "name": "shaug-ears",
+      "family": "shaug",
+      "model": "models/shaug/shaug-ears.glb",
+      "meta": "models/shaug/shaug-ears.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
+      "name": "shaug-faces",
+      "family": "shaug",
+      "model": "models/shaug/shaug-faces.glb",
+      "meta": "models/shaug/shaug-faces.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
+      "name": "shaug-hand",
+      "family": "shaug",
+      "model": "models/shaug/shaug-hand.glb",
+      "meta": "models/shaug/shaug-hand.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
+      "name": "shaug-heads",
+      "family": "shaug",
+      "model": "models/shaug/shaug-heads.glb",
+      "meta": "models/shaug/shaug-heads.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
+      "name": "shaug-inverted",
+      "family": "shaug",
+      "model": "models/shaug/shaug-inverted.glb",
+      "meta": "models/shaug/shaug-inverted.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
+      "name": "shaug-mouth",
+      "family": "shaug",
+      "model": "models/shaug/shaug-mouth.glb",
+      "meta": "models/shaug/shaug-mouth.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
+      "name": "shaug-neck",
+      "family": "shaug",
+      "model": "models/shaug/shaug-neck.glb",
+      "meta": "models/shaug/shaug-neck.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
+      "name": "shaug-puppet",
+      "family": "shaug",
+      "model": "models/shaug/shaug-puppet.glb",
+      "meta": "models/shaug/shaug-puppet.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
+      "name": "shaug-ribcage",
+      "family": "shaug",
+      "model": "models/shaug/shaug-ribcage.glb",
+      "meta": "models/shaug/shaug-ribcage.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
+      "name": "shaug-tongues",
+      "family": "shaug",
+      "model": "models/shaug/shaug-tongues.glb",
+      "meta": "models/shaug/shaug-tongues.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
+      "name": "shaug-twins",
+      "family": "shaug",
+      "model": "models/shaug/shaug-twins.glb",
+      "meta": "models/shaug/shaug-twins.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
+      ]
+    },
+    {
+      "name": "shaug-wheel",
+      "family": "shaug",
+      "model": "models/shaug/shaug-wheel.glb",
+      "meta": "models/shaug/shaug-wheel.json",
+      "colorations": [
+        "abyss",
+        "ember",
+        "bile",
+        "pallid"
       ]
     },
     {
