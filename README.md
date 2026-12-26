@@ -4,7 +4,7 @@ Animals and monsters as plain glTF 2.0 models, free for anyone to use for anythi
 the creatures of [WanderDelve](https://github.com/wanderdelve/wander_delve), and this is where
 they're made from.
 
-- 192 creatures in 21 families, low-poly and flat-colored, each rigged with its own clips.
+- 205 creatures in 21 families, low-poly and flat-colored, each rigged with its own clips.
 - Each comes in several colorations, as glTF material variants, but those of the `humanoid`
   family: goblins, trolls, the undead and the rest built on a person's skeleton. Each of those
   is one fixed look in its first coloration, carrying the people's clips.

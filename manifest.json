@@ -557,6 +557,24 @@
       ]
     },
     {
+      "name": "ettin",
+      "family": "humanoid",
+      "model": "models/humanoid/ettin.glb",
+      "meta": "models/humanoid/ettin.json",
+      "colorations": [
+        "putty"
+      ]
+    },
+    {
+      "name": "ettin-one-eye",
+      "family": "humanoid",
+      "model": "models/humanoid/ettin-one-eye.glb",
+      "meta": "models/humanoid/ettin-one-eye.json",
+      "colorations": [
+        "putty"
+      ]
+    },
+    {
       "name": "eyeshaug",
       "family": "eyeshaug",
       "model": "models/eyeshaug/eyeshaug.glb",
@@ -1141,7 +1159,106 @@
       "model": "models/humanoid/ogre.glb",
       "meta": "models/humanoid/ogre.json",
       "colorations": [
-        "ogre 1"
+        "putty"
+      ]
+    },
+    {
+      "name": "ogre-bog-pact",
+      "family": "humanoid",
+      "model": "models/humanoid/ogre-bog-pact.glb",
+      "meta": "models/humanoid/ogre-bog-pact.json",
+      "colorations": [
+        "putty"
+      ]
+    },
+    {
+      "name": "ogre-bone-collector",
+      "family": "humanoid",
+      "model": "models/humanoid/ogre-bone-collector.glb",
+      "meta": "models/humanoid/ogre-bone-collector.json",
+      "colorations": [
+        "putty"
+      ]
+    },
+    {
+      "name": "ogre-brawler",
+      "family": "humanoid",
+      "model": "models/humanoid/ogre-brawler.glb",
+      "meta": "models/humanoid/ogre-brawler.json",
+      "colorations": [
+        "putty"
+      ]
+    },
+    {
+      "name": "ogre-brute",
+      "family": "humanoid",
+      "model": "models/humanoid/ogre-brute.glb",
+      "meta": "models/humanoid/ogre-brute.json",
+      "colorations": [
+        "putty"
+      ]
+    },
+    {
+      "name": "ogre-colossus",
+      "family": "humanoid",
+      "model": "models/humanoid/ogre-colossus.glb",
+      "meta": "models/humanoid/ogre-colossus.json",
+      "colorations": [
+        "putty"
+      ]
+    },
+    {
+      "name": "ogre-death-pact",
+      "family": "humanoid",
+      "model": "models/humanoid/ogre-death-pact.glb",
+      "meta": "models/humanoid/ogre-death-pact.json",
+      "colorations": [
+        "putty"
+      ]
+    },
+    {
+      "name": "ogre-fire-pact",
+      "family": "humanoid",
+      "model": "models/humanoid/ogre-fire-pact.glb",
+      "meta": "models/humanoid/ogre-fire-pact.json",
+      "colorations": [
+        "putty"
+      ]
+    },
+    {
+      "name": "ogre-one-eye",
+      "family": "humanoid",
+      "model": "models/humanoid/ogre-one-eye.glb",
+      "meta": "models/humanoid/ogre-one-eye.json",
+      "colorations": [
+        "putty"
+      ]
+    },
+    {
+      "name": "ogre-rock-hurler",
+      "family": "humanoid",
+      "model": "models/humanoid/ogre-rock-hurler.glb",
+      "meta": "models/humanoid/ogre-rock-hurler.json",
+      "colorations": [
+        "putty"
+      ]
+    },
+    {
+      "name": "ogre-runt",
+      "family": "humanoid",
+      "model": "models/humanoid/ogre-runt.glb",
+      "meta": "models/humanoid/ogre-runt.json",
+      "colorations": [
+        "putty"
+      ]
+    },
+    {
+      "name": "ogre-stone-pact",
+      "family": "humanoid",
+      "model": "models/humanoid/ogre-stone-pact.glb",
+      "meta": "models/humanoid/ogre-stone-pact.json",
+      "colorations": [
+        "putty"
       ]
     },
     {
