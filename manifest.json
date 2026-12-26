@@ -1164,7 +1164,115 @@
       "model": "models/humanoid/orc.glb",
       "meta": "models/humanoid/orc.json",
       "colorations": [
-        "orc 1"
+        "rust"
+      ]
+    },
+    {
+      "name": "orc-ash-scout",
+      "family": "humanoid",
+      "model": "models/humanoid/orc-ash-scout.glb",
+      "meta": "models/humanoid/orc-ash-scout.json",
+      "colorations": [
+        "rust"
+      ]
+    },
+    {
+      "name": "orc-ashmask",
+      "family": "humanoid",
+      "model": "models/humanoid/orc-ashmask.glb",
+      "meta": "models/humanoid/orc-ashmask.json",
+      "colorations": [
+        "rust"
+      ]
+    },
+    {
+      "name": "orc-blast-runner",
+      "family": "humanoid",
+      "model": "models/humanoid/orc-blast-runner.glb",
+      "meta": "models/humanoid/orc-blast-runner.json",
+      "colorations": [
+        "rust"
+      ]
+    },
+    {
+      "name": "orc-chain-brute",
+      "family": "humanoid",
+      "model": "models/humanoid/orc-chain-brute.glb",
+      "meta": "models/humanoid/orc-chain-brute.json",
+      "colorations": [
+        "rust"
+      ]
+    },
+    {
+      "name": "orc-flue-bearer",
+      "family": "humanoid",
+      "model": "models/humanoid/orc-flue-bearer.glb",
+      "meta": "models/humanoid/orc-flue-bearer.json",
+      "colorations": [
+        "rust"
+      ]
+    },
+    {
+      "name": "orc-foreman",
+      "family": "humanoid",
+      "model": "models/humanoid/orc-foreman.glb",
+      "meta": "models/humanoid/orc-foreman.json",
+      "colorations": [
+        "rust"
+      ]
+    },
+    {
+      "name": "orc-ironjaw",
+      "family": "humanoid",
+      "model": "models/humanoid/orc-ironjaw.glb",
+      "meta": "models/humanoid/orc-ironjaw.json",
+      "colorations": [
+        "rust"
+      ]
+    },
+    {
+      "name": "orc-riveter",
+      "family": "humanoid",
+      "model": "models/humanoid/orc-riveter.glb",
+      "meta": "models/humanoid/orc-riveter.json",
+      "colorations": [
+        "rust"
+      ]
+    },
+    {
+      "name": "orc-smelter",
+      "family": "humanoid",
+      "model": "models/humanoid/orc-smelter.glb",
+      "meta": "models/humanoid/orc-smelter.json",
+      "colorations": [
+        "rust"
+      ]
+    },
+    {
+      "name": "orc-smoke-speaker",
+      "family": "humanoid",
+      "model": "models/humanoid/orc-smoke-speaker.glb",
+      "meta": "models/humanoid/orc-smoke-speaker.json",
+      "colorations": [
+        "rust"
+      ]
+    },
+    {
+      "name": "orc-stoker",
+      "family": "humanoid",
+      "model": "models/humanoid/orc-stoker.glb",
+      "meta": "models/humanoid/orc-stoker.json",
+      "colorations": [
+        "rust"
+      ]
+    },
+    {
+      "name": "orc-tar-slinger",
+      "family": "humanoid",
+      "model": "models/humanoid/orc-tar-slinger.glb",
+      "meta": "models/humanoid/orc-tar-slinger.json",
+      "colorations": [
+        "rust"
       ]
     },
     {
