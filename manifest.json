@@ -405,6 +405,123 @@
       ]
     },
     {
+      "name": "cult-acolyte",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-acolyte.glb",
+      "meta": "models/humanoid/cult-acolyte.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
+      "name": "cult-cutter",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-cutter.glb",
+      "meta": "models/humanoid/cult-cutter.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
+      "name": "cult-hollowed",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-hollowed.glb",
+      "meta": "models/humanoid/cult-hollowed.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
+      "name": "cult-initiate",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-initiate.glb",
+      "meta": "models/humanoid/cult-initiate.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
+      "name": "cult-many-fingered",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-many-fingered.glb",
+      "meta": "models/humanoid/cult-many-fingered.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
+      "name": "cult-penitent",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-penitent.glb",
+      "meta": "models/humanoid/cult-penitent.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
+      "name": "cult-reliquary",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-reliquary.glb",
+      "meta": "models/humanoid/cult-reliquary.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
+      "name": "cult-seer",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-seer.glb",
+      "meta": "models/humanoid/cult-seer.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
+      "name": "cult-silent",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-silent.glb",
+      "meta": "models/humanoid/cult-silent.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
+      "name": "cult-summoner",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-summoner.glb",
+      "meta": "models/humanoid/cult-summoner.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
+      "name": "cult-tongue-armed",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-tongue-armed.glb",
+      "meta": "models/humanoid/cult-tongue-armed.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
+      "name": "cult-void-priest",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-void-priest.glb",
+      "meta": "models/humanoid/cult-void-priest.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
+      "name": "cult-watcher",
+      "family": "humanoid",
+      "model": "models/humanoid/cult-watcher.glb",
+      "meta": "models/humanoid/cult-watcher.json",
+      "colorations": [
+        "pallid"
+      ]
+    },
+    {
       "name": "deepshaug",
       "family": "humanoid",
       "model": "models/humanoid/deepshaug.glb",
