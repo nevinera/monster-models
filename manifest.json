@@ -211,6 +211,15 @@
       ]
     },
     {
+      "name": "cave-grub",
+      "family": "humanoid",
+      "model": "models/humanoid/cave-grub.glb",
+      "meta": "models/humanoid/cave-grub.json",
+      "colorations": [
+        "pale"
+      ]
+    },
+    {
       "name": "cave-spider",
       "family": "crawler",
       "model": "models/crawler/cave-spider.glb",
@@ -686,6 +695,78 @@
       ]
     },
     {
+      "name": "goblin-alchemist",
+      "family": "humanoid",
+      "model": "models/humanoid/goblin-alchemist.glb",
+      "meta": "models/humanoid/goblin-alchemist.json",
+      "colorations": [
+        "moss"
+      ]
+    },
+    {
+      "name": "goblin-brute",
+      "family": "humanoid",
+      "model": "models/humanoid/goblin-brute.glb",
+      "meta": "models/humanoid/goblin-brute.json",
+      "colorations": [
+        "moss"
+      ]
+    },
+    {
+      "name": "goblin-giant",
+      "family": "humanoid",
+      "model": "models/humanoid/goblin-giant.glb",
+      "meta": "models/humanoid/goblin-giant.json",
+      "colorations": [
+        "moss"
+      ]
+    },
+    {
+      "name": "goblin-hexer",
+      "family": "humanoid",
+      "model": "models/humanoid/goblin-hexer.glb",
+      "meta": "models/humanoid/goblin-hexer.json",
+      "colorations": [
+        "ash"
+      ]
+    },
+    {
+      "name": "goblin-sapper",
+      "family": "humanoid",
+      "model": "models/humanoid/goblin-sapper.glb",
+      "meta": "models/humanoid/goblin-sapper.json",
+      "colorations": [
+        "moss"
+      ]
+    },
+    {
+      "name": "goblin-tinker",
+      "family": "humanoid",
+      "model": "models/humanoid/goblin-tinker.glb",
+      "meta": "models/humanoid/goblin-tinker.json",
+      "colorations": [
+        "moss"
+      ]
+    },
+    {
+      "name": "goblin-trapper",
+      "family": "humanoid",
+      "model": "models/humanoid/goblin-trapper.glb",
+      "meta": "models/humanoid/goblin-trapper.json",
+      "colorations": [
+        "moss"
+      ]
+    },
+    {
+      "name": "goblin-warlock",
+      "family": "humanoid",
+      "model": "models/humanoid/goblin-warlock.glb",
+      "meta": "models/humanoid/goblin-warlock.json",
+      "colorations": [
+        "bog"
+      ]
+    },
+    {
       "name": "golem",
       "family": "humanoid",
       "model": "models/humanoid/golem.glb",
@@ -750,6 +831,15 @@
       "meta": "models/humanoid/hivelord.json",
       "colorations": [
         "hivelord 1"
+      ]
+    },
+    {
+      "name": "hobgoblin",
+      "family": "humanoid",
+      "model": "models/humanoid/hobgoblin.glb",
+      "meta": "models/humanoid/hobgoblin.json",
+      "colorations": [
+        "rust"
       ]
     },
     {
@@ -865,6 +955,15 @@
       ]
     },
     {
+      "name": "junk-knight",
+      "family": "humanoid",
+      "model": "models/humanoid/junk-knight.glb",
+      "meta": "models/humanoid/junk-knight.json",
+      "colorations": [
+        "moss"
+      ]
+    },
+    {
       "name": "knuckleshaug",
       "family": "shaug",
       "model": "models/shaug/knuckleshaug.glb",
@@ -883,6 +982,15 @@
       "meta": "models/humanoid/kobold.json",
       "colorations": [
         "kobold 1"
+      ]
+    },
+    {
+      "name": "lantern-scout",
+      "family": "humanoid",
+      "model": "models/humanoid/lantern-scout.glb",
+      "meta": "models/humanoid/lantern-scout.json",
+      "colorations": [
+        "moss"
       ]
     },
     {
