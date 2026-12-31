@@ -37,7 +37,7 @@ checksum = "34fb07aac3b9f547c7af8dc897dfe73c10847b6c71130c364bdd7891d979c816"
 [[package]]
 name = "character-models"
 version = "0.1.0"
-source = "git+file:///Users/delve-cluster/src/nev/delve/left/tmp/repos/character-models?rev=a2fd712#a2fd712c33cba4386375fc9b29ae1bb06e60e5be"
+source = "git+file:///Users/delve-cluster/src/nev/delve/left/tmp/repos/character-models?rev=ea3d186#ea3d18690fa298baf054f3ca97c6613dc3511ede"
 dependencies = [
  "anyhow",
  "glam",
@@ -247,7 +247,7 @@ checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 [[package]]
 name = "wanderdelve-models"
 version = "0.1.0"
-source = "git+file:///Users/delve-cluster/src/nev/delve/left?rev=7d2619a0#7d2619a02e8c759bf61a27c449287ad0e1e15587"
+source = "git+file:///Users/delve-cluster/src/nev/delve/left?rev=3a61e85f#3a61e85fe677225c7bcfbd113caa7c8aaebab873"
 dependencies = [
  "anyhow",
  "glam",
