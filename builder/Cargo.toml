@@ -19,9 +19,9 @@ anyhow = "1.0.105"
 glam = { version = "0.30.10", features = ["bytemuck"] }
 serde_json = { version = "1.0.157", features = ["preserve_order"] }
 # The people's builders, which the creatures on a person's body and some beasts build on.
-character-models = { git = "file:///Users/delve-cluster/src/nev/delve/left/tmp/repos/character-models", rev = "0976104" }
+character-models = { git = "https://github.com/nevinera/character-models", rev = "b48af49" }
 # The reader the game draws the models with, which these builders write for.
-wanderdelve-models = { git = "file:///Users/delve-cluster/src/nev/delve/left", rev = "1565e632" }
+wanderdelve-models = { git = "https://github.com/wanderdelve/wander_delve", rev = "8e28a643" }
 
 
 [dev-dependencies]
