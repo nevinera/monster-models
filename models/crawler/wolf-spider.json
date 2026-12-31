@@ -15,6 +15,80 @@
     "ash",
     "sand"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "cast": "Web",
+    "battleCry": "Rear",
+    "hit": "Hit",
+    "death": "Death",
+    "attack": "Bite",
+    "bigAttack": "Pounce"
+  },
+  "presets": {
+    "wolf-spider": {
+      "look": {
+        "build": [
+          0.4,
+          0.8
+        ],
+        "limbs": [
+          0.3,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#4a3a2a",
+            "markings": "#7a6a52",
+            "claws": "#5a4a3a",
+            "eyes": "#202020"
+          },
+          "weight": 2
+        },
+        {
+          "name": "ash",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#55524c",
+            "markings": "#8a867c",
+            "claws": "#45423c",
+            "eyes": "#202020"
+          }
+        },
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#8a7050",
+            "markings": "#b8a078",
+            "claws": "#6a5438",
+            "eyes": "#202020"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#120f0f",
+            "wings": "#d1dbe6"
+          },
+          "areas": {
+            "carapace": "carapace",
+            "markings": "markings",
+            "claws": "claws",
+            "eyes": "eyes",
+            "dark": "dark",
+            "wings": "wings"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

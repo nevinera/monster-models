@@ -16,6 +16,84 @@
     "mud",
     "sea"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Walk_Loop",
+    "attack": "Bite",
+    "bigAttack": "Gaze",
+    "cast": "Gaze",
+    "battleCry": "Glare",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "eyeshaug": {
+      "look": {
+        "build": [
+          0.5,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "flesh",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "hide": "#7a4a5a",
+            "mouth": "#3a0a14",
+            "eyes": "#d0a020"
+          }
+        },
+        {
+          "name": "violet",
+          "pattern": "standard",
+          "colors": {
+            "hide": "#5a4a6a",
+            "mouth": "#2a0a20",
+            "eyes": "#40a040"
+          }
+        },
+        {
+          "name": "mud",
+          "pattern": "standard",
+          "colors": {
+            "hide": "#6a5a3a",
+            "mouth": "#3a0a14",
+            "eyes": "#c03030"
+          }
+        },
+        {
+          "name": "sea",
+          "pattern": "standard",
+          "colors": {
+            "hide": "#4a6a5a",
+            "mouth": "#2a0a20",
+            "eyes": "#6040c0"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "eyeWhites": "#ede6d1",
+            "dark": "#0a0808",
+            "teeth": "#ebe6cc"
+          },
+          "areas": {
+            "hide": "hide",
+            "mouth": "mouth",
+            "eyes": "eyes",
+            "eyeWhites": "eyeWhites",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

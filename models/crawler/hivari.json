@@ -15,6 +15,79 @@
     "violet",
     "moss"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "battleCry": "Rear",
+    "hit": "Hit",
+    "death": "Death",
+    "attack": "Bite",
+    "bigAttack": "Lunge"
+  },
+  "presets": {
+    "hivari": {
+      "look": {
+        "build": [
+          0.5,
+          0.8
+        ],
+        "limbs": [
+          0.5,
+          0.8
+        ]
+      },
+      "colorations": [
+        {
+          "name": "amber",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "carapace": "#8a7040",
+            "markings": "#c0a040",
+            "claws": "#2a2018",
+            "eyes": "#40c0a0"
+          }
+        },
+        {
+          "name": "violet",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#5a4a30",
+            "markings": "#6a3a6a",
+            "claws": "#3a2a20",
+            "eyes": "#c04020"
+          }
+        },
+        {
+          "name": "moss",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#3a3a2a",
+            "markings": "#3a6a5a",
+            "claws": "#2a2018",
+            "eyes": "#40c0a0"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#120f0f",
+            "wings": "#d1dbe6"
+          },
+          "areas": {
+            "carapace": "carapace",
+            "markings": "markings",
+            "claws": "claws",
+            "eyes": "eyes",
+            "dark": "dark",
+            "wings": "wings"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

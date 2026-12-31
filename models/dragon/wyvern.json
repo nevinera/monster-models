@@ -17,6 +17,97 @@
     "crimson",
     "venom"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Fly_Loop",
+    "attack": "Bite",
+    "bigAttack": "Sting",
+    "battleCry": "Roar",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "wyvern": {
+      "look": {
+        "build": [
+          0.3,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "forest",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "scales": "#4a5a2a",
+            "belly": "#a09060",
+            "horns": "#d8ccb0",
+            "eyes": "#e0d020"
+          }
+        },
+        {
+          "name": "mud",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "scales": "#5a4a30",
+            "belly": "#8a7a5a",
+            "horns": "#2a2420",
+            "eyes": "#c04020"
+          }
+        },
+        {
+          "name": "slate",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#3a4a4a",
+            "belly": "#a09060",
+            "horns": "#d8ccb0",
+            "eyes": "#e0d020"
+          }
+        },
+        {
+          "name": "crimson",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#6a2a1e",
+            "belly": "#b08060",
+            "horns": "#2a2420",
+            "eyes": "#f0c020"
+          }
+        },
+        {
+          "name": "venom",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#3a4a20",
+            "belly": "#c0c040",
+            "horns": "#d8ccb0",
+            "eyes": "#a0e020"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#141212",
+            "teeth": "#ebe6d1"
+          },
+          "areas": {
+            "scales": "scales",
+            "belly": "belly",
+            "horns": "horns",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

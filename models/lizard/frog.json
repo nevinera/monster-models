@@ -16,6 +16,175 @@
     "blue dart",
     "red dart"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "battleCry": "Hiss",
+    "attack": "Bite",
+    "bigAttack": "Lunge"
+  },
+  "presets": {
+    "frog": {
+      "look": {
+        "build": [
+          0.6,
+          0.9
+        ],
+        "limbs": [
+          0.6,
+          0.9
+        ],
+        "head": [
+          0.5,
+          0.8
+        ]
+      },
+      "colorations": [
+        {
+          "name": "green",
+          "pattern": "standard",
+          "weight": 3,
+          "colors": {
+            "coat": "#4a7a3a",
+            "back": "#2a4a2a",
+            "belly": "#d8d0a0",
+            "eyes": "#d0a020"
+          }
+        },
+        {
+          "name": "toad",
+          "pattern": "toad",
+          "weight": 2,
+          "colors": {
+            "coat": "#6a5a3a",
+            "back": "#4a3a28",
+            "belly": "#c8b890",
+            "eyes": "#d0a020"
+          }
+        },
+        {
+          "name": "blue dart",
+          "pattern": "dart",
+          "colors": {
+            "coat": "#2a6ad0",
+            "back": "#1a4aa0",
+            "belly": "#2a5ab0",
+            "spot": "#101010",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "red dart",
+          "pattern": "dart",
+          "colors": {
+            "coat": "#d03020",
+            "back": "#a02018",
+            "belly": "#c02a1a",
+            "spot": "#101010",
+            "eyes": "#101010"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back"
+          }
+        },
+        "dart": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": {
+              "color": "coat",
+              "marks": [
+                {
+                  "kind": "spots",
+                  "color": "spot",
+                  "amount": 0.3,
+                  "size": 0.06
+                }
+              ]
+            },
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": {
+              "color": "coat",
+              "marks": [
+                {
+                  "kind": "spots",
+                  "color": "spot",
+                  "amount": 0.3,
+                  "size": 0.05
+                }
+              ]
+            },
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back"
+          }
+        },
+        "toad": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": {
+              "color": "coat",
+              "shade": 0.12,
+              "marks": [
+                {
+                  "kind": "speckled",
+                  "color": "back",
+                  "amount": 0.25
+                }
+              ]
+            },
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

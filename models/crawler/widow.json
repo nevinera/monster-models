@@ -15,6 +15,80 @@
     "brown",
     "red-backed"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "cast": "Web",
+    "battleCry": "Rear",
+    "hit": "Hit",
+    "death": "Death",
+    "attack": "Bite",
+    "bigAttack": "Pounce"
+  },
+  "presets": {
+    "widow": {
+      "look": {
+        "build": [
+          0.4,
+          0.8
+        ],
+        "limbs": [
+          0.3,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "black",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#141414",
+            "markings": "#b02818",
+            "claws": "#202020",
+            "eyes": "#d02020"
+          },
+          "weight": 3
+        },
+        {
+          "name": "brown",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#5a4028",
+            "markings": "#d08030",
+            "claws": "#3a2a1a",
+            "eyes": "#d02020"
+          }
+        },
+        {
+          "name": "red-backed",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#181414",
+            "markings": "#c03020",
+            "claws": "#2a1a1a",
+            "eyes": "#e03020"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#120f0f",
+            "wings": "#d1dbe6"
+          },
+          "areas": {
+            "carapace": "carapace",
+            "markings": "markings",
+            "claws": "claws",
+            "eyes": "eyes",
+            "dark": "dark",
+            "wings": "wings"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

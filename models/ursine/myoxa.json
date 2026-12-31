@@ -16,6 +16,111 @@
     "amethyst",
     "chanterelle"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "cast": "Roar",
+    "battleCry": "Roar",
+    "attack": "Bite",
+    "bigAttack": "Rear"
+  },
+  "presets": {
+    "myoxa": {
+      "look": {
+        "build": [
+          0.6,
+          0.9
+        ],
+        "flesh": "fungal"
+      },
+      "colorations": [
+        {
+          "name": "fly agaric",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#d8ccb0",
+            "back": "#a03a2a",
+            "belly": "#ffffe5",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "bolete",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#c8c0a8",
+            "back": "#8a5a30",
+            "belly": "#fffada",
+            "eyes": "#e0c040"
+          }
+        },
+        {
+          "name": "amethyst",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#a8a090",
+            "back": "#6a4a7a",
+            "belly": "#dad0bb",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "chanterelle",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#d8ccb0",
+            "back": "#c08a40",
+            "belly": "#ffffe5",
+            "eyes": "#e0c040"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212",
+            "capSpots": "#ede6d1"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back",
+            "cap": {
+              "color": "back",
+              "marks": [
+                {
+                  "kind": "spots",
+                  "color": "capSpots",
+                  "amount": 0.32,
+                  "size": 0.12
+                }
+              ]
+            },
+            "gills": {
+              "color": "back",
+              "tone": 0.5
+            }
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

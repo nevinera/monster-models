@@ -13,6 +13,59 @@
   "colorations": [
     "plain"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Walk_Loop",
+    "attack": "Attack",
+    "bigAttack": "Attack",
+    "cast": "Attack",
+    "battleCry": "Attack",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "spirite-ice": {
+      "look": {
+        "height": [
+          2.1336,
+          2.1336
+        ],
+        "build": [
+          0.5,
+          0.5
+        ]
+      },
+      "colorations": [
+        {
+          "name": "plain",
+          "pattern": "standard",
+          "colors": {
+            "eyeWhites": "#ede6d1",
+            "dark": "#2a4a6a",
+            "teeth": "#ffffff",
+            "mouth": "#808080",
+            "eyes": "#40c0ff",
+            "hide": "#c0e8f8"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {},
+          "areas": {
+            "eyeWhites": "eyeWhites",
+            "dark": "dark",
+            "teeth": "teeth",
+            "mouth": "mouth",
+            "eyes": "eyes",
+            "hide": "hide"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

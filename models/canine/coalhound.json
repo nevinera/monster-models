@@ -15,6 +15,85 @@
     "soot",
     "smolder"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "battleCry": "Roar",
+    "attack": "Bite",
+    "bigAttack": "Leap"
+  },
+  "presets": {
+    "coalhound": {
+      "look": {
+        "build": [
+          0.55,
+          0.8
+        ],
+        "flesh": "molten"
+      },
+      "colorations": [
+        {
+          "name": "cinder",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#3a3430",
+            "back": "#1a1614",
+            "belly": "#4b443e",
+            "eyes": "#ffc040"
+          }
+        },
+        {
+          "name": "soot",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#2a2624",
+            "back": "#2a2420",
+            "belly": "#37312f",
+            "eyes": "#ff6020"
+          }
+        },
+        {
+          "name": "smolder",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#4a3a30",
+            "back": "#1a1614",
+            "belly": "#604b3e",
+            "eyes": "#ffc040"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back",
+            "spines": "back",
+            "tailTip": "back"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

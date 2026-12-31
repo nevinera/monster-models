@@ -13,6 +13,59 @@
   "colorations": [
     "plain"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Walk_Loop",
+    "attack": "Attack",
+    "bigAttack": "Attack",
+    "cast": "Attack",
+    "battleCry": "Attack",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "shardite": {
+      "look": {
+        "height": [
+          1.09728,
+          1.09728
+        ],
+        "build": [
+          0.5,
+          0.5
+        ]
+      },
+      "colorations": [
+        {
+          "name": "plain",
+          "pattern": "standard",
+          "colors": {
+            "eyeWhites": "#ede6d1",
+            "dark": "#1a1a2a",
+            "teeth": "#ebe6cc",
+            "mouth": "#a0e0ff",
+            "eyes": "#c0f0ff",
+            "hide": "#5a5560"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {},
+          "areas": {
+            "eyeWhites": "eyeWhites",
+            "dark": "dark",
+            "teeth": "teeth",
+            "mouth": "mouth",
+            "eyes": "eyes",
+            "hide": "hide"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

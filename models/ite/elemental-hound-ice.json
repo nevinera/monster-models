@@ -13,6 +13,59 @@
   "colorations": [
     "plain"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Walk_Loop",
+    "attack": "Attack",
+    "bigAttack": "Attack",
+    "cast": "Attack",
+    "battleCry": "Attack",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "elemental-hound-ice": {
+      "look": {
+        "height": [
+          1.2192,
+          1.2192
+        ],
+        "build": [
+          0.5,
+          0.5
+        ]
+      },
+      "colorations": [
+        {
+          "name": "plain",
+          "pattern": "standard",
+          "colors": {
+            "eyeWhites": "#ede6d1",
+            "dark": "#2a4a6a",
+            "teeth": "#ebe6cc",
+            "mouth": "#e8f8ff",
+            "eyes": "#80e0ff",
+            "hide": "#a8d8f0"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {},
+          "areas": {
+            "eyeWhites": "eyeWhites",
+            "dark": "dark",
+            "teeth": "teeth",
+            "mouth": "mouth",
+            "eyes": "eyes",
+            "hide": "hide"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

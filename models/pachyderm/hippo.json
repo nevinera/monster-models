@@ -13,6 +13,62 @@
   "colorations": [
     "grey"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "battleCry": "Roar",
+    "attack": "Bite",
+    "bigAttack": "Charge"
+  },
+  "presets": {
+    "hippo": {
+      "look": {
+        "build": [
+          0.6,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "grey",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#7a6a70",
+            "back": "#5a4a50",
+            "belly": "#c0a0a0",
+            "eyes": "#2a2018"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back",
+            "tuft": "back"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

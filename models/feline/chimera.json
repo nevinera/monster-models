@@ -14,6 +14,97 @@
     "tawny",
     "dark-maned"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "battleCry": "Roar",
+    "attack": "Swipe",
+    "bigAttack": "Pounce"
+  },
+  "presets": {
+    "chimera": {
+      "look": {
+        "build": [
+          0.6,
+          0.9
+        ],
+        "limbs": [
+          0.6,
+          0.9
+        ],
+        "head": [
+          0.4,
+          0.6
+        ],
+        "colors": {
+          "skin": [
+            "#b08a4a",
+            "#a07a40"
+          ],
+          "secondary": [
+            "#3a2a20"
+          ],
+          "hair": [
+            "#5a3a1a",
+            "#4a2a14"
+          ],
+          "eyes": [
+            "#e0a020"
+          ]
+        }
+      },
+      "colorations": [
+        {
+          "name": "tawny",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#b08a4a",
+            "back": "#5a3a1a",
+            "belly": "#dbc9a7",
+            "eyes": "#e0a020"
+          }
+        },
+        {
+          "name": "dark-maned",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#a07a40",
+            "back": "#2a1a10",
+            "belly": "#d5c3a3",
+            "eyes": "#e06020"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back",
+            "mane": "back"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

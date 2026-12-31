@@ -15,6 +15,113 @@
     "spotted",
     "electric"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "attack": "Strike",
+    "bigAttack": "Shock",
+    "battleCry": "Hiss",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "eel": {
+      "look": {
+        "build": [
+          0.4,
+          0.7
+        ]
+      },
+      "colorations": [
+        {
+          "name": "green moray",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "scales": "#3a4a3a",
+            "belly": "#a0a070",
+            "markings": "#2a3428",
+            "eyes": "#e0c040",
+            "speck": "#1c261c"
+          }
+        },
+        {
+          "name": "spotted",
+          "pattern": "spotted",
+          "colors": {
+            "scales": "#c8b880",
+            "belly": "#e0d8b0",
+            "markings": "#3a2a18",
+            "spot": "#3a2a18",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "electric",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#2a3a4a",
+            "belly": "#c08040",
+            "markings": "#2a3428",
+            "eyes": "#e0c040",
+            "speck": "#1b2530"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#141212",
+            "teeth": "#ebe0c2"
+          },
+          "areas": {
+            "scales": {
+              "color": "scales",
+              "marks": [
+                {
+                  "kind": "patches",
+                  "style": "mottled",
+                  "color": "speck",
+                  "amount": 0.6,
+                  "size": 0.07
+                }
+              ]
+            },
+            "belly": "belly",
+            "markings": "markings",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        },
+        "spotted": {
+          "colors": {
+            "dark": "#141212",
+            "teeth": "#ebe0c2"
+          },
+          "areas": {
+            "scales": {
+              "color": "scales",
+              "marks": [
+                {
+                  "kind": "spots",
+                  "color": "spot",
+                  "amount": 0.45,
+                  "size": 0.06
+                }
+              ]
+            },
+            "belly": "belly",
+            "markings": "markings",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

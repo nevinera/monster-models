@@ -14,6 +14,67 @@
     "hill",
     "winter"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Walk_Loop",
+    "attack": "Attack",
+    "bigAttack": "Attack",
+    "cast": "Attack",
+    "battleCry": "Attack",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "mountain-elder": {
+      "look": {
+        "build": [
+          0.4,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "hill",
+          "pattern": "standard",
+          "colors": {
+            "eyeWhites": "#ede6d1",
+            "dark": "#140e0c",
+            "teeth": "#5a4632",
+            "hide": "#7a7560",
+            "mouth": "#4f6a30",
+            "eyes": "#e0c040"
+          }
+        },
+        {
+          "name": "winter",
+          "pattern": "standard",
+          "colors": {
+            "eyeWhites": "#ede6d1",
+            "dark": "#140e0c",
+            "teeth": "#4a3a2c",
+            "hide": "#8a8a86",
+            "mouth": "#3f5a3a",
+            "eyes": "#a0d0ff"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {},
+          "areas": {
+            "eyeWhites": "eyeWhites",
+            "dark": "dark",
+            "teeth": "teeth",
+            "mouth": "mouth",
+            "eyes": "eyes",
+            "hide": "hide"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

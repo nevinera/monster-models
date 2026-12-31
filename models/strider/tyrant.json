@@ -15,6 +15,79 @@
     "rust",
     "moss"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "attack": "Bite",
+    "bigAttack": "Chomp",
+    "battleCry": "Roar",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "tyrant": {
+      "look": {
+        "build": [
+          0.6,
+          0.9
+        ],
+        "head": [
+          0.5,
+          0.8
+        ]
+      },
+      "colorations": [
+        {
+          "name": "swamp",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "hide": "#5a5a3a",
+            "markings": "#3a3a28",
+            "claws": "#d8d0b0",
+            "eyes": "#e0a020"
+          }
+        },
+        {
+          "name": "rust",
+          "pattern": "standard",
+          "colors": {
+            "hide": "#6a4a32",
+            "markings": "#3a2a1a",
+            "claws": "#c8c0a0",
+            "eyes": "#c06010"
+          }
+        },
+        {
+          "name": "moss",
+          "pattern": "standard",
+          "colors": {
+            "hide": "#4a5a3a",
+            "markings": "#3a3a28",
+            "claws": "#d8d0b0",
+            "eyes": "#e0a020"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#140d0d",
+            "teeth": "#ebe6d1"
+          },
+          "areas": {
+            "hide": "hide",
+            "markings": "markings",
+            "claws": "claws",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

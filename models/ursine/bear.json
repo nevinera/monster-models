@@ -16,6 +16,94 @@
     "grizzly",
     "polar"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "cast": "Roar",
+    "battleCry": "Roar",
+    "attack": "Bite",
+    "bigAttack": "Rear"
+  },
+  "presets": {
+    "bear": {
+      "look": {
+        "build": [
+          0.5,
+          0.8
+        ]
+      },
+      "colorations": [
+        {
+          "name": "brown",
+          "pattern": "standard",
+          "weight": 3,
+          "colors": {
+            "coat": "#5a3e28",
+            "back": "#3a2818",
+            "belly": "#755134",
+            "eyes": "#2a1a10"
+          }
+        },
+        {
+          "name": "black",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#2a2420",
+            "back": "#2a1e14",
+            "belly": "#372f2a",
+            "eyes": "#2a1a10"
+          }
+        },
+        {
+          "name": "grizzly",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#6a4a30",
+            "back": "#9a8060",
+            "belly": "#7a5a3a",
+            "eyes": "#2a1a10"
+          }
+        },
+        {
+          "name": "polar",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#ece8dc",
+            "back": "#e0dccc",
+            "belly": "#f4f0e6",
+            "eyes": "#2a1a10"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

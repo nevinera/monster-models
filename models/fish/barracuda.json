@@ -14,6 +14,65 @@
     "silver",
     "yellowfin"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Swim_Loop",
+    "run": "Swim_Fast_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "attack": "Bite",
+    "bigAttack": "Dart",
+    "battleCry": "Frenzy"
+  },
+  "presets": {
+    "barracuda": {
+      "look": {
+        "build": [
+          0.3,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "silver",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "back": "#6a7a88",
+            "belly": "#e0e4e8",
+            "fins": "#5a6a70",
+            "eyes": "#d0c040"
+          }
+        },
+        {
+          "name": "yellowfin",
+          "pattern": "standard",
+          "colors": {
+            "back": "#7a8890",
+            "belly": "#d0d8dc",
+            "fins": "#c8b850",
+            "eyes": "#c0c8d0"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#0f0f12",
+            "teeth": "#f2ede0"
+          },
+          "areas": {
+            "back": "back",
+            "belly": "belly",
+            "fins": "fins",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

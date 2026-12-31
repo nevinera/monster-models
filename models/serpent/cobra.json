@@ -15,6 +15,114 @@
     "black",
     "king"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "attack": "Strike",
+    "bigAttack": "Constrict",
+    "battleCry": "Hiss",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "cobra": {
+      "look": {
+        "build": [
+          0.3,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "desert",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "scales": "#5a4a2a",
+            "belly": "#e0d0a0",
+            "markings": "#1a1814",
+            "eyes": "#e04020",
+            "speck": "#3e331d"
+          }
+        },
+        {
+          "name": "black",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#1e1c1c",
+            "belly": "#3a3430",
+            "markings": "#e0d0a0",
+            "eyes": "#e0c020",
+            "speck": "#151313"
+          }
+        },
+        {
+          "name": "king",
+          "pattern": "banded",
+          "colors": {
+            "scales": "#2a2a20",
+            "belly": "#e0d090",
+            "markings": "#e0d090",
+            "band": "#e0d090",
+            "eyes": "#e04020"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#141212",
+            "teeth": "#ebe0c2"
+          },
+          "areas": {
+            "scales": {
+              "color": "scales",
+              "marks": [
+                {
+                  "kind": "spots",
+                  "color": "speck",
+                  "amount": 0.45,
+                  "size": 0.018
+                }
+              ]
+            },
+            "belly": "belly",
+            "markings": "markings",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        },
+        "banded": {
+          "colors": {
+            "dark": "#141212",
+            "teeth": "#ebe0c2"
+          },
+          "areas": {
+            "scales": {
+              "color": "scales",
+              "marks": [
+                {
+                  "kind": "stripes",
+                  "color": "band",
+                  "width": 0.04,
+                  "gap": 0.16,
+                  "wave": 0,
+                  "style": "bands"
+                }
+              ]
+            },
+            "belly": "belly",
+            "markings": "markings",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

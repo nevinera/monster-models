@@ -15,6 +15,88 @@
     "dark",
     "white"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "battleCry": "Roar",
+    "attack": "Gore",
+    "bigAttack": "Charge"
+  },
+  "presets": {
+    "stag": {
+      "look": {
+        "build": [
+          0.4,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "red",
+          "pattern": "standard",
+          "weight": 3,
+          "colors": {
+            "coat": "#8a5a34",
+            "back": "#5a3a22",
+            "belly": "#d8c4a4",
+            "eyes": "#1a1010"
+          }
+        },
+        {
+          "name": "dark",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#6a4a30",
+            "back": "#3a2618",
+            "belly": "#a08868",
+            "eyes": "#1a1010"
+          }
+        },
+        {
+          "name": "white",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#ece8e0",
+            "back": "#d8d4cc",
+            "belly": "#f4f2ee",
+            "eyes": "#a03030",
+            "antler": "#e8e0c8"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212",
+            "hoof": "#2d2828",
+            "antler": "#bfa680"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back",
+            "hooves": "hoof",
+            "antlers": "antler"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

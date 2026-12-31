@@ -14,6 +14,87 @@
     "sand",
     "red sand"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "attack": "Strike",
+    "bigAttack": "Burrow",
+    "battleCry": "Emerge",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "duneshk": {
+      "look": {
+        "build": [
+          0.4,
+          0.7
+        ]
+      },
+      "colorations": [
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "scales": "#b09060",
+            "belly": "#d8c090",
+            "markings": "#8a6a40",
+            "eyes": "#101010",
+            "speck": "#89704a"
+          }
+        },
+        {
+          "name": "red sand",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#b0704a",
+            "belly": "#d8a880",
+            "markings": "#7a4a2a",
+            "eyes": "#101010",
+            "speck": "#895739"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#141212",
+            "teeth": "#ebe0c2"
+          },
+          "areas": {
+            "scales": {
+              "color": "scales",
+              "marks": [
+                {
+                  "kind": "spots",
+                  "color": "speck",
+                  "amount": 0.55,
+                  "size": 0.03
+                }
+              ]
+            },
+            "belly": {
+              "color": "belly",
+              "marks": [
+                {
+                  "kind": "spots",
+                  "color": "speck",
+                  "amount": 0.4,
+                  "size": 0.025
+                }
+              ]
+            },
+            "markings": "markings",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

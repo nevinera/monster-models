@@ -14,6 +14,73 @@
     "river",
     "swamp"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "battleCry": "Hiss",
+    "attack": "Bite",
+    "bigAttack": "Lunge"
+  },
+  "presets": {
+    "crocodile": {
+      "look": {
+        "build": [
+          0.5,
+          0.7
+        ]
+      },
+      "colorations": [
+        {
+          "name": "river",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#3a4a2a",
+            "back": "#2a3420",
+            "belly": "#b0a878",
+            "eyes": "#c8a020"
+          }
+        },
+        {
+          "name": "swamp",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#4a4a30",
+            "back": "#2a2e20",
+            "belly": "#a09868",
+            "eyes": "#c8a020"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back",
+            "spines": "back"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

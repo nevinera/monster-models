@@ -1044,6 +1044,17 @@
       ]
     },
     {
+      "name": "hydra-brood",
+      "family": "dragon",
+      "model": "models/dragon/hydra-brood.glb",
+      "meta": "models/dragon/hydra-brood.json",
+      "colorations": [
+        "marsh",
+        "teal",
+        "violet"
+      ]
+    },
+    {
       "name": "hyena",
       "family": "canine",
       "model": "models/canine/hyena.glb",

@@ -15,6 +15,81 @@
     "black",
     "brown"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "cast": "Spray",
+    "battleCry": "Rear",
+    "hit": "Hit",
+    "death": "Death",
+    "attack": "Bite",
+    "bigAttack": "Spray"
+  },
+  "presets": {
+    "ant": {
+      "look": {
+        "build": [
+          0.4,
+          0.7
+        ],
+        "limbs": [
+          0.4,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "fire",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "carapace": "#b03a1a",
+            "markings": "#7a2a14",
+            "claws": "#2a1410",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "black",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "carapace": "#1a1414",
+            "markings": "#2a2020",
+            "claws": "#1a1010",
+            "eyes": "#2a2a2a"
+          }
+        },
+        {
+          "name": "brown",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#3a1a14",
+            "markings": "#5a2a1a",
+            "claws": "#2a1410",
+            "eyes": "#101010"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#120f0f",
+            "wings": "#d1dbe6"
+          },
+          "areas": {
+            "carapace": "carapace",
+            "markings": "markings",
+            "claws": "claws",
+            "eyes": "eyes",
+            "dark": "dark",
+            "wings": "wings"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

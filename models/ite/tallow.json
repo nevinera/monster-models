@@ -13,6 +13,59 @@
   "colorations": [
     "plain"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Walk_Loop",
+    "attack": "Attack",
+    "bigAttack": "Attack",
+    "cast": "Attack",
+    "battleCry": "Attack",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "tallow": {
+      "look": {
+        "height": [
+          1.6764,
+          1.6764
+        ],
+        "build": [
+          0.5,
+          0.5
+        ]
+      },
+      "colorations": [
+        {
+          "name": "plain",
+          "pattern": "standard",
+          "colors": {
+            "eyeWhites": "#ede6d1",
+            "dark": "#1a1008",
+            "teeth": "#efe6c8",
+            "mouth": "#ff9020",
+            "eyes": "#fff0a0",
+            "hide": "#808080"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {},
+          "areas": {
+            "eyeWhites": "eyeWhites",
+            "dark": "dark",
+            "teeth": "teeth",
+            "mouth": "mouth",
+            "eyes": "eyes",
+            "hide": "hide"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

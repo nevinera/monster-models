@@ -16,6 +16,114 @@
     "bronze",
     "ladybird"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "battleCry": "Rear",
+    "hit": "Hit",
+    "death": "Death",
+    "attack": "Bite",
+    "bigAttack": "Charge"
+  },
+  "presets": {
+    "beetle": {
+      "look": {
+        "build": [
+          0.5,
+          0.8
+        ],
+        "limbs": [
+          0.5,
+          0.8
+        ]
+      },
+      "colorations": [
+        {
+          "name": "black",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "carapace": "#1a1a1a",
+            "markings": "#2a3830",
+            "claws": "#2a2420",
+            "eyes": "#c0a020"
+          }
+        },
+        {
+          "name": "scarab",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#2a6a5a",
+            "markings": "#3a8a6a",
+            "claws": "#2a2420",
+            "eyes": "#c0a020"
+          }
+        },
+        {
+          "name": "bronze",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#6a4a20",
+            "markings": "#8a5a26",
+            "claws": "#3a3028",
+            "eyes": "#d04020"
+          }
+        },
+        {
+          "name": "ladybird",
+          "pattern": "spotted",
+          "colors": {
+            "carapace": "#141010",
+            "markings": "#c8281a",
+            "claws": "#141010",
+            "spot": "#101010",
+            "eyes": "#101010"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#120f0f",
+            "wings": "#d1dbe6"
+          },
+          "areas": {
+            "carapace": "carapace",
+            "markings": "markings",
+            "claws": "claws",
+            "eyes": "eyes",
+            "dark": "dark",
+            "wings": "wings"
+          }
+        },
+        "spotted": {
+          "colors": {
+            "dark": "#120f0f",
+            "wings": "#d1dbe6"
+          },
+          "areas": {
+            "carapace": "carapace",
+            "markings": {
+              "color": "markings",
+              "marks": [
+                {
+                  "kind": "spots",
+                  "color": "spot",
+                  "amount": 0.2,
+                  "size": 0.2
+                }
+              ]
+            },
+            "claws": "claws",
+            "eyes": "eyes",
+            "dark": "dark",
+            "wings": "wings"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

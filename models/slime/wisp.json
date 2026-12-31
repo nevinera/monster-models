@@ -16,6 +16,75 @@
     "violet",
     "gold"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Walk_Loop",
+    "attack": "Touch",
+    "bigAttack": "Flare",
+    "battleCry": "Whirl",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "wisp": {
+      "look": {
+        "build": [
+          0.4,
+          0.8
+        ]
+      },
+      "colorations": [
+        {
+          "name": "blue",
+          "pattern": "standard",
+          "colors": {
+            "jelly": "#7ad0ff",
+            "eyes": "#ffffff"
+          }
+        },
+        {
+          "name": "green",
+          "pattern": "standard",
+          "colors": {
+            "jelly": "#a0ffb0",
+            "eyes": "#f0fff0"
+          }
+        },
+        {
+          "name": "violet",
+          "pattern": "standard",
+          "colors": {
+            "jelly": "#c0a0ff",
+            "eyes": "#ffffff"
+          }
+        },
+        {
+          "name": "gold",
+          "pattern": "standard",
+          "colors": {
+            "jelly": "#ffd070",
+            "eyes": "#f0fff0"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#0d0d0f",
+            "eyeWhites": "#f2f2eb"
+          },
+          "areas": {
+            "jelly": "jelly",
+            "eyes": "eyes",
+            "dark": "dark",
+            "eyeWhites": "eyeWhites"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

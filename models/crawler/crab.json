@@ -15,6 +15,79 @@
     "blue",
     "sand"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "battleCry": "Rear",
+    "hit": "Hit",
+    "death": "Death",
+    "attack": "Pinch",
+    "bigAttack": "Crush"
+  },
+  "presets": {
+    "crab": {
+      "look": {
+        "build": [
+          0.5,
+          0.8
+        ],
+        "limbs": [
+          0.5,
+          0.8
+        ]
+      },
+      "colorations": [
+        {
+          "name": "red",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "carapace": "#b04a2a",
+            "markings": "#e0c8a0",
+            "claws": "#2a1a14",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "blue",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#4a6a7a",
+            "markings": "#e0c8a0",
+            "claws": "#2a1a14",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#b09060",
+            "markings": "#d8b890",
+            "claws": "#e0d0b0",
+            "eyes": "#101010"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#120f0f",
+            "wings": "#d1dbe6"
+          },
+          "areas": {
+            "carapace": "carapace",
+            "markings": "markings",
+            "claws": "claws",
+            "eyes": "eyes",
+            "dark": "dark",
+            "wings": "wings"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

@@ -15,6 +15,89 @@
     "scorched",
     "ash"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "battleCry": "Howl",
+    "attack": "Bite",
+    "bigAttack": "Leap",
+    "breath": "Breathe"
+  },
+  "presets": {
+    "deshaug": {
+      "look": {
+        "build": [
+          0.5,
+          0.75
+        ],
+        "flesh": "fire"
+      },
+      "colorations": [
+        {
+          "name": "rust",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#5a2a1e",
+            "back": "#2a1a14",
+            "belly": "#753727",
+            "bare": "#ff8020",
+            "eyes": "#a0ff40"
+          }
+        },
+        {
+          "name": "scorched",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#4a2420",
+            "back": "#1a1410",
+            "belly": "#602f2a",
+            "bare": "#ff8020",
+            "eyes": "#fff0a0"
+          }
+        },
+        {
+          "name": "ash",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#3a2a2a",
+            "back": "#2a1a14",
+            "belly": "#4b3737",
+            "bare": "#ff6020",
+            "eyes": "#a0ff40"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back",
+            "spines": "back",
+            "tails": "bare"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

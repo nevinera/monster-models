@@ -13,6 +13,58 @@
   "colorations": [
     "emperor"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "attack": "Peck",
+    "bigAttack": "Slide",
+    "battleCry": "Cry",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "penguin": {
+      "look": {
+        "build": [
+          0.5,
+          0.9
+        ],
+        "head": [
+          0.4,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "emperor",
+          "pattern": "standard",
+          "colors": {
+            "plumage": "#1a1c22",
+            "belly": "#f0f0ec",
+            "beak": "#e08a20",
+            "eyes": "#101010"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#0f0d0d",
+            "comb": "#c71f1a"
+          },
+          "areas": {
+            "plumage": "plumage",
+            "belly": "belly",
+            "beak": "beak",
+            "eyes": "eyes",
+            "dark": "dark",
+            "comb": "comb"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

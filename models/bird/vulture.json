@@ -14,6 +14,73 @@
     "griffon",
     "black"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Fly_Loop",
+    "attack": "Peck",
+    "bigAttack": "Pounce",
+    "battleCry": "Cry",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "vulture": {
+      "look": {
+        "build": [
+          0.5,
+          0.8
+        ],
+        "head": [
+          0.4,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "griffon",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "plumage": "#3a2e28",
+            "belly": "#c08070",
+            "beak": "#d8c8a0",
+            "eyes": "#8a2010",
+            "ruff": "#8b8481"
+          }
+        },
+        {
+          "name": "black",
+          "pattern": "standard",
+          "colors": {
+            "plumage": "#2a2420",
+            "belly": "#a87060",
+            "beak": "#c0b090",
+            "eyes": "#3a1a10",
+            "ruff": "#827f7d"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#0f0d0d",
+            "comb": "#c71f1a"
+          },
+          "areas": {
+            "plumage": "plumage",
+            "belly": "belly",
+            "beak": "beak",
+            "eyes": "eyes",
+            "dark": "dark",
+            "comb": "comb",
+            "ruff": "ruff"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

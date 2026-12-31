@@ -14,6 +14,74 @@
     "green",
     "violet"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "cast": "Hiss",
+    "battleCry": "Hiss",
+    "attack": "Bite",
+    "bigAttack": "Lunge"
+  },
+  "presets": {
+    "basilisk": {
+      "look": {
+        "build": [
+          0.5,
+          0.7
+        ]
+      },
+      "colorations": [
+        {
+          "name": "green",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#3a5a4a",
+            "back": "#8a2a2a",
+            "belly": "#a8a070",
+            "eyes": "#f0f040"
+          }
+        },
+        {
+          "name": "violet",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#4a4a5a",
+            "back": "#6a2a4a",
+            "belly": "#a8a070",
+            "eyes": "#e04020"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back",
+            "spines": "back"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

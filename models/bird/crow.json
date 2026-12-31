@@ -14,6 +14,70 @@
     "black",
     "hooded"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Fly_Loop",
+    "attack": "Peck",
+    "bigAttack": "Pounce",
+    "battleCry": "Cry",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "crow": {
+      "look": {
+        "build": [
+          0.4,
+          0.7
+        ],
+        "head": [
+          0.4,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "black",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "plumage": "#18181e",
+            "belly": "#22222a",
+            "beak": "#101012",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "hooded",
+          "pattern": "standard",
+          "colors": {
+            "plumage": "#202028",
+            "belly": "#8a8a88",
+            "beak": "#1a1a1c",
+            "eyes": "#3a2a10"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#0f0d0d",
+            "comb": "#c71f1a"
+          },
+          "areas": {
+            "plumage": "plumage",
+            "belly": "belly",
+            "beak": "beak",
+            "eyes": "eyes",
+            "dark": "dark",
+            "comb": "comb"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

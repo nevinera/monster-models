@@ -15,6 +15,80 @@
     "cobalt",
     "red-rumped"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "cast": "Web",
+    "battleCry": "Rear",
+    "hit": "Hit",
+    "death": "Death",
+    "attack": "Bite",
+    "bigAttack": "Pounce"
+  },
+  "presets": {
+    "tarantula": {
+      "look": {
+        "build": [
+          0.4,
+          0.8
+        ],
+        "limbs": [
+          0.3,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "brown",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#2e2620",
+            "markings": "#5a4030",
+            "claws": "#c07030",
+            "eyes": "#202020"
+          },
+          "weight": 2
+        },
+        {
+          "name": "cobalt",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#1a1e30",
+            "markings": "#2a3060",
+            "claws": "#3a5ab0",
+            "eyes": "#202020"
+          }
+        },
+        {
+          "name": "red-rumped",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#201a18",
+            "markings": "#a03020",
+            "claws": "#4a3a30",
+            "eyes": "#202020"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#120f0f",
+            "wings": "#d1dbe6"
+          },
+          "areas": {
+            "carapace": "carapace",
+            "markings": "markings",
+            "claws": "claws",
+            "eyes": "eyes",
+            "dark": "dark",
+            "wings": "wings"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

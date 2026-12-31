@@ -14,6 +14,65 @@
     "red-bellied",
     "black"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Swim_Loop",
+    "run": "Swim_Fast_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "attack": "Bite",
+    "bigAttack": "Thrash",
+    "battleCry": "Frenzy"
+  },
+  "presets": {
+    "piranha": {
+      "look": {
+        "build": [
+          0.5,
+          0.8
+        ]
+      },
+      "colorations": [
+        {
+          "name": "red-bellied",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "back": "#6a7078",
+            "belly": "#c03a2a",
+            "fins": "#5a5a60",
+            "eyes": "#e0a020"
+          }
+        },
+        {
+          "name": "black",
+          "pattern": "standard",
+          "colors": {
+            "back": "#2a2a30",
+            "belly": "#4a3a3a",
+            "fins": "#1a1a20",
+            "eyes": "#d03020"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#0f0f12",
+            "teeth": "#f2ede0"
+          },
+          "areas": {
+            "back": "back",
+            "belly": "belly",
+            "fins": "fins",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

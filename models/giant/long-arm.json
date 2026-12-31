@@ -14,6 +14,67 @@
     "moss",
     "ash"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Walk_Loop",
+    "attack": "Attack",
+    "bigAttack": "Attack",
+    "cast": "Attack",
+    "battleCry": "Attack",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "long-arm": {
+      "look": {
+        "build": [
+          0.4,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "moss",
+          "pattern": "standard",
+          "colors": {
+            "eyeWhites": "#ede6d1",
+            "dark": "#140e0c",
+            "teeth": "#d8cfb4",
+            "hide": "#6f7458",
+            "mouth": "#3e4a2a",
+            "eyes": "#e0c040"
+          }
+        },
+        {
+          "name": "ash",
+          "pattern": "standard",
+          "colors": {
+            "eyeWhites": "#ede6d1",
+            "dark": "#140e0c",
+            "teeth": "#d8cfb4",
+            "hide": "#7d7670",
+            "mouth": "#4a403a",
+            "eyes": "#ff9a40"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {},
+          "areas": {
+            "eyeWhites": "eyeWhites",
+            "dark": "dark",
+            "teeth": "teeth",
+            "mouth": "mouth",
+            "eyes": "eyes",
+            "hide": "hide"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

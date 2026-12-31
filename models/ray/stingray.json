@@ -14,6 +14,90 @@
     "brown",
     "spotted"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Swim_Loop",
+    "run": "Swim_Fast_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "attack": "Sting",
+    "bigAttack": "Smother",
+    "battleCry": "Flare"
+  },
+  "presets": {
+    "stingray": {
+      "look": {
+        "build": [
+          0.4,
+          0.7
+        ]
+      },
+      "colorations": [
+        {
+          "name": "brown",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "back": "#6a5a48",
+            "belly": "#e0d8c8",
+            "fins": "#3a3028",
+            "eyes": "#d0a030"
+          }
+        },
+        {
+          "name": "spotted",
+          "pattern": "spotted",
+          "colors": {
+            "back": "#2a2a34",
+            "belly": "#e8e8e0",
+            "fins": "#2a2a34",
+            "spot": "#e8e8e0",
+            "eyes": "#202020"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#0f0f12",
+            "teeth": "#f2ede0"
+          },
+          "areas": {
+            "back": "back",
+            "belly": "belly",
+            "fins": "fins",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        },
+        "spotted": {
+          "colors": {
+            "dark": "#0f0f12",
+            "teeth": "#f2ede0"
+          },
+          "areas": {
+            "back": {
+              "color": "back",
+              "marks": [
+                {
+                  "kind": "spots",
+                  "color": "spot",
+                  "amount": 0.3,
+                  "size": 0.04
+                }
+              ]
+            },
+            "belly": "belly",
+            "fins": "fins",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

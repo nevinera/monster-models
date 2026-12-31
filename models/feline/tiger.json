@@ -16,6 +16,131 @@
     "white",
     "golden"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "battleCry": "Roar",
+    "attack": "Swipe",
+    "bigAttack": "Pounce"
+  },
+  "presets": {
+    "tiger": {
+      "look": {
+        "build": [
+          0.45,
+          0.7
+        ]
+      },
+      "colorations": [
+        {
+          "name": "bengal",
+          "pattern": "standard",
+          "weight": 3,
+          "colors": {
+            "coat": "#d07a2a",
+            "back": "#1a1410",
+            "belly": "#ece0c8",
+            "eyes": "#c8a040",
+            "stripe": "#120e0b"
+          }
+        },
+        {
+          "name": "siberian",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#d89050",
+            "back": "#2a1a10",
+            "belly": "#f0e4d0",
+            "eyes": "#c8a040",
+            "stripe": "#1d120b"
+          }
+        },
+        {
+          "name": "white",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#e8e6de",
+            "back": "#3a3430",
+            "belly": "#f4f2ea",
+            "eyes": "#80b0d0",
+            "stripe": "#2a2622"
+          }
+        },
+        {
+          "name": "golden",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#e8c070",
+            "back": "#8a5a2a",
+            "belly": "#f4ead4",
+            "eyes": "#c8a040",
+            "stripe": "#a06a30"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "groups": {
+            "striped": [
+              "coat",
+              "back",
+              "crown",
+              "tail"
+            ]
+          },
+          "areas": {
+            "everything": "coat",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back",
+            "tailTip": "stripe",
+            "striped": {
+              "color": "coat",
+              "marks": [
+                {
+                  "kind": "stripes",
+                  "color": "stripe",
+                  "width": 0.07,
+                  "gap": 0.09,
+                  "wave": 0.15,
+                  "break": 0.1
+                }
+              ]
+            },
+            "legs": {
+              "color": "coat",
+              "marks": [
+                {
+                  "kind": "stripes",
+                  "color": "stripe",
+                  "width": 0.07,
+                  "gap": 0.09,
+                  "wave": 0.15,
+                  "break": 0.25,
+                  "across": "horizontal"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

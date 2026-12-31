@@ -15,6 +15,80 @@
     "hornet",
     "scarlet"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Fly_Loop",
+    "battleCry": "Buzz",
+    "hit": "Hit",
+    "death": "Death",
+    "attack": "Sting",
+    "bigAttack": "Dive"
+  },
+  "presets": {
+    "wasp": {
+      "look": {
+        "build": [
+          0.4,
+          0.7
+        ],
+        "limbs": [
+          0.4,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "yellowjacket",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "carapace": "#1a1614",
+            "markings": "#e0b020",
+            "claws": "#1a1410",
+            "eyes": "#2a1a10"
+          }
+        },
+        {
+          "name": "hornet",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#2a2018",
+            "markings": "#d09a20",
+            "claws": "#1a1410",
+            "eyes": "#802020"
+          }
+        },
+        {
+          "name": "scarlet",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#1a1614",
+            "markings": "#c04020",
+            "claws": "#1a1410",
+            "eyes": "#2a1a10"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#120f0f",
+            "wings": "#d1dbe6"
+          },
+          "areas": {
+            "carapace": "carapace",
+            "markings": "markings",
+            "claws": "claws",
+            "eyes": "eyes",
+            "dark": "dark",
+            "wings": "wings"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

@@ -15,6 +15,80 @@
     "ghost",
     "bone"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "cast": "Web",
+    "battleCry": "Rear",
+    "hit": "Hit",
+    "death": "Death",
+    "attack": "Bite",
+    "bigAttack": "Pounce"
+  },
+  "presets": {
+    "cave-spider": {
+      "look": {
+        "build": [
+          0.4,
+          0.8
+        ],
+        "limbs": [
+          0.3,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pale",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#c4bcac",
+            "markings": "#9a9080",
+            "claws": "#7a7060",
+            "eyes": "#e8e0d0"
+          },
+          "weight": 2
+        },
+        {
+          "name": "ghost",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#a8b4bc",
+            "markings": "#8494a0",
+            "claws": "#6a7884",
+            "eyes": "#e0f0ff"
+          }
+        },
+        {
+          "name": "bone",
+          "pattern": "standard",
+          "colors": {
+            "carapace": "#d8ccb0",
+            "markings": "#b0a080",
+            "claws": "#8a7a5a",
+            "eyes": "#f0e0c0"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#120f0f",
+            "wings": "#d1dbe6"
+          },
+          "areas": {
+            "carapace": "carapace",
+            "markings": "markings",
+            "claws": "claws",
+            "eyes": "eyes",
+            "dark": "dark",
+            "wings": "wings"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

@@ -22,6 +22,147 @@
     "silver",
     "twilight"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Fly_Loop",
+    "attack": "Bite",
+    "bigAttack": "Tail_Sweep",
+    "breath": "Breath",
+    "battleCry": "Roar",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "dragon": {
+      "look": {
+        "build": [
+          0.4,
+          0.7
+        ]
+      },
+      "colorations": [
+        {
+          "name": "red",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "scales": "#8a2a1e",
+            "belly": "#c8a070",
+            "horns": "#e0d6b8",
+            "eyes": "#f0c020"
+          }
+        },
+        {
+          "name": "black",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#24242a",
+            "belly": "#4a4038",
+            "horns": "#c8c0a8",
+            "eyes": "#c0e040"
+          }
+        },
+        {
+          "name": "green",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#3a6a34",
+            "belly": "#b0a060",
+            "horns": "#3a3430",
+            "eyes": "#e0c020"
+          }
+        },
+        {
+          "name": "blue",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#2a4a8a",
+            "belly": "#a8b8c8",
+            "horns": "#e0dccc",
+            "eyes": "#e0f0ff"
+          }
+        },
+        {
+          "name": "white",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#dcdcd8",
+            "belly": "#c8d0d8",
+            "horns": "#a8b0b8",
+            "eyes": "#60a0e0"
+          }
+        },
+        {
+          "name": "gold",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#c8a040",
+            "belly": "#f0d890",
+            "horns": "#8a6a30",
+            "eyes": "#f06020"
+          }
+        },
+        {
+          "name": "bronze",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#8a6030",
+            "belly": "#c09060",
+            "horns": "#4a3020",
+            "eyes": "#40c0c0"
+          }
+        },
+        {
+          "name": "copper",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#a8582a",
+            "belly": "#d09060",
+            "horns": "#5a3a20",
+            "eyes": "#40c080"
+          }
+        },
+        {
+          "name": "silver",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#a8acb4",
+            "belly": "#dcdcd8",
+            "horns": "#5a5e66",
+            "eyes": "#4060c0"
+          }
+        },
+        {
+          "name": "twilight",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#4a2a6a",
+            "belly": "#8a7aa0",
+            "horns": "#2a2030",
+            "eyes": "#e040e0"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#141212",
+            "teeth": "#ebe6d1"
+          },
+          "areas": {
+            "scales": "scales",
+            "belly": "belly",
+            "horns": "horns",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

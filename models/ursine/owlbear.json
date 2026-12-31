@@ -15,6 +15,97 @@
     "tawny",
     "snowy"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "cast": "Roar",
+    "battleCry": "Roar",
+    "attack": "Bite",
+    "bigAttack": "Rear"
+  },
+  "presets": {
+    "owlbear": {
+      "look": {
+        "build": [
+          0.5,
+          0.8
+        ]
+      },
+      "colorations": [
+        {
+          "name": "brown",
+          "pattern": "standard",
+          "weight": 3,
+          "colors": {
+            "coat": "#6a5038",
+            "back": "#8a7050",
+            "belly": "#8a6849",
+            "bare": "#d8b850",
+            "eyes": "#f0c020",
+            "disc": "#b7a493"
+          }
+        },
+        {
+          "name": "tawny",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#7a6a50",
+            "back": "#5a4a3a",
+            "belly": "#9f8a68",
+            "bare": "#d8b850",
+            "eyes": "#f0c020",
+            "disc": "#c3b7a4"
+          }
+        },
+        {
+          "name": "snowy",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#e0dcd0",
+            "back": "#f0ece4",
+            "belly": "#d0c8b8",
+            "bare": "#d8b850",
+            "eyes": "#f0c020",
+            "disc": "#ded9d0"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back",
+            "beak": "bare",
+            "head": "back",
+            "disc": "disc",
+            "rim": {
+              "color": "coat",
+              "tone": 0.6
+            }
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

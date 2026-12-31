@@ -15,6 +15,76 @@
     "sky",
     "sun"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Fly_Loop",
+    "attack": "Strike",
+    "bigAttack": "Constrict",
+    "battleCry": "Hiss",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "coatl": {
+      "look": {
+        "build": [
+          0.3,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "jade",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "scales": "#2a8a5a",
+            "belly": "#e0c040",
+            "markings": "#c03030",
+            "eyes": "#e0c020"
+          }
+        },
+        {
+          "name": "sky",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#3a7a8a",
+            "belly": "#e0a040",
+            "markings": "#3050c0",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "sun",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#d0a030",
+            "belly": "#e04020",
+            "markings": "#3060c0",
+            "eyes": "#101010"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#141212",
+            "teeth": "#ebe0c2"
+          },
+          "areas": {
+            "scales": "scales",
+            "belly": "belly",
+            "markings": "markings",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

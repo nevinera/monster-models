@@ -15,6 +15,85 @@
     "black-maned",
     "white"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "battleCry": "Roar",
+    "attack": "Swipe",
+    "bigAttack": "Pounce"
+  },
+  "presets": {
+    "lion": {
+      "look": {
+        "build": [
+          0.45,
+          0.7
+        ]
+      },
+      "colorations": [
+        {
+          "name": "tawny",
+          "pattern": "standard",
+          "weight": 3,
+          "colors": {
+            "coat": "#c89a58",
+            "back": "#7a4a20",
+            "belly": "#e3ceac",
+            "eyes": "#c8a040"
+          }
+        },
+        {
+          "name": "black-maned",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#c09050",
+            "back": "#2a1c14",
+            "belly": "#e0c8a0",
+            "eyes": "#b09030"
+          }
+        },
+        {
+          "name": "white",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#e8e0d0",
+            "back": "#d8c8a8",
+            "belly": "#f4efe4",
+            "eyes": "#80a8c0"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back",
+            "mane": "back",
+            "tuft": "back"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

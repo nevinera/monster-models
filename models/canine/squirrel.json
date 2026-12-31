@@ -15,6 +15,92 @@
     "grey",
     "black"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "battleCry": "Roar",
+    "attack": "Bite",
+    "bigAttack": "Leap"
+  },
+  "presets": {
+    "squirrel": {
+      "look": {
+        "build": [
+          0.4,
+          0.7
+        ],
+        "limbs": [
+          0.5,
+          0.8
+        ],
+        "head": [
+          0.5,
+          0.7
+        ]
+      },
+      "colorations": [
+        {
+          "name": "red",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#a0582a",
+            "back": "#b0682e",
+            "belly": "#e8d8c0",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "grey",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#7a7a78",
+            "back": "#8a8a88",
+            "belly": "#e0dcd4",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "black",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#2a2424",
+            "back": "#3a302c",
+            "belly": "#3a3030",
+            "eyes": "#101010"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "back",
+            "tails": "back"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

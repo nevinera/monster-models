@@ -16,6 +16,138 @@
     "grey",
     "snowy"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Fly_Loop",
+    "attack": "Peck",
+    "bigAttack": "Pounce",
+    "battleCry": "Cry",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "owl": {
+      "look": {
+        "build": [
+          0.5,
+          0.9
+        ],
+        "head": [
+          0.6,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "tawny",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "plumage": "#7a5a3a",
+            "belly": "#d8c8a8",
+            "beak": "#3a3028",
+            "eyes": "#f0b020",
+            "disc": "#e2d9c8"
+          }
+        },
+        {
+          "name": "barn",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "plumage": "#c8a070",
+            "belly": "#f0e8d8",
+            "beak": "#d8c8b0",
+            "eyes": "#101010",
+            "disc": "#efebe2"
+          }
+        },
+        {
+          "name": "grey",
+          "pattern": "standard",
+          "colors": {
+            "plumage": "#8a7a6a",
+            "belly": "#c8c0b4",
+            "beak": "#504030",
+            "eyes": "#e08010",
+            "disc": "#d9d5ce"
+          }
+        },
+        {
+          "name": "snowy",
+          "pattern": "speckled",
+          "colors": {
+            "plumage": "#e8e4dc",
+            "belly": "#f0ece4",
+            "speck": "#2a2624",
+            "beak": "#3a3028",
+            "eyes": "#f0c020",
+            "disc": "#efede9"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#0f0d0d",
+            "comb": "#c71f1a"
+          },
+          "areas": {
+            "plumage": "plumage",
+            "belly": "belly",
+            "beak": "beak",
+            "eyes": "eyes",
+            "dark": "dark",
+            "comb": "comb",
+            "disc": "disc",
+            "rim": {
+              "color": "plumage",
+              "tone": 0.6
+            }
+          }
+        },
+        "speckled": {
+          "colors": {
+            "dark": "#0f0d0d",
+            "comb": "#c71f1a"
+          },
+          "areas": {
+            "plumage": {
+              "color": "plumage",
+              "marks": [
+                {
+                  "kind": "speckled",
+                  "color": "speck",
+                  "amount": 0.2
+                }
+              ]
+            },
+            "belly": {
+              "color": "belly",
+              "marks": [
+                {
+                  "kind": "speckled",
+                  "color": "speck",
+                  "amount": 0.15
+                }
+              ]
+            },
+            "beak": "beak",
+            "eyes": "eyes",
+            "dark": "dark",
+            "comb": "comb",
+            "disc": "disc",
+            "rim": {
+              "color": "plumage",
+              "tone": 0.6
+            }
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

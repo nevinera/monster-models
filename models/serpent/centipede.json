@@ -15,6 +15,75 @@
     "tiger",
     "black"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "attack": "Strike",
+    "bigAttack": "Constrict",
+    "battleCry": "Hiss",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "centipede": {
+      "look": {
+        "build": [
+          0.4,
+          0.7
+        ]
+      },
+      "colorations": [
+        {
+          "name": "giant red",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "scales": "#7a3a1a",
+            "belly": "#c08040",
+            "markings": "#2a1a10",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "tiger",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#5a2a1a",
+            "belly": "#b07030",
+            "markings": "#e0a040",
+            "eyes": "#101010"
+          }
+        },
+        {
+          "name": "black",
+          "pattern": "standard",
+          "colors": {
+            "scales": "#2a2420",
+            "belly": "#c08040",
+            "markings": "#c03020",
+            "eyes": "#101010"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "dark": "#141212",
+            "teeth": "#ebe0c2"
+          },
+          "areas": {
+            "scales": "scales",
+            "belly": "belly",
+            "markings": "markings",
+            "eyes": "eyes",
+            "dark": "dark",
+            "teeth": "teeth"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

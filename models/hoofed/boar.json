@@ -15,6 +15,89 @@
     "black",
     "red"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "battleCry": "Roar",
+    "attack": "Gore",
+    "bigAttack": "Charge"
+  },
+  "presets": {
+    "boar": {
+      "look": {
+        "build": [
+          0.5,
+          0.8
+        ]
+      },
+      "colorations": [
+        {
+          "name": "wild",
+          "pattern": "standard",
+          "weight": 3,
+          "colors": {
+            "coat": "#4a3a30",
+            "back": "#2a2420",
+            "belly": "#604b3e",
+            "bare": "#8a6a60",
+            "eyes": "#2a1a10"
+          }
+        },
+        {
+          "name": "black",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#2a2622",
+            "back": "#1e1a18",
+            "belly": "#3a3430",
+            "bare": "#7a5a50",
+            "eyes": "#2a1a10"
+          }
+        },
+        {
+          "name": "red",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#8a5a3a",
+            "back": "#5a3a24",
+            "belly": "#a87a58",
+            "bare": "#9a7060",
+            "eyes": "#2a1a10"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "hoof": "#2d2828",
+            "tusk": "#e6dbb8"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "bare",
+            "ears": "back",
+            "tuft": "back",
+            "hooves": "hoof",
+            "tusks": "tusk"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

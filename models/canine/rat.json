@@ -16,6 +16,98 @@
     "black",
     "white"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "hit": "Hit",
+    "death": "Death",
+    "battleCry": "Roar",
+    "attack": "Bite",
+    "bigAttack": "Leap"
+  },
+  "presets": {
+    "rat": {
+      "look": {
+        "build": [
+          0.5,
+          0.8
+        ]
+      },
+      "colorations": [
+        {
+          "name": "brown",
+          "pattern": "standard",
+          "weight": 3,
+          "colors": {
+            "coat": "#6a5a48",
+            "back": "#4a3e30",
+            "belly": "#a89a86",
+            "bare": "#c89090",
+            "eyes": "#1a1010"
+          }
+        },
+        {
+          "name": "grey",
+          "pattern": "standard",
+          "weight": 2,
+          "colors": {
+            "coat": "#5a524a",
+            "back": "#3a3430",
+            "belly": "#8a8076",
+            "bare": "#c89090",
+            "eyes": "#1a1010"
+          }
+        },
+        {
+          "name": "black",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#2a2626",
+            "back": "#1e1c1c",
+            "belly": "#3a3434",
+            "bare": "#b08080",
+            "eyes": "#1a1010"
+          }
+        },
+        {
+          "name": "white",
+          "pattern": "standard",
+          "colors": {
+            "coat": "#ece8e0",
+            "back": "#e0dcd4",
+            "belly": "#f4f2ee",
+            "bare": "#e0a8a8",
+            "eyes": "#d02020"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {
+            "pupil": "#141212",
+            "nose": "#141212"
+          },
+          "areas": {
+            "everything": "coat",
+            "back": "back",
+            "crown": "back",
+            "lower": "belly",
+            "limbs": "coat",
+            "shins": {
+              "color": "coat",
+              "tone": 0.85
+            },
+            "eyes": "eyes",
+            "pupils": "pupil",
+            "nose": "nose",
+            "ears": "bare",
+            "tails": "bare"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,

@@ -14,6 +14,67 @@
     "old bone",
     "charnel"
   ],
+  "roles": {
+    "idle": "Idle_Loop",
+    "walk": "Walk_Loop",
+    "run": "Run_Fwd_Loop",
+    "fly": "Walk_Loop",
+    "attack": "Attack",
+    "bigAttack": "Attack",
+    "cast": "Attack",
+    "battleCry": "Attack",
+    "hit": "Hit",
+    "death": "Death"
+  },
+  "presets": {
+    "ossuary": {
+      "look": {
+        "build": [
+          0.4,
+          0.6
+        ]
+      },
+      "colorations": [
+        {
+          "name": "old bone",
+          "pattern": "standard",
+          "colors": {
+            "eyeWhites": "#ede6d1",
+            "dark": "#140e0c",
+            "teeth": "#cfc6a8",
+            "hide": "#8a8070",
+            "mouth": "#4a3a30",
+            "eyes": "#a0ff80"
+          }
+        },
+        {
+          "name": "charnel",
+          "pattern": "standard",
+          "colors": {
+            "eyeWhites": "#ede6d1",
+            "dark": "#140e0c",
+            "teeth": "#b8a888",
+            "hide": "#7a6a58",
+            "mouth": "#3a2a20",
+            "eyes": "#ff7040"
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "colors": {},
+          "areas": {
+            "eyeWhites": "eyeWhites",
+            "dark": "dark",
+            "teeth": "teeth",
+            "mouth": "mouth",
+            "eyes": "eyes",
+            "hide": "hide"
+          }
+        }
+      }
+    }
+  },
   "game": {
     "sliders": {
       "build": 0.5,
