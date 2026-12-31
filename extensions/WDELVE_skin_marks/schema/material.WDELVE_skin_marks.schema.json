@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "material.WDELVE_skin_marks.schema.json",
+  "title": "WDELVE_skin_marks glTF Material Extension",
+  "type": "object",
+  "description": "The marks a shader draws over a material's faces, such as spots, stripes, seams and cracks.",
+  "properties": {
+    "base": {
+      "type": "array",
+      "description": "The material's color under its marks, linear RGB. baseColorFactor holds it with the marks' colors mixed in.",
+      "items": {"type": "number", "minimum": 0, "maximum": 1},
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "marks": {
+      "type": "array",
+      "description": "The marks, drawn in order, each over the last.",
+      "items": {"$ref": "#/$defs/mark"},
+      "minItems": 1
+    },
+    "extensions": {},
+    "extras": {}
+  },
+  "required": ["base", "marks"],
+  "$defs": {
+    "mark": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "type": "string",
+          "description": "The pattern.",
+          "enum": [
+            "spots-round", "spots-rosette", "spots-dapple", "spots-reticulated",
+            "patches-piebald", "patches-mottled", "patches-splash",
+            "stripes-tiger", "stripes-mackerel", "stripes-bands", "stripes-brindle",
+            "stripes-dorsal", "stripes-angular", "stripes-tattoo",
+            "seams", "cracks"
+          ]
+        },
+        "color": {
+          "type": "array",
+          "description": "The mark's color, linear RGB.",
+          "items": {"type": "number", "minimum": 0, "maximum": 1},
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "scale": {"type": "number", "exclusiveMinimum": 0, "description": "The pattern's size, in meters."},
+        "a": {"type": "number", "minimum": 0, "maximum": 32, "default": 0, "description": "The style's first setting."},
+        "b": {"type": "number", "minimum": 0, "maximum": 32, "default": 0, "description": "The style's second setting."},
+        "seed": {"type": "number", "minimum": 0, "default": 0, "description": "A whole number that moves the pattern."}
+      },
+      "required": ["style", "color", "scale"]
+    }
+  }
+}

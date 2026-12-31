@@ -29,6 +29,7 @@ It needs a server, since it reads `manifest.json`. Pick a coloration and a clip 
 - `models/<family>/<body>.glb` is the model, and `models/<family>/<body>.json` beside it holds
   what glTF has no place for. [FORMAT.md](FORMAT.md) says how both are laid out.
 - `index.html` is the viewer.
+- `extensions/WDELVE_skin_marks` is the spec of the glTF extension the models' marks are in.
 
 Any tool that reads glTF opens the models: Blender, three.js, Babylon.js, Godot and others.
 Tools that know `KHR_materials_variants` switch colorations.

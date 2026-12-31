@@ -35,6 +35,7 @@
     <h1 id="name">Monster models</h1>
     <label>Coloration <select id="coloration"></select></label>
     <label>Faceted <input id="faceted" type="checkbox"></label>
+    <label>Marks <input id="marks" type="checkbox" checked></label>
     <label>Clip <select id="clip"></select></label>
   </header>
   <model-viewer id="view" camera-controls autoplay shadow-intensity="1" exposure="1.1"
@@ -92,6 +93,99 @@ function shading() {
 faceted.addEventListener("change", shading);
 view.addEventListener("load", shading);
 view.addEventListener("variant-applied", shading);
+
+// Marks: each material's WDELVE_skin_marks drawn by its shader with marks.glsl, as the game draws
+// them (extensions/WDELVE_skin_marks says how). Without it, the materials' own colors have them
+// mixed in.
+const STYLES = ["spots-round", "spots-rosette", "spots-dapple", "spots-reticulated",
+  "patches-piebald", "patches-mottled", "patches-splash", "stripes-tiger", "stripes-mackerel",
+  "stripes-bands", "stripes-brindle", "stripes-dorsal", "stripes-angular", "stripes-tattoo",
+  "seams", "cracks"];
+const skin_mark_style = (name) => STYLES.indexOf(name) + 1;
+const marksGlsl = await (await fetch("extensions/WDELVE_skin_marks/marks.glsl")).text();
+const shownMarks = document.getElementById("marks");
+
+function marked(material, laid) {
+  const ext = material.userData?.gltfExtensions?.WDELVE_skin_marks;
+  if (!ext || material.userData.skinMarked) return;
+  material.userData.skinMarked = true;
+  const two = [0, 1].map((k) => ext.marks[k]);
+  const uniforms = {
+    skinOn: { value: shownMarks.checked ? 1 : 0 },
+    skinBase: { value: ext.base },
+    skinStyle: { value: two.map((m) => (m ? skin_mark_style(m.style) : 0)) },
+    skinColor: { value: two.flatMap((m) => m?.color ?? [0, 0, 0]) },
+    skinSet: { value: two.flatMap((m) => (m ? [m.scale, m.a ?? 0, m.b ?? 0, m.seed ?? 0] : [0, 0, 0, 0])) },
+  };
+  material.userData.skinUniforms = uniforms;
+  material.customProgramCacheKey = () => `skin-marks-${laid}`;
+  material.onBeforeCompile = (shader) => {
+    Object.assign(shader.uniforms, uniforms);
+    shader.vertexShader = shader.vertexShader
+      .replace("#include <common>", `#include <common>
+${laid ? "attribute vec3 wdelveLaid;" : ""}
+varying vec3 vSkinAt;
+varying float vSkinUp;`)
+      .replace("#include <begin_vertex>", `#include <begin_vertex>
+vSkinAt = ${laid ? "wdelveLaid" : "position"};
+vSkinUp = normalize(normal).y;`);
+    const out = shader.fragmentShader.includes("#include <opaque_fragment>")
+      ? "#include <opaque_fragment>" : "#include <output_fragment>";
+    shader.fragmentShader = shader.fragmentShader
+      .replace("#include <common>", `#include <common>
+varying vec3 vSkinAt;
+varying float vSkinUp;
+uniform int skinOn;
+uniform vec3 skinBase;
+uniform int skinStyle[2];
+uniform vec3 skinColor[2];
+uniform vec4 skinSet[2];
+${marksGlsl}`)
+      .replace("#include <color_fragment>", `#include <color_fragment>
+vec3 skinGlow = vec3(0.0);
+float skinShine = 0.0;
+if (skinOn == 1) {
+  diffuseColor.rgb *= skinBase / max(diffuse, vec3(1.0e-4));
+  for (int k = 0; k < 2; k++) {
+    vec4 s = skinSet[k];
+    float m = skin_mark(vSkinAt, s.x, skinStyle[k], s.y, s.z, s.w, vSkinUp);
+    diffuseColor.rgb = mix(diffuseColor.rgb, skinColor[k], m);
+    if (skinStyle[k] == 16) { skinGlow = skinColor[k] * 1.6; skinShine = max(skinShine, m); }
+  }
+}`)
+      .replace(out, `outgoingLight = mix(outgoingLight, skinGlow, skinShine);
+${out}`);
+  };
+  material.needsUpdate = true;
+}
+
+function marks() {
+  const key = Object.getOwnPropertySymbols(view).find((s) => s.description === "scene");
+  const scene = key && view[key];
+  if (!scene) return;
+  scene.traverse((m) => {
+    if (!m.isMesh) return;
+    const g = m.geometry;
+    const second = g.attributes.uv1 ?? g.attributes.uv2;
+    const laid = !!(g.attributes.uv && second);
+    if (laid && !g.attributes.wdelveLaid) {
+      // A serpent laid out straight: across and along in TEXCOORD_0, up in TEXCOORD_1.
+      const a = g.attributes.uv, b = second, n = a.count, at = new Float32Array(n * 3);
+      for (let i = 0; i < n; i++) at.set([a.getX(i), b.getX(i), a.getY(i)], i * 3);
+      // The scene's own attribute class, so it's one its three.js knows.
+      g.setAttribute("wdelveLaid", new g.attributes.position.constructor(at, 3));
+    }
+    for (const mat of [m.material].flat()) {
+      marked(mat, laid);
+      const u = mat.userData.skinUniforms;
+      if (u) u.skinOn.value = shownMarks.checked ? 1 : 0;
+    }
+  });
+  scene.queueRender?.();
+}
+view.addEventListener("load", marks);
+view.addEventListener("variant-applied", marks);
+shownMarks.addEventListener("change", marks);
 clip.addEventListener("change", () => { view.animationName = clip.value; view.play(); });
 
 const manifest = await (await fetch("manifest.json")).json();

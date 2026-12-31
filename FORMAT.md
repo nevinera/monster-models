@@ -25,19 +25,26 @@ A tool that doesn't know them still shows the model correctly in its first color
 - **The `fixed` material** is white. Faces built in a color of their own use it, with their
   color in `COLOR_0`.
 - A material's extras can also hold:
-  - `marks`: spots, stripes or bars the body draws itself, each with its `style`, `area`,
-    `tone`, `scale`, `a`, `b` and `seed`.
+  - `marks`: the frame's own marks by area and tone, in the frame's units, which WanderDelve
+    repaints them from. To draw a model's marks, read its `WDELVE_skin_marks` instead.
   - `only`: `true` where those marks replace the coloration's own.
   - `plain`: an area to paint the faces in instead, when the coloration patches that area.
   - `lift`: what a near-black iris becomes, `brown` or `yellow`, so the pupil shows.
   - `tint`: shares of the area's color, for faces colored that way rather than by tone. Their
     `COLOR_0` holds the shares instead of a grey.
 
+## Marks
+
+A material with spots, stripes, patches, seams or cracks lists them in its `WDELVE_skin_marks`
+extension, which a shader draws at the model's rest position. Its spec, schema and reference
+shader are in [extensions/WDELVE_skin_marks](extensions/WDELVE_skin_marks). A viewer without it
+shows the marks' colors mixed into the material's own. The viewer here draws them.
+
 ## Colorations
 
 - Each coloration is a variant in `KHR_materials_variants`. The first is the materials' own.
 - A variant's extras hold the coloration's record and its pattern's `rules`: the colors,
-  tones and marks of each area. A game that draws marks reads them from here.
+  tones and marks of each area.
 
 ## Serpents
 
