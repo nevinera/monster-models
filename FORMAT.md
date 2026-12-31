@@ -61,6 +61,15 @@ can also draw creatures faceted, every face flat; a tool's flat shading shows th
 ## Clips
 
 Each model carries its own clips as glTF animations, sampled 30 times a second.
+The `.json`'s `roles` name the clip a game plays for each thing a creature does: `idle`, `walk`,
+`run`, `hit`, `death`, `cast`, `battleCry`, `attack` and `bigAttack`.
+
+## Presets
+
+The `.json`'s `presets` hold each creature drawn from the model, by name: its `look`, a range
+`[least, most]` for each slider it sets and the values of its options, and the `colorations`
+and `patterns` that paint it, as WanderDelve's body files have them
+([body.schema.json](https://github.com/wanderdelve/wander_delve/blob/main/schema/body.schema.json)).
 
 ## The `.json` beside each model
 
@@ -73,6 +82,8 @@ Each model carries its own clips as glTF animations, sampled 30 times a second.
   "credits": [{"what": "shape, paint and clips", "by": "WanderDelve's creature builder"}],
   "height": 0.84,
   "colorations": ["grey", "timber", "arctic", "black"],
+  "roles": {"idle": "Idle_Loop", "walk": "Walk_Loop", "attack": "Bite"},
+  "presets": {"wolf": {"look": {"build": [0.4, 0.6]}, "colorations": [], "patterns": {}}},
   "game": {}
 }
 ```
