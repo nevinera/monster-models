@@ -1,0 +1,25 @@
+[package]
+name = "monster-models"
+version = "0.1.0"
+description = "Builds this repo's creatures. Only for making the models: games read the models, not this."
+edition = "2024"
+rust-version = "1.100"
+license = "CC0-1.0"
+publish = false
+
+# Built on its own, not as part of any other workspace.
+[workspace]
+
+[[bin]]
+name = "make-monsters"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.105"
+glam = { version = "0.30.10", features = ["bytemuck"] }
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+# The people's builders, which the creatures on a person's body and some beasts build on.
+character-models = { git = "file:///Users/delve-cluster/src/nev/delve/left/tmp/repos/character-models", rev = "a2fd712" }
+# The reader the game draws the models with, which these builders write for.
+wanderdelve-models = { git = "file:///Users/delve-cluster/src/nev/delve/left", rev = "7d2619a0" }
+

@@ -40,3 +40,17 @@ The models are the authority. Edit one in any tool, keeping the conventions in
 from these files with `wanderdelve-render import <this folder> --out <assets folder>`. The import
 leaves out the `humanoid` family: the game builds those on its people's bodies, which live in
 [character-models](https://github.com/nevinera/character-models).
+
+## Making them again
+
+The models are made by the builder in [`builder/`](builder), a Rust crate used only to make
+them: a game reads the models, not the builder. It builds on the people's builder in
+character-models and on `wanderdelve-models`, the reader WanderDelve draws them with. To write
+them again, over any changes made by hand:
+
+```sh
+cd builder
+cargo run --release -- <stock-models folder> ..
+```
+
+The stock-models package gives the bodies and clips.
