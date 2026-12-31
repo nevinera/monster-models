@@ -21,6 +21,8 @@
   select { font: inherit; }
   model-viewer { flex: 1; width: 100%; background: radial-gradient(#3a3f45, #1d1f22); }
   footer { padding: 0.4rem 1rem; font-size: 0.8rem; color: #888; }
+  #preset { padding: 0.3rem 1rem; font-size: 0.85rem; color: #aaa; background: #1a1c1f; }
+  #preset b { color: #ddd; font-weight: 600; }
   footer a { color: #9bc; }
   @media (max-width: 40rem) {
     body { flex-direction: column-reverse; }
@@ -38,6 +40,7 @@
     <label>Marks <input id="marks" type="checkbox" checked></label>
     <label>Clip <select id="clip"></select></label>
   </header>
+  <div id="preset"></div>
   <model-viewer id="view" camera-controls autoplay shadow-intensity="1" exposure="1.1"
     environment-image="neutral" alt="A monster model"></model-viewer>
   <footer>
@@ -55,7 +58,40 @@ const options = (select, names, chosen) => {
   select.replaceChildren(...names.map((n) => new Option(n, n, false, n === chosen)));
 };
 
+// A creature drawn from the model: its preset, the look it's picked from. Its ranges sit round
+// the model's own shape; its height and colorations are shown here, and picking one sizes the
+// model within its height and paints it in a coloration by weight, as a game deals them out.
+let meta = null;
+const describe = (v) => Array.isArray(v) && typeof v[0] === "number" ? `${v[0]}-${v[1]}` : [v].flat().join(" or ");
+function presetLine() {
+  const el = document.getElementById("preset");
+  const presets = Object.entries(meta?.presets ?? {});
+  if (!presets.length) { el.replaceChildren(); return; }
+  const [name, p] = presets[0];
+  const { height, ...rest } = p.look;
+  const parts = [`<b>Preset ${name}</b>`];
+  if (height) parts.push(`height ${height.map((h) => h.toFixed(2)).join("-")} m`);
+  const settings = Object.entries(rest).filter(([k]) => k !== "colors").map(([k, v]) => `${k} ${describe(v)}`);
+  if (settings.length) parts.push(settings.join(", "));
+  const colorations = p.colorations.map((c) => c.weight ? `${c.name} (${c.weight})` : c.name);
+  if (colorations.length) parts.push(`colorations ${colorations.join(", ")}`);
+  el.innerHTML = parts.join(" · ") + ' · <button id="pick">Pick one</button>';
+  document.getElementById("pick").addEventListener("click", () => {
+    const [lo, hi] = height ?? [meta.height, meta.height];
+    const s = (lo + Math.random() * (hi - lo)) / meta.height;
+    view.scale = `${s} ${s} ${s}`;
+    const list = p.colorations.filter((c) => view.availableVariants.includes(c.name));
+    const total = list.reduce((t, c) => t + (c.weight ?? 1), 0);
+    let r = Math.random() * total;
+    const picked = list.find((c) => (r -= c.weight ?? 1) < 0) ?? list[0];
+    if (picked) { view.variantName = picked.name; coloration.value = picked.name; }
+  });
+}
+
 function show(model, button) {
+  view.scale = "1 1 1";
+  meta = null;
+  fetch(model.meta).then((r) => r.json()).then((m) => { meta = m; presetLine(); clipNames(); });
   list.querySelectorAll("[aria-current]").forEach((b) => b.removeAttribute("aria-current"));
   button.setAttribute("aria-current", "true");
   document.getElementById("name").textContent = `${model.name} (${model.family})`;
@@ -70,9 +106,18 @@ view.addEventListener("load", () => {
   const clips = view.availableAnimations;
   const idle = clips.find((c) => /idle/i.test(c)) ?? clips[0];
   options(clip, clips, idle);
+  clipNames();
   view.animationName = idle;
   view.play();
 });
+// Each clip with the roles a game plays it for, such as attack or walk.
+function clipNames() {
+  const roles = meta?.roles ?? {};
+  for (const o of clip.options) {
+    const for_ = Object.keys(roles).filter((r) => roles[r] === o.value);
+    o.textContent = for_.length ? `${o.value} (${for_.join(", ")})` : o.value;
+  }
+}
 coloration.addEventListener("change", () => { view.variantName = coloration.value; });
 
 // Faceted draws every face flat, as the game's option does; else the models' own normals shade
