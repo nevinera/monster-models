@@ -1,0 +1,94 @@
+{
+  "skeleton": "serpent",
+  "scale": 1.64,
+  "reach": 5,
+  "shape": {
+    "r": 0.55,
+    "segment": 1.4,
+    "rise": 3.4,
+    "head": 1.1,
+    "markings": "bands",
+    "hood": true
+  },
+  "look": {
+    "build": [
+      0.3,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#141212",
+        "teeth": "#ebe0c2"
+      },
+      "areas": {
+        "scales": "scales",
+        "belly": "belly",
+        "markings": "markings",
+        "eyes": "eyes",
+        "dark": "dark",
+        "teeth": "teeth"
+      }
+    },
+    "banded": {
+      "colors": {
+        "dark": "#141212",
+        "teeth": "#ebe0c2"
+      },
+      "areas": {
+        "scales": {
+          "color": "scales",
+          "marks": [
+            {
+              "kind": "stripes",
+              "color": "band",
+              "width": 0.02,
+              "gap": 0.08,
+              "wave": 0
+            }
+          ]
+        },
+        "belly": "belly",
+        "markings": "markings",
+        "eyes": "eyes",
+        "dark": "dark",
+        "teeth": "teeth"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "desert",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "scales": "#5a4a2a",
+        "belly": "#e0d0a0",
+        "markings": "#1a1814",
+        "eyes": "#e04020"
+      }
+    },
+    {
+      "name": "black",
+      "pattern": "standard",
+      "colors": {
+        "scales": "#1e1c1c",
+        "belly": "#3a3430",
+        "markings": "#e0d0a0",
+        "eyes": "#e0c020"
+      }
+    },
+    {
+      "name": "king",
+      "pattern": "banded",
+      "colors": {
+        "scales": "#2a2a20",
+        "belly": "#e0d090",
+        "markings": "#e0d090",
+        "band": "#e0d090",
+        "eyes": "#e04020"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "skeleton": "bird",
+  "scale": 1.57,
+  "reach": 3.6,
+  "shape": {
+    "tilt": 0.55,
+    "hip": 1,
+    "body": 1.5,
+    "fat": 0.48,
+    "neck": 0.75,
+    "span": 3.4,
+    "chord": 0.95,
+    "fingers": 6,
+    "beak": "hook",
+    "bald": true,
+    "ruff": true
+  },
+  "look": {
+    "build": [
+      0.5,
+      0.8
+    ],
+    "head": [
+      0.4,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#0f0d0d",
+        "comb": "#c71f1a"
+      },
+      "areas": {
+        "plumage": "plumage",
+        "belly": "belly",
+        "beak": "beak",
+        "eyes": "eyes",
+        "dark": "dark",
+        "comb": "comb"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "griffon",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "plumage": "#3a2e28",
+        "belly": "#c08070",
+        "beak": "#d8c8a0",
+        "eyes": "#8a2010"
+      }
+    },
+    {
+      "name": "black",
+      "pattern": "standard",
+      "colors": {
+        "plumage": "#2a2420",
+        "belly": "#a87060",
+        "beak": "#c0b090",
+        "eyes": "#3a1a10"
+      }
+    }
+  ]
+}

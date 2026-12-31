@@ -1,0 +1,100 @@
+{
+  "skeleton": "ursine",
+  "scale": 1.54,
+  "reach": 3.4,
+  "shape": {
+    "H": 2.3,
+    "L": 2.6,
+    "w": 0.45,
+    "neck": [
+      0.1,
+      0.8
+    ],
+    "head": 1.45,
+    "muzzle": 0.55,
+    "pitch": 0.2,
+    "girth": [
+      1.55,
+      1.5
+    ],
+    "neckGirth": 1.7,
+    "limb": 2.1,
+    "hump": 0.3,
+    "ears": "round",
+    "tail": "stub",
+    "feet": "paw"
+  },
+  "look": {
+    "build": [
+      0.5,
+      0.8
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "brown",
+      "pattern": "standard",
+      "weight": 3,
+      "colors": {
+        "coat": "#5a3e28",
+        "back": "#3a2818",
+        "belly": "#755134",
+        "eyes": "#2a1a10"
+      }
+    },
+    {
+      "name": "black",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#2a2420",
+        "back": "#2a1e14",
+        "belly": "#372f2a",
+        "eyes": "#2a1a10"
+      }
+    },
+    {
+      "name": "grizzly",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#6a4a30",
+        "back": "#9a8060",
+        "belly": "#7a5a3a",
+        "eyes": "#2a1a10"
+      }
+    },
+    {
+      "name": "polar",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#ece8dc",
+        "back": "#e0dccc",
+        "belly": "#f4f0e6",
+        "eyes": "#2a1a10"
+      }
+    }
+  ]
+}

@@ -23,6 +23,8 @@ pub mod serpent;
 pub mod shaug;
 pub mod slime;
 pub mod strider;
+#[cfg(test)]
+pub(crate) mod tests;
 
 use std::collections::HashMap;
 

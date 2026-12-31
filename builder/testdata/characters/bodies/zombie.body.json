@@ -1,0 +1,90 @@
+{
+  "skeleton": "humanoid",
+  "scale": 0.98,
+  "reach": 4.4,
+  "look": {
+    "build": [
+      0.3,
+      0.55
+    ],
+    "flesh": "rotting",
+    "gait": "shamble",
+    "unarmed": "claw",
+    "hair": [
+      "bald",
+      "receding",
+      "long",
+      "short"
+    ],
+    "expression": [
+      "grin",
+      "frown"
+    ],
+    "colors": {
+      "primary": [
+        "#5a5a4a",
+        "#4a4a5a",
+        "#6a5a4a"
+      ],
+      "secondary": [
+        "#3a3a3a",
+        "#4a4038"
+      ]
+    },
+    "loadouts": [
+      {
+        "weight": 3
+      },
+      {
+        "weapon": "axe",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered"
+          }
+        }
+      }
+    ],
+    "eyeStyle": "glare",
+    "head": -0.16666666666666685
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "zombie 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a9a7a",
+        "hair": "#3a3430",
+        "eyes": "#e0e0a0"
+      }
+    },
+    {
+      "name": "zombie 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a8a6a",
+        "hair": "#5a5048",
+        "eyes": "#c0d040"
+      }
+    },
+    {
+      "name": "zombie 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#9a9a8a",
+        "hair": "#3a3430",
+        "eyes": "#e0e0a0"
+      }
+    }
+  ]
+}

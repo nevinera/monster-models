@@ -5,7 +5,7 @@
 
 pub use character_models::{armor, body, export, extras, head, people, source, toon, weapon_builder};
 pub use wanderdelve_models::{
-    assemble, bodies, clips, files, gltf, held, look, math, mesh, paint, posed, quat, rules, vary,
+    assemble, bodies, clips, files, gltf, held, import, look, math, mesh, paint, posed, quat, rules, vary,
 };
 
 pub mod beast_export;
@@ -35,3 +35,16 @@ pub mod recipe {
         wanderdelve_models::recipe::resolve_recipe(own, bodies, &super::frames::native_height, random)
     }
 }
+
+#[cfg(test)]
+mod assemble_tests;
+#[cfg(test)]
+mod creatures_tests;
+#[cfg(test)]
+mod export_tests;
+#[cfg(test)]
+mod import_tests;
+#[cfg(test)]
+mod source_tests;
+#[cfg(test)]
+mod testing;

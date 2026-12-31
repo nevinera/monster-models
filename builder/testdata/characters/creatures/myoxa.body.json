@@ -1,0 +1,118 @@
+{
+  "skeleton": "ursine",
+  "scale": 1.66,
+  "reach": 3.9,
+  "shape": {
+    "H": 2.6,
+    "L": 2.8,
+    "w": 0.5,
+    "neck": [
+      0.05,
+      0.75
+    ],
+    "head": 1.3,
+    "muzzle": 0.45,
+    "pitch": 0.25,
+    "girth": [
+      1.6,
+      1.4
+    ],
+    "neckGirth": 1.6,
+    "limb": 2.2,
+    "ears": "none",
+    "tail": "stub",
+    "feet": "paw",
+    "cap": true,
+    "slow": true
+  },
+  "look": {
+    "build": [
+      0.6,
+      0.9
+    ],
+    "flesh": "fungal"
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212",
+        "capSpots": "#ede6d1"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "cap": {
+          "color": "back",
+          "marks": [
+            {
+              "kind": "spots",
+              "color": "capSpots",
+              "amount": 0.32,
+              "size": 0.12
+            }
+          ]
+        },
+        "gills": {
+          "color": "back",
+          "tone": 0.5
+        }
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "fly agaric",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#d8ccb0",
+        "back": "#a03a2a",
+        "belly": "#ffffe5",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "bolete",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#c8c0a8",
+        "back": "#8a5a30",
+        "belly": "#fffada",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "amethyst",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#a8a090",
+        "back": "#6a4a7a",
+        "belly": "#dad0bb",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "chanterelle",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#d8ccb0",
+        "back": "#c08a40",
+        "belly": "#ffffe5",
+        "eyes": "#e0c040"
+      }
+    }
+  ]
+}

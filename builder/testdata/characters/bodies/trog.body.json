@@ -1,0 +1,147 @@
+{
+  "skeleton": "humanoid",
+  "scale": 0.82,
+  "reach": 3.7,
+  "look": {
+    "build": [
+      0.7,
+      0.9
+    ],
+    "limbs": [
+      0.7,
+      0.9
+    ],
+    "shoulders": [
+      0.85,
+      1
+    ],
+    "waist": [
+      0.7,
+      0.9
+    ],
+    "arms": [
+      0.8,
+      0.9
+    ],
+    "legs": [
+      0.2,
+      0.3
+    ],
+    "head": [
+      -0.20866666666666678,
+      -0.12466666666666693
+    ],
+    "jaw": [
+      0.8,
+      1
+    ],
+    "ears": "pointed",
+    "nose": "broad",
+    "hair": [
+      "bald",
+      "bald",
+      "mohawk"
+    ],
+    "expression": [
+      "frown",
+      "grin"
+    ],
+    "colors": {
+      "primary": [
+        "#5a4a3a"
+      ],
+      "secondary": [
+        "#4a4038",
+        "#3a3430"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "mace",
+        "weaponStyle": "crude",
+        "armor": {
+          "legs": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        },
+        "weight": 3
+      },
+      {
+        "weapon": "maul",
+        "weaponStyle": "crude",
+        "weight": 2
+      },
+      {
+        "weapon": "thrown",
+        "weaponStyle": "crude"
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "trog 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a7a72",
+        "hair": "#2a2a2a",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "trog 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#6a6a66",
+        "hair": "#4a4038",
+        "eyes": "#d04020"
+      }
+    },
+    {
+      "name": "trog 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a8478",
+        "hair": "#2a2a2a",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "trog 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a5e5a",
+        "hair": "#4a4038",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "trog 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#6a7068",
+        "hair": "#2a2a2a",
+        "eyes": "#d04020"
+      }
+    },
+    {
+      "name": "trog 6",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a7064",
+        "hair": "#4a4038",
+        "eyes": "#e0c040"
+      }
+    }
+  ]
+}

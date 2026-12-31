@@ -214,3 +214,9 @@ pub fn roles(_look: &Look, _bodies: &Bodies) -> Roles {
         ("death", Some("Death")),
     ]
 }
+
+#[cfg(test)]
+#[test]
+fn every_eyeshaugs_body_is_sound_in_every_coloration() {
+    super::tests::check_rebuilt(&["eyeshaug"]);
+}

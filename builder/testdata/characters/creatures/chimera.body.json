@@ -1,0 +1,105 @@
+{
+  "skeleton": "feline",
+  "scale": 1.77,
+  "reach": 4.3,
+  "shape": {
+    "H": 2.4,
+    "L": 2.5,
+    "w": 0.33,
+    "neck": [
+      0.4,
+      0.62
+    ],
+    "head": 1.2,
+    "muzzle": 0.55,
+    "pitch": 0.05,
+    "girth": [
+      1.05,
+      1
+    ],
+    "neckGirth": 1.15,
+    "limb": 1.2,
+    "ears": "short",
+    "tail": "long",
+    "feet": "paw",
+    "ruff": true,
+    "chimera": true
+  },
+  "look": {
+    "build": [
+      0.6,
+      0.9
+    ],
+    "limbs": [
+      0.6,
+      0.9
+    ],
+    "head": [
+      0.4,
+      0.6
+    ],
+    "colors": {
+      "skin": [
+        "#b08a4a",
+        "#a07a40"
+      ],
+      "secondary": [
+        "#3a2a20"
+      ],
+      "hair": [
+        "#5a3a1a",
+        "#4a2a14"
+      ],
+      "eyes": [
+        "#e0a020"
+      ]
+    }
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "mane": "back"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "tawny",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#b08a4a",
+        "back": "#5a3a1a",
+        "belly": "#dbc9a7",
+        "eyes": "#e0a020"
+      }
+    },
+    {
+      "name": "dark-maned",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#a07a40",
+        "back": "#2a1a10",
+        "belly": "#d5c3a3",
+        "eyes": "#e06020"
+      }
+    }
+  ]
+}

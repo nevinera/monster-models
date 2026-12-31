@@ -1,0 +1,126 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.46,
+  "reach": 5.9,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.5,
+      0.7
+    ],
+    "limbs": [
+      0.4,
+      0.6
+    ],
+    "shoulders": [
+      0.7,
+      0.9
+    ],
+    "waist": [
+      0.1,
+      0.3
+    ],
+    "head": [
+      -0.16666666666666685,
+      -0.08266666666666656
+    ],
+    "muzzle": "insect",
+    "horns": "antennae",
+    "lowerArms": "pair",
+    "flesh": "chitin",
+    "hair": "bald",
+    "colors": {
+      "primary": [
+        "#6a5a30",
+        "#4a3a2a"
+      ],
+      "secondary": [
+        "#5a4a30"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "polearm",
+        "weaponStyle": "savage",
+        "armor": {
+          "shoulders": {
+            "type": "plate",
+            "style": "savage",
+            "colors": [
+              "#c0a040",
+              "#5a3a20"
+            ]
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "sword",
+        "weaponStyle": "savage",
+        "offhand": "sword",
+        "offhandStyle": "savage"
+      },
+      {
+        "weapon": "staff",
+        "weaponStyle": "fine"
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes",
+        "horn": "horn"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "hivelord 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a7040",
+        "eyes": "#40c0a0",
+        "horn": "#2a2018"
+      }
+    },
+    {
+      "name": "hivelord 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a4a30",
+        "eyes": "#c04020",
+        "horn": "#3a2a20"
+      }
+    },
+    {
+      "name": "hivelord 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#3a3a2a",
+        "eyes": "#e0c040",
+        "horn": "#2a2018"
+      }
+    },
+    {
+      "name": "hivelord 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a5a2a",
+        "eyes": "#40c0a0",
+        "horn": "#3a2a20"
+      }
+    },
+    {
+      "name": "hivelord 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#4a5a2a",
+        "eyes": "#c04020",
+        "horn": "#2a2018"
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.02,
+  "reach": 4.6,
+  "look": {
+    "unarmed": "claw",
+    "gait": "shamble",
+    "flesh": "wrapped",
+    "build": [
+      0.2,
+      0.35
+    ],
+    "limbs": [
+      0.2,
+      0.35
+    ],
+    "hair": "bald",
+    "expression": "neutral",
+    "lips": "thin",
+    "colors": {
+      "primary": [
+        "#c8bc98",
+        "#b8ac88"
+      ],
+      "secondary": [
+        "#c0b490"
+      ]
+    },
+    "eyeStyle": "glare",
+    "head": -0.16666666666666685
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "mummy 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#d0c4a0",
+        "eyes": "#40c0f0"
+      }
+    },
+    {
+      "name": "mummy 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#c0b490",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "mummy 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#b8a888",
+        "eyes": "#40e080"
+      }
+    }
+  ]
+}

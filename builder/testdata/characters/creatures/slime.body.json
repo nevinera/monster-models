@@ -1,0 +1,77 @@
+{
+  "skeleton": "slime",
+  "scale": 3.25,
+  "reach": 2.4,
+  "shape": {},
+  "look": {
+    "build": [
+      0.4,
+      0.8
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#0d0d0f",
+        "eyeWhites": "#f2f2eb"
+      },
+      "areas": {
+        "jelly": "jelly",
+        "eyes": "eyes",
+        "dark": "dark",
+        "eyeWhites": "eyeWhites"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "green",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "jelly": "#5ab04a",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "blue",
+      "pattern": "standard",
+      "colors": {
+        "jelly": "#4a8ac0",
+        "eyes": "#2a2a2a"
+      }
+    },
+    {
+      "name": "red",
+      "pattern": "standard",
+      "colors": {
+        "jelly": "#c04a4a",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "purple",
+      "pattern": "standard",
+      "colors": {
+        "jelly": "#9a5ac0",
+        "eyes": "#2a2a2a"
+      }
+    },
+    {
+      "name": "amber",
+      "pattern": "standard",
+      "colors": {
+        "jelly": "#c0b04a",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "tar",
+      "pattern": "standard",
+      "colors": {
+        "jelly": "#2a2a30",
+        "eyes": "#e0e0d8"
+      }
+    }
+  ]
+}

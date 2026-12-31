@@ -1,0 +1,79 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.67,
+  "reach": 6.5,
+  "look": {
+    "build": [
+      0.9,
+      1
+    ],
+    "limbs": [
+      0.9,
+      1
+    ],
+    "shoulders": [
+      0.9,
+      1
+    ],
+    "arms": [
+      0.75,
+      0.85
+    ],
+    "legs": [
+      0.2,
+      0.3
+    ],
+    "head": [
+      -0.41866666666666674,
+      -0.3346666666666669
+    ],
+    "flesh": "stone",
+    "hair": "bald",
+    "expression": "frown",
+    "colors": {
+      "primary": [
+        "#6a5a4a",
+        "#5a5a5a"
+      ],
+      "secondary": [
+        "#5a4a3a",
+        "#4a4a4a"
+      ]
+    },
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "georite 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a6a5a",
+        "eyes": "#e0a020"
+      }
+    },
+    {
+      "name": "georite 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#6a6a6a",
+        "eyes": "#60e040"
+      }
+    },
+    {
+      "name": "georite 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a7a5a",
+        "eyes": "#e0a020"
+      }
+    }
+  ]
+}

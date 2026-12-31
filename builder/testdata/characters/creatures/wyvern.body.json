@@ -1,0 +1,95 @@
+{
+  "skeleton": "dragon",
+  "scale": 1.1,
+  "reach": 9.1,
+  "shape": {
+    "H": 4.4,
+    "L": 3.6,
+    "w": 0.8,
+    "legs": 2,
+    "tilt": 0.28,
+    "span": 1.6,
+    "neck": 0.85,
+    "tail": 1.1,
+    "head": 1.05,
+    "horns": "short",
+    "tip": "sting",
+    "breath": false
+  },
+  "look": {
+    "build": [
+      0.3,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#141212",
+        "teeth": "#ebe6d1"
+      },
+      "areas": {
+        "scales": "scales",
+        "belly": "belly",
+        "horns": "horns",
+        "eyes": "eyes",
+        "dark": "dark",
+        "teeth": "teeth"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "forest",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "scales": "#4a5a2a",
+        "belly": "#a09060",
+        "horns": "#d8ccb0",
+        "eyes": "#e0d020"
+      }
+    },
+    {
+      "name": "mud",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "scales": "#5a4a30",
+        "belly": "#8a7a5a",
+        "horns": "#2a2420",
+        "eyes": "#c04020"
+      }
+    },
+    {
+      "name": "slate",
+      "pattern": "standard",
+      "colors": {
+        "scales": "#3a4a4a",
+        "belly": "#a09060",
+        "horns": "#d8ccb0",
+        "eyes": "#e0d020"
+      }
+    },
+    {
+      "name": "crimson",
+      "pattern": "standard",
+      "colors": {
+        "scales": "#6a2a1e",
+        "belly": "#b08060",
+        "horns": "#2a2420",
+        "eyes": "#f0c020"
+      }
+    },
+    {
+      "name": "venom",
+      "pattern": "standard",
+      "colors": {
+        "scales": "#3a4a20",
+        "belly": "#c0c040",
+        "horns": "#d8ccb0",
+        "eyes": "#a0e020"
+      }
+    }
+  ]
+}

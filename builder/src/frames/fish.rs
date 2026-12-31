@@ -488,3 +488,9 @@ pub fn roles(look: &Look, bodies: &Bodies) -> Roles {
         ("battleCry", Some(cry)),
     ]
 }
+
+#[cfg(test)]
+#[test]
+fn every_fish_and_rays_body_is_sound_in_every_coloration() {
+    super::tests::check_rebuilt(&["fish", "ray"]);
+}

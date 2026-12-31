@@ -1,0 +1,99 @@
+{
+  "skeleton": "lizard",
+  "scale": 2.29,
+  "reach": 6,
+  "shape": {
+    "H": 1.1,
+    "L": 2.8,
+    "w": 0.5,
+    "neck": [
+      2,
+      1.4
+    ],
+    "head": 1.15,
+    "muzzle": 1,
+    "pitch": 0.25,
+    "girth": [
+      1.4,
+      0.9
+    ],
+    "neckGirth": 1.1,
+    "limb": 1.7,
+    "ears": "none",
+    "tail": "lizard",
+    "feet": "claw",
+    "crest": true,
+    "heads": 5
+  },
+  "look": {
+    "build": [
+      0.6,
+      0.9
+    ],
+    "limbs": [
+      0.6,
+      0.9
+    ],
+    "head": [
+      0.4,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "spines": "back"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "marsh",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#3a5a3a",
+        "back": "#2a3a2a",
+        "belly": "#a0a070",
+        "eyes": "#e0c020"
+      }
+    },
+    {
+      "name": "teal",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#2a4a4a",
+        "back": "#3a2a3a",
+        "belly": "#8a9a70",
+        "eyes": "#d04010"
+      }
+    },
+    {
+      "name": "violet",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#4a3a5a",
+        "back": "#2a3a2a",
+        "belly": "#a0a070",
+        "eyes": "#e0c020"
+      }
+    }
+  ]
+}

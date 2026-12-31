@@ -1,0 +1,82 @@
+{
+  "skeleton": "humanoid",
+  "scale": 0.98,
+  "reach": 4.4,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.1,
+      0.25
+    ],
+    "limbs": [
+      0.1,
+      0.25
+    ],
+    "bust": [
+      0.3,
+      0.5
+    ],
+    "lower": "vortex",
+    "flesh": "spirit",
+    "hair": [
+      "long",
+      "long",
+      "dreadlocks"
+    ],
+    "expression": "neutral",
+    "lips": [
+      "full",
+      "default"
+    ],
+    "colors": {
+      "primary": [
+        "#a0b8c8",
+        "#b0c0d0"
+      ],
+      "secondary": [
+        "#a0b8c8"
+      ]
+    },
+    "eyeStyle": "glare",
+    "bodyType": "female",
+    "head": -0.16666666666666685
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "banshee 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a8c8d8",
+        "hair": "#d8e8f0",
+        "eyes": "#e0f8ff"
+      }
+    },
+    {
+      "name": "banshee 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#b8d8c8",
+        "hair": "#c0d0e0",
+        "eyes": "#80c0ff"
+      }
+    },
+    {
+      "name": "banshee 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#c8c8e0",
+        "hair": "#d8e8f0",
+        "eyes": "#e0f8ff"
+      }
+    }
+  ]
+}

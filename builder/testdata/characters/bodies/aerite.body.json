@@ -1,0 +1,42 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.42,
+  "reach": 5.8,
+  "look": {
+    "build": [
+      0.3,
+      0.5
+    ],
+    "limbs": [
+      0.3,
+      0.5
+    ],
+    "lower": "vortex",
+    "flesh": "air",
+    "hair": "bald",
+    "colors": {
+      "primary": "#d0dae8",
+      "secondary": "#d0dae8"
+    },
+    "eyeStyle": "glare",
+    "head": -0.16666666666666685
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "aerite 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#d0dae8",
+        "eyes": "#80c0ff"
+      }
+    }
+  ]
+}

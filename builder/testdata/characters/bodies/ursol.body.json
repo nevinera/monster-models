@@ -1,0 +1,142 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.25,
+  "reach": 5.3,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.8,
+      1
+    ],
+    "limbs": [
+      0.7,
+      0.9
+    ],
+    "shoulders": [
+      0.8,
+      1
+    ],
+    "waist": [
+      0.8,
+      1
+    ],
+    "hips": [
+      0.7,
+      0.9
+    ],
+    "legs": [
+      0.3,
+      0.4
+    ],
+    "head": [
+      -0.16666666666666685,
+      -0.08266666666666656
+    ],
+    "ears": "bear",
+    "muzzle": "bear",
+    "flesh": "fur",
+    "hair": "short",
+    "colors": {
+      "primary": [
+        "#5a6a3a",
+        "#6b5a3a"
+      ],
+      "secondary": [
+        "#4a4038",
+        "#5a4030"
+      ]
+    },
+    "loadouts": [
+      {
+        "weight": 2
+      },
+      {
+        "weapon": "maul",
+        "weaponStyle": "savage",
+        "armor": {
+          "shoulders": {
+            "type": "leather",
+            "style": "savage"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "staff",
+        "weaponStyle": "savage",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "savage"
+          }
+        }
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "ursol 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#6a4a30",
+        "hair": "#4a3020",
+        "eyes": "#2a1a10"
+      }
+    },
+    {
+      "name": "ursol 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a3e28",
+        "hair": "#3a2818",
+        "eyes": "#d0a020"
+      }
+    },
+    {
+      "name": "ursol 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a6a48",
+        "hair": "#6a5038",
+        "eyes": "#2a1a10"
+      }
+    },
+    {
+      "name": "ursol 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#3a2a20",
+        "hair": "#2a1e14",
+        "eyes": "#2a1a10"
+      }
+    },
+    {
+      "name": "ursol 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#9a8a70",
+        "hair": "#7a6a50",
+        "eyes": "#d0a020"
+      }
+    },
+    {
+      "name": "ursol 6",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#2a2420",
+        "hair": "#1e1a18",
+        "eyes": "#2a1a10"
+      }
+    }
+  ]
+}

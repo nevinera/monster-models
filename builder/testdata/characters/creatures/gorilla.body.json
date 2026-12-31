@@ -1,0 +1,92 @@
+{
+  "skeleton": "ursine",
+  "scale": 1.29,
+  "reach": 3.7,
+  "shape": {
+    "H": 3.2,
+    "L": 1.9,
+    "w": 0.48,
+    "neck": [
+      0.15,
+      0.45
+    ],
+    "head": 1.2,
+    "muzzle": 0.25,
+    "pitch": 0.05,
+    "girth": [
+      1.5,
+      1.35
+    ],
+    "neckGirth": 1.6,
+    "limb": 2.1,
+    "ears": "none",
+    "tail": "none",
+    "feet": "paw",
+    "rump": 0.68,
+    "knuckles": true,
+    "chestBeat": true
+  },
+  "look": {
+    "build": [
+      0.5,
+      0.8
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "black",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#2a2624",
+        "back": "#4a4440",
+        "belly": "#37312f",
+        "eyes": "#2a1a10"
+      }
+    },
+    {
+      "name": "silverback",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#3a3230",
+        "back": "#8a8480",
+        "belly": "#4b413e",
+        "eyes": "#2a1a10"
+      }
+    },
+    {
+      "name": "snow",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#d8d8d4",
+        "back": "#ece8e4",
+        "belly": "#c8c4c0",
+        "eyes": "#2a3a6a"
+      }
+    }
+  ]
+}

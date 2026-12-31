@@ -1,0 +1,133 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.22,
+  "reach": 5.2,
+  "look": {
+    "build": [
+      0.15,
+      0.3
+    ],
+    "limbs": [
+      0.15,
+      0.3
+    ],
+    "shoulders": [
+      0.3,
+      0.45
+    ],
+    "bust": [
+      0.3,
+      0.6
+    ],
+    "lower": "horse",
+    "ears": "pointed",
+    "horns": [
+      "none",
+      "none",
+      "antlers"
+    ],
+    "hair": "leaves",
+    "expression": [
+      "smile",
+      "neutral"
+    ],
+    "lips": [
+      "full",
+      "default"
+    ],
+    "colors": {
+      "primary": [
+        "#5a7a3a",
+        "#6a5a3a"
+      ],
+      "secondary": [
+        "#9a6a40",
+        "#8a5a34",
+        "#a07a50"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "bow",
+        "weaponStyle": "fine",
+        "weight": 2
+      },
+      {
+        "weapon": "staff",
+        "weaponStyle": "fine",
+        "colors": {
+          "wood": "#5a4030"
+        }
+      },
+      {
+        "weapon": "polearm",
+        "weaponStyle": "fine"
+      }
+    ],
+    "eyeStyle": "glare",
+    "bodyType": "female",
+    "head": -0.16666666666666685
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes",
+        "horn": "horn"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "dryad 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8aa86a",
+        "hair": "#4a7a3a",
+        "eyes": "#e0c040",
+        "horn": "#6a5038"
+      }
+    },
+    {
+      "name": "dryad 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a0b880",
+        "hair": "#6a9a3a",
+        "eyes": "#80e060",
+        "horn": "#6a5038"
+      }
+    },
+    {
+      "name": "dryad 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#c0a080",
+        "hair": "#8a7a2a",
+        "eyes": "#e0c040",
+        "horn": "#6a5038"
+      }
+    },
+    {
+      "name": "dryad 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a9a6a",
+        "hair": "#4a7a3a",
+        "eyes": "#80e060",
+        "horn": "#6a5038"
+      }
+    },
+    {
+      "name": "dryad 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#b0a070",
+        "hair": "#c06a20",
+        "eyes": "#e0c040",
+        "horn": "#6a5038"
+      }
+    }
+  ]
+}

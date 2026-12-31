@@ -55,3 +55,11 @@ cargo run --release -- <stock-models folder> ..
 ```
 
 The stock-models package gives the bodies and clips.
+
+`cargo test` in `builder/` checks that each frame builds its bodies soundly and as the old client
+did, and that every creature's model files read back by `wanderdelve-models` put it together as
+built. The fixtures in `builder/testdata` are the old client's bodies and what it made of them.
+
+`cargo test` in `builder/` checks that each frame builds its bodies soundly and as the old client did, and every creature's model
+files read back by `wanderdelve-models` put it together as built. The
+fixtures in `builder/testdata` are the old client's bodies and what it made of them.

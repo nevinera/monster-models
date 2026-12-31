@@ -1,0 +1,111 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.33,
+  "reach": 5.5,
+  "look": {
+    "build": [
+      0.6,
+      0.8
+    ],
+    "limbs": [
+      0.6,
+      0.8
+    ],
+    "shoulders": [
+      0.75,
+      0.95
+    ],
+    "head": [
+      -0.25066666666666715,
+      -0.16666666666666685
+    ],
+    "flesh": "molten",
+    "hair": "spiky",
+    "expression": "grin",
+    "colors": {
+      "primary": [
+        "#3a2a24"
+      ],
+      "secondary": [
+        "#3a2a24"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "maul",
+        "weaponStyle": "savage",
+        "armor": {
+          "chest": {
+            "type": "plate",
+            "style": "savage",
+            "colors": [
+              "#2a2420",
+              "#a04020"
+            ]
+          },
+          "shoulders": {
+            "type": "plate",
+            "style": "savage",
+            "colors": [
+              "#2a2420",
+              "#a04020"
+            ]
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "greatsword",
+        "weaponStyle": "savage",
+        "armor": {
+          "chest": {
+            "type": "plate",
+            "style": "savage",
+            "colors": [
+              "#2a2420",
+              "#a04020"
+            ]
+          },
+          "head": {
+            "type": "plate",
+            "style": "savage",
+            "colors": [
+              "#2a2420",
+              "#a04020"
+            ]
+          }
+        }
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "smoulder 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#4a3028",
+        "hair": "#ff8020",
+        "eyes": "#fff0a0"
+      }
+    },
+    {
+      "name": "smoulder 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#3a2824",
+        "hair": "#ffc040",
+        "eyes": "#fff0a0"
+      }
+    }
+  ]
+}

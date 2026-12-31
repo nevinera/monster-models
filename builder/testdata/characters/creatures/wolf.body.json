@@ -1,0 +1,108 @@
+{
+  "skeleton": "canine",
+  "scale": 1.05,
+  "reach": 2.3,
+  "shape": {
+    "H": 2.05,
+    "L": 1.75,
+    "w": 0.3,
+    "neck": [
+      0.52,
+      0.78
+    ],
+    "head": 1,
+    "muzzle": 1,
+    "pitch": 0.1,
+    "girth": [
+      1,
+      1
+    ],
+    "neckGirth": 1,
+    "limb": 1,
+    "ears": "pointed",
+    "tail": "bushy",
+    "feet": "paw"
+  },
+  "look": {
+    "build": [
+      0.4,
+      0.6
+    ],
+    "limbs": [
+      0.4,
+      0.6
+    ],
+    "head": [
+      0.45,
+      0.55
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "tailTip": "back"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "grey",
+      "pattern": "standard",
+      "weight": 3,
+      "colors": {
+        "coat": "#7a6e60",
+        "back": "#3e3a36",
+        "belly": "#a89a88",
+        "eyes": "#c8a040"
+      }
+    },
+    {
+      "name": "timber",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#7a5e44",
+        "back": "#3a2a20",
+        "belly": "#a8907a",
+        "eyes": "#c8a040"
+      }
+    },
+    {
+      "name": "arctic",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#e4e2dc",
+        "back": "#c8c4bc",
+        "belly": "#f0eee8",
+        "eyes": "#b08030"
+      }
+    },
+    {
+      "name": "black",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#2a2626",
+        "back": "#1a1818",
+        "belly": "#3a3434",
+        "eyes": "#d0b040"
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "skeleton": "humanoid",
+  "scale": 3,
+  "reach": 10.5,
+  "look": {
+    "build": [
+      0.6,
+      0.85
+    ],
+    "limbs": [
+      0.6,
+      0.8
+    ],
+    "shoulders": [
+      0.7,
+      0.9
+    ],
+    "head": [
+      -0.29266666666666696,
+      -0.20866666666666678
+    ],
+    "jaw": [
+      0.6,
+      0.9
+    ],
+    "hair": [
+      "long",
+      "braids",
+      "bald"
+    ],
+    "beard": [
+      "full",
+      "long",
+      "none"
+    ],
+    "colors": {
+      "primary": [
+        "#6b5a3a",
+        "#5a6a7a"
+      ],
+      "secondary": [
+        "#4a4038"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "maul",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "fine"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "thrown",
+        "weaponStyle": "crude"
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "giant 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#b09070",
+        "hair": "#5a4a3a"
+      }
+    },
+    {
+      "name": "giant 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a9aaa",
+        "hair": "#c0c0c0"
+      }
+    },
+    {
+      "name": "giant 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#c0a080",
+        "hair": "#8a5a2a"
+      }
+    },
+    {
+      "name": "giant 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a6a5a",
+        "hair": "#3a3028"
+      }
+    },
+    {
+      "name": "giant 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a0b0c0",
+        "hair": "#e0e0e0"
+      }
+    }
+  ]
+}

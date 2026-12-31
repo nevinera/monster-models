@@ -804,3 +804,18 @@ pub fn roles(_look: &Look, _bodies: &Bodies) -> Roles {
         ("death", Some("Death")),
     ]
 }
+
+#[cfg(test)]
+#[test]
+fn every_ites_body_is_sound_in_every_coloration() {
+    super::tests::check_rebuilt(&["ite"]);
+}
+
+#[cfg(test)]
+#[test]
+fn every_ite_kind_is_its_own() {
+    let kinds: Vec<Kind> = KINDS.iter().map(|n| Kind::of(n)).collect();
+    for (i, k) in kinds.iter().enumerate() {
+        assert!(!kinds[..i].contains(k), "{} is another kind", KINDS[i]);
+    }
+}

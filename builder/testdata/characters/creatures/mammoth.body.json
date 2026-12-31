@@ -1,0 +1,86 @@
+{
+  "skeleton": "pachyderm",
+  "scale": 1.04,
+  "reach": 8,
+  "shape": {
+    "H": 10,
+    "L": 5.4,
+    "w": 1.35,
+    "neck": [
+      -0.2,
+      1.2
+    ],
+    "head": 7.8,
+    "muzzle": 0.3,
+    "pitch": 0.25,
+    "girth": [
+      1.5,
+      1.35
+    ],
+    "neckGirth": 1.4,
+    "limb": 1.5,
+    "ears": "small",
+    "tail": "tuft",
+    "feet": "pad",
+    "trunk": true,
+    "ivory": "curved",
+    "hump": 0.25,
+    "shaggy": true
+  },
+  "look": {
+    "build": [
+      0.5,
+      0.8
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212",
+        "tusk": "#ebe0c2"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "mane": "back",
+        "tuft": "back",
+        "tusks": "tusk"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "woolly",
+      "pattern": "standard",
+      "weight": 3,
+      "colors": {
+        "coat": "#5a3e28",
+        "back": "#4a3020",
+        "belly": "#755134",
+        "eyes": "#2a2018"
+      }
+    },
+    {
+      "name": "frost",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#c8c0b4",
+        "back": "#b0a898",
+        "belly": "#d8d0c4",
+        "eyes": "#2a3a6a"
+      }
+    }
+  ]
+}

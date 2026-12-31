@@ -1,0 +1,91 @@
+{
+  "skeleton": "crawler",
+  "scale": 1.33,
+  "reach": 3.6,
+  "shape": {
+    "kind": "scorpion",
+    "y": 0.9,
+    "legs": [
+      [
+        35,
+        0.3
+      ],
+      [
+        5,
+        -0.1
+      ],
+      [
+        -25,
+        -0.5
+      ],
+      [
+        -50,
+        -0.9
+      ]
+    ],
+    "hipOut": 0.45,
+    "reach": 2.2,
+    "rise": 0.75,
+    "thick": 0.85
+  },
+  "look": {
+    "build": [
+      0.4,
+      0.8
+    ],
+    "limbs": [
+      0.4,
+      0.7
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#120f0f",
+        "wings": "#d1dbe6"
+      },
+      "areas": {
+        "carapace": "carapace",
+        "markings": "markings",
+        "claws": "claws",
+        "eyes": "eyes",
+        "dark": "dark",
+        "wings": "wings"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "sand",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "carapace": "#7a5a2a",
+        "markings": "#c08030",
+        "claws": "#2a1a10",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "black",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "carapace": "#2a2a30",
+        "markings": "#d0a040",
+        "claws": "#1a1414",
+        "eyes": "#c03020"
+      }
+    },
+    {
+      "name": "red",
+      "pattern": "standard",
+      "colors": {
+        "carapace": "#8a2a1a",
+        "markings": "#d06030",
+        "claws": "#2a1410",
+        "eyes": "#101010"
+      }
+    }
+  ]
+}

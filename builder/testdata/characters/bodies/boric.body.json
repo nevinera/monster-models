@@ -1,0 +1,171 @@
+{
+  "skeleton": "humanoid",
+  "scale": 0.97,
+  "reach": 4.4,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.6,
+      0.85
+    ],
+    "limbs": [
+      0.55,
+      0.75
+    ],
+    "shoulders": [
+      0.65,
+      0.9
+    ],
+    "waist": [
+      0.6,
+      0.85
+    ],
+    "legs": [
+      0.3,
+      0.4
+    ],
+    "head": [
+      -0.16666666666666685,
+      -0.08266666666666656
+    ],
+    "ears": "pointed",
+    "muzzle": "boar",
+    "tusks": [
+      "small",
+      "large"
+    ],
+    "tail": "tuft",
+    "flesh": "fur",
+    "hair": [
+      "mohawk",
+      "mohawk",
+      "spiky"
+    ],
+    "colors": {
+      "primary": [
+        "#6b5a3a",
+        "#5a4a3a"
+      ],
+      "secondary": [
+        "#4a4038",
+        "#5a4030"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "polearm",
+        "weaponStyle": "savage",
+        "armor": {
+          "shoulders": {
+            "type": "leather",
+            "style": "savage"
+          }
+        },
+        "weight": 3
+      },
+      {
+        "weapon": "axe",
+        "weaponStyle": "savage",
+        "offhand": "shield",
+        "offhandStyle": "savage",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "savage"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "bow",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      },
+      {
+        "weapon": "staff",
+        "weaponStyle": "savage",
+        "armor": {
+          "head": {
+            "type": "leather",
+            "style": "savage"
+          },
+          "chest": {
+            "type": "cloth",
+            "style": "savage"
+          }
+        }
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "boric 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a5a40",
+        "hair": "#2a1c14",
+        "eyes": "#c02a1a"
+      }
+    },
+    {
+      "name": "boric 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#6a4a38",
+        "hair": "#3a2a1a",
+        "eyes": "#d0a020"
+      }
+    },
+    {
+      "name": "boric 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a6a50",
+        "hair": "#1b1310",
+        "eyes": "#c02a1a"
+      }
+    },
+    {
+      "name": "boric 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a4030",
+        "hair": "#6a5a4a",
+        "eyes": "#d0a020"
+      }
+    },
+    {
+      "name": "boric 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#9a7060",
+        "hair": "#2a1c14",
+        "eyes": "#c02a1a"
+      }
+    },
+    {
+      "name": "boric 6",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#4a3a30",
+        "hair": "#3a2a1a",
+        "eyes": "#d0a020"
+      }
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "skeleton": "lizard",
+  "scale": 2.34,
+  "reach": 2.5,
+  "shape": {
+    "H": 0.55,
+    "L": 1.1,
+    "w": 0.4,
+    "neck": [
+      0.18,
+      0.35
+    ],
+    "head": 1.35,
+    "muzzle": 0.3,
+    "pitch": -0.05,
+    "girth": [
+      1.7,
+      0.95
+    ],
+    "neckGirth": 1.7,
+    "limb": 1.5,
+    "ears": "none",
+    "tail": "none",
+    "feet": "claw",
+    "hop": true
+  },
+  "look": {
+    "build": [
+      0.6,
+      0.9
+    ],
+    "limbs": [
+      0.6,
+      0.9
+    ],
+    "head": [
+      0.5,
+      0.8
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back"
+      }
+    },
+    "dart": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": {
+          "color": "coat",
+          "marks": [
+            {
+              "kind": "spots",
+              "color": "spot",
+              "amount": 0.3,
+              "size": 0.06
+            }
+          ]
+        },
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": {
+          "color": "coat",
+          "marks": [
+            {
+              "kind": "spots",
+              "color": "spot",
+              "amount": 0.3,
+              "size": 0.05
+            }
+          ]
+        },
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back"
+      }
+    },
+    "toad": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": {
+          "color": "coat",
+          "shade": 0.12,
+          "marks": [
+            {
+              "kind": "speckled",
+              "color": "back",
+              "amount": 0.25
+            }
+          ]
+        },
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "green",
+      "pattern": "standard",
+      "weight": 3,
+      "colors": {
+        "coat": "#4a7a3a",
+        "back": "#2a4a2a",
+        "belly": "#d8d0a0",
+        "eyes": "#d0a020"
+      }
+    },
+    {
+      "name": "toad",
+      "pattern": "toad",
+      "weight": 2,
+      "colors": {
+        "coat": "#6a5a3a",
+        "back": "#4a3a28",
+        "belly": "#c8b890",
+        "eyes": "#d0a020"
+      }
+    },
+    {
+      "name": "blue dart",
+      "pattern": "dart",
+      "colors": {
+        "coat": "#2a6ad0",
+        "back": "#1a4aa0",
+        "belly": "#2a5ab0",
+        "spot": "#101010",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "red dart",
+      "pattern": "dart",
+      "colors": {
+        "coat": "#d03020",
+        "back": "#a02018",
+        "belly": "#c02a1a",
+        "spot": "#101010",
+        "eyes": "#101010"
+      }
+    }
+  ]
+}

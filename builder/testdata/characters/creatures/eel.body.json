@@ -1,0 +1,93 @@
+{
+  "skeleton": "serpent",
+  "scale": 1.18,
+  "reach": 1,
+  "shape": {
+    "r": 0.42,
+    "segment": 1.3,
+    "rise": 0.5,
+    "head": 0.9,
+    "markings": "none",
+    "fin": true
+  },
+  "look": {
+    "build": [
+      0.4,
+      0.7
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#141212",
+        "teeth": "#ebe0c2"
+      },
+      "areas": {
+        "scales": "scales",
+        "belly": "belly",
+        "markings": "markings",
+        "eyes": "eyes",
+        "dark": "dark",
+        "teeth": "teeth"
+      }
+    },
+    "spotted": {
+      "colors": {
+        "dark": "#141212",
+        "teeth": "#ebe0c2"
+      },
+      "areas": {
+        "scales": {
+          "color": "scales",
+          "marks": [
+            {
+              "kind": "spots",
+              "color": "spot",
+              "amount": 0.35,
+              "size": 0.025
+            }
+          ]
+        },
+        "belly": "belly",
+        "markings": "markings",
+        "eyes": "eyes",
+        "dark": "dark",
+        "teeth": "teeth"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "green moray",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "scales": "#3a4a3a",
+        "belly": "#a0a070",
+        "markings": "#2a3428",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "spotted",
+      "pattern": "spotted",
+      "colors": {
+        "scales": "#c8b880",
+        "belly": "#e0d8b0",
+        "markings": "#3a2a18",
+        "spot": "#3a2a18",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "electric",
+      "pattern": "standard",
+      "colors": {
+        "scales": "#2a3a4a",
+        "belly": "#c08040",
+        "markings": "#2a3428",
+        "eyes": "#e0c040"
+      }
+    }
+  ]
+}

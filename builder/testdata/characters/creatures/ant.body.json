@@ -1,0 +1,87 @@
+{
+  "skeleton": "crawler",
+  "scale": 1.53,
+  "reach": 2.4,
+  "shape": {
+    "kind": "ant",
+    "y": 0.9,
+    "legs": [
+      [
+        50,
+        0.35
+      ],
+      [
+        0,
+        0.15
+      ],
+      [
+        -45,
+        -0.05
+      ]
+    ],
+    "hipOut": 0.3,
+    "reach": 1.6,
+    "rise": 0.4,
+    "thick": 0.6
+  },
+  "look": {
+    "build": [
+      0.4,
+      0.7
+    ],
+    "limbs": [
+      0.4,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#120f0f",
+        "wings": "#d1dbe6"
+      },
+      "areas": {
+        "carapace": "carapace",
+        "markings": "markings",
+        "claws": "claws",
+        "eyes": "eyes",
+        "dark": "dark",
+        "wings": "wings"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "fire",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "carapace": "#b03a1a",
+        "markings": "#7a2a14",
+        "claws": "#2a1410",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "black",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "carapace": "#1a1414",
+        "markings": "#2a2020",
+        "claws": "#1a1010",
+        "eyes": "#2a2a2a"
+      }
+    },
+    {
+      "name": "brown",
+      "pattern": "standard",
+      "colors": {
+        "carapace": "#3a1a14",
+        "markings": "#5a2a1a",
+        "claws": "#2a1410",
+        "eyes": "#101010"
+      }
+    }
+  ]
+}

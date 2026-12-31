@@ -1,0 +1,87 @@
+{
+  "skeleton": "crawler",
+  "scale": 1.26,
+  "reach": 3.4,
+  "shape": {
+    "kind": "ant",
+    "y": 2.6,
+    "legs": [
+      [
+        35,
+        0.35
+      ],
+      [
+        0,
+        0.15
+      ],
+      [
+        -35,
+        -0.05
+      ]
+    ],
+    "hipOut": 0.25,
+    "reach": 0.8,
+    "rise": -0.15,
+    "thick": 0.45,
+    "hover": true
+  },
+  "look": {
+    "build": [
+      0.4,
+      0.7
+    ],
+    "limbs": [
+      0.4,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#120f0f",
+        "wings": "#d1dbe6"
+      },
+      "areas": {
+        "carapace": "carapace",
+        "markings": "markings",
+        "claws": "claws",
+        "eyes": "eyes",
+        "dark": "dark",
+        "wings": "wings"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "yellowjacket",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "carapace": "#1a1614",
+        "markings": "#e0b020",
+        "claws": "#1a1410",
+        "eyes": "#2a1a10"
+      }
+    },
+    {
+      "name": "hornet",
+      "pattern": "standard",
+      "colors": {
+        "carapace": "#2a2018",
+        "markings": "#d09a20",
+        "claws": "#1a1410",
+        "eyes": "#802020"
+      }
+    },
+    {
+      "name": "scarlet",
+      "pattern": "standard",
+      "colors": {
+        "carapace": "#1a1614",
+        "markings": "#c04020",
+        "claws": "#1a1410",
+        "eyes": "#2a1a10"
+      }
+    }
+  ]
+}

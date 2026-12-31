@@ -1,0 +1,122 @@
+{
+  "skeleton": "bird",
+  "scale": 0.43,
+  "reach": 0.8,
+  "shape": {
+    "tilt": 1.25,
+    "hip": 0.75,
+    "body": 1.3,
+    "fat": 0.55,
+    "neck": 0.15,
+    "span": 2.6,
+    "chord": 0.95,
+    "fingers": 0,
+    "beak": "short",
+    "disk": true,
+    "tufts": true,
+    "feathered": true
+  },
+  "look": {
+    "build": [
+      0.5,
+      0.9
+    ],
+    "head": [
+      0.6,
+      0.9
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#0f0d0d",
+        "comb": "#c71f1a"
+      },
+      "areas": {
+        "plumage": "plumage",
+        "belly": "belly",
+        "beak": "beak",
+        "eyes": "eyes",
+        "dark": "dark",
+        "comb": "comb"
+      }
+    },
+    "speckled": {
+      "colors": {
+        "dark": "#0f0d0d",
+        "comb": "#c71f1a"
+      },
+      "areas": {
+        "plumage": {
+          "color": "plumage",
+          "marks": [
+            {
+              "kind": "speckled",
+              "color": "speck",
+              "amount": 0.2
+            }
+          ]
+        },
+        "belly": {
+          "color": "belly",
+          "marks": [
+            {
+              "kind": "speckled",
+              "color": "speck",
+              "amount": 0.15
+            }
+          ]
+        },
+        "beak": "beak",
+        "eyes": "eyes",
+        "dark": "dark",
+        "comb": "comb"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "tawny",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "plumage": "#7a5a3a",
+        "belly": "#d8c8a8",
+        "beak": "#3a3028",
+        "eyes": "#f0b020"
+      }
+    },
+    {
+      "name": "barn",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "plumage": "#c8a070",
+        "belly": "#f0e8d8",
+        "beak": "#d8c8b0",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "grey",
+      "pattern": "standard",
+      "colors": {
+        "plumage": "#8a7a6a",
+        "belly": "#c8c0b4",
+        "beak": "#504030",
+        "eyes": "#e08010"
+      }
+    },
+    {
+      "name": "snowy",
+      "pattern": "speckled",
+      "colors": {
+        "plumage": "#e8e4dc",
+        "belly": "#f0ece4",
+        "speck": "#2a2624",
+        "beak": "#3a3028",
+        "eyes": "#f0c020"
+      }
+    }
+  ]
+}

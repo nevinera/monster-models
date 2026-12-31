@@ -1,0 +1,63 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.42,
+  "reach": 5.8,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.6,
+      0.85
+    ],
+    "limbs": [
+      0.5,
+      0.7
+    ],
+    "shoulders": [
+      0.85,
+      1
+    ],
+    "arms": [
+      0.75,
+      0.85
+    ],
+    "head": [
+      -0.3346666666666669,
+      -0.25066666666666715
+    ],
+    "lower": "vortex",
+    "flesh": "shadow",
+    "hair": "bald",
+    "expression": "neutral",
+    "colors": {
+      "primary": "#2a1a3a",
+      "secondary": "#2a1a3a"
+    },
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "deepshaug 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#2a1a3a",
+        "eyes": "#f0e0ff"
+      }
+    },
+    {
+      "name": "deepshaug 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#2a1a3a",
+        "eyes": "#ffe080"
+      }
+    }
+  ]
+}

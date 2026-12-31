@@ -1,0 +1,84 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1,
+  "reach": 4.5,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.3,
+      0.6
+    ],
+    "lower": "vortex",
+    "flesh": "spirit",
+    "hair": [
+      "short",
+      "bald",
+      "long",
+      "receding"
+    ],
+    "beard": [
+      "none",
+      "none",
+      "full"
+    ],
+    "expression": [
+      "frown",
+      "neutral"
+    ],
+    "colors": {
+      "primary": [
+        "#98a8b8",
+        "#a8b8b0"
+      ],
+      "secondary": [
+        "#98a8b8"
+      ]
+    },
+    "loadouts": [
+      {
+        "weight": 3
+      },
+      {
+        "weapon": "sword",
+        "weaponStyle": "fine",
+        "armor": {
+          "chest": {
+            "type": "chain",
+            "style": "tattered"
+          }
+        }
+      }
+    ],
+    "eyeStyle": "glare",
+    "head": -0.16666666666666685
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "ghost 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a8b8c8",
+        "hair": "#d8e0e8",
+        "eyes": "#e0f8ff"
+      }
+    },
+    {
+      "name": "ghost 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#b0c8c0",
+        "hair": "#d8e0e8",
+        "eyes": "#e0f8ff"
+      }
+    }
+  ]
+}

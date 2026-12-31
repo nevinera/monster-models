@@ -1,0 +1,96 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.1,
+  "reach": 4.8,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.5,
+      0.7
+    ],
+    "limbs": [
+      0.5,
+      0.7
+    ],
+    "shoulders": [
+      0.6,
+      0.8
+    ],
+    "legs": [
+      0.35,
+      0.45
+    ],
+    "head": [
+      -0.20866666666666678,
+      -0.12466666666666693
+    ],
+    "flesh": "shell",
+    "hands": "pincers",
+    "horns": "antennae",
+    "tail": "reptile",
+    "hair": "bald",
+    "expression": "neutral",
+    "lips": "thin",
+    "colors": {
+      "primary": [
+        "#6a3a2a",
+        "#3a4a5a"
+      ],
+      "secondary": [
+        "#5a3a2a",
+        "#3a4a4a"
+      ]
+    },
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "homari 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a83a2a",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "homari 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#3a5a6a",
+        "eyes": "#202020"
+      }
+    },
+    {
+      "name": "homari 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a4a2a",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "homari 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#4a6a5a",
+        "eyes": "#202020"
+      }
+    },
+    {
+      "name": "homari 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#2a4a8a",
+        "eyes": "#101010"
+      }
+    }
+  ]
+}

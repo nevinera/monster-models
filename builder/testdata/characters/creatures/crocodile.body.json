@@ -1,0 +1,81 @@
+{
+  "skeleton": "lizard",
+  "scale": 1.43,
+  "reach": 3.4,
+  "shape": {
+    "H": 0.55,
+    "L": 2.8,
+    "w": 0.42,
+    "neck": [
+      0.05,
+      0.75
+    ],
+    "head": 1.15,
+    "muzzle": 2.1,
+    "pitch": 0,
+    "girth": [
+      1.45,
+      0.6
+    ],
+    "neckGirth": 1.4,
+    "limb": 1.4,
+    "ears": "none",
+    "tail": "lizard",
+    "feet": "claw",
+    "crest": true,
+    "jaw": 2.4
+  },
+  "look": {
+    "build": [
+      0.5,
+      0.7
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "spines": "back"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "river",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#3a4a2a",
+        "back": "#2a3420",
+        "belly": "#b0a878",
+        "eyes": "#c8a020"
+      }
+    },
+    {
+      "name": "swamp",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#4a4a30",
+        "back": "#2a2e20",
+        "belly": "#a09868",
+        "eyes": "#c8a020"
+      }
+    }
+  ]
+}

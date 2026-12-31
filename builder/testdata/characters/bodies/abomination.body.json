@@ -1,0 +1,120 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.58,
+  "reach": 6.2,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.95,
+      1
+    ],
+    "limbs": [
+      0.85,
+      1
+    ],
+    "shoulders": [
+      0.9,
+      1
+    ],
+    "waist": [
+      0.95,
+      1
+    ],
+    "hips": [
+      0.8,
+      1
+    ],
+    "arms": [
+      0.6,
+      0.75
+    ],
+    "legs": [
+      0.2,
+      0.3
+    ],
+    "head": [
+      -0.41866666666666674,
+      -0.3346666666666669
+    ],
+    "jaw": [
+      0.6,
+      0.9
+    ],
+    "flesh": "stitched",
+    "lowerArms": "pair",
+    "hair": "bald",
+    "expression": [
+      "grin",
+      "frown"
+    ],
+    "colors": {
+      "primary": [
+        "#5a5048",
+        "#4a4a4a"
+      ],
+      "secondary": [
+        "#4a4038",
+        "#3a3a3a"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "axe",
+        "weaponStyle": "crude",
+        "offhand": "axe",
+        "offhandStyle": "crude",
+        "weight": 2
+      },
+      {
+        "weapon": "maul",
+        "weaponStyle": "crude"
+      },
+      {
+        "weight": 1
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "abomination 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a8b098",
+        "eyes": "#e0e0a0"
+      }
+    },
+    {
+      "name": "abomination 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#9a9aa8",
+        "eyes": "#c0d040"
+      }
+    },
+    {
+      "name": "abomination 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#b0a890",
+        "eyes": "#e0e0a0"
+      }
+    },
+    {
+      "name": "abomination 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a9a8a",
+        "eyes": "#c0d040"
+      }
+    }
+  ]
+}

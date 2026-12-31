@@ -1,0 +1,112 @@
+{
+  "skeleton": "humanoid",
+  "scale": 0.48,
+  "reach": 2.2,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.2,
+      0.35
+    ],
+    "limbs": [
+      0.15,
+      0.3
+    ],
+    "head": [
+      0.04333333333333317,
+      0.1693333333333334
+    ],
+    "ears": "long",
+    "horns": "small",
+    "wings": "bat",
+    "tail": "thin",
+    "hair": "bald",
+    "expression": [
+      "grin",
+      "smirk"
+    ],
+    "colors": {
+      "primary": [
+        "#3a2a2a"
+      ],
+      "secondary": [
+        "#2a2020"
+      ]
+    },
+    "loadouts": [
+      {
+        "weight": 2
+      },
+      {
+        "weapon": "wand",
+        "weaponStyle": "fine"
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes",
+        "horn": "horn"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "imp 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#b03a2a",
+        "eyes": "#f0d040",
+        "horn": "#2a2020"
+      }
+    },
+    {
+      "name": "imp 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a04a3a",
+        "eyes": "#f08020",
+        "horn": "#4a3a30"
+      }
+    },
+    {
+      "name": "imp 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a3a6a",
+        "eyes": "#f0d040",
+        "horn": "#2a2020"
+      }
+    },
+    {
+      "name": "imp 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#c05a2a",
+        "eyes": "#f08020",
+        "horn": "#2a2020"
+      }
+    },
+    {
+      "name": "imp 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a2a2a",
+        "eyes": "#f0d040",
+        "horn": "#4a3a30"
+      }
+    },
+    {
+      "name": "imp 6",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a3a5a",
+        "eyes": "#f08020",
+        "horn": "#2a2020"
+      }
+    }
+  ]
+}

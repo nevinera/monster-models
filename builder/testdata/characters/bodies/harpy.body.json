@@ -1,0 +1,121 @@
+{
+  "skeleton": "humanoid",
+  "scale": 0.88,
+  "reach": 4,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.15,
+      0.3
+    ],
+    "limbs": [
+      0.15,
+      0.3
+    ],
+    "bust": [
+      0.2,
+      0.4
+    ],
+    "ears": "pointed",
+    "wings": "feather",
+    "hair": [
+      "long",
+      "dreadlocks",
+      "bun"
+    ],
+    "expression": [
+      "grin",
+      "smirk"
+    ],
+    "colors": {
+      "primary": [
+        "#5a4a3a",
+        "#6a5a4a"
+      ],
+      "secondary": [
+        "#3a3430"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "fist",
+        "weaponStyle": "crude",
+        "offhand": "fist",
+        "offhandStyle": "crude",
+        "weight": 2
+      },
+      {
+        "weapon": "dagger",
+        "weaponStyle": "crude"
+      }
+    ],
+    "eyeStyle": "glare",
+    "bodyType": "female",
+    "head": -0.16666666666666685
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "harpy 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#c8a888",
+        "hair": "#5a4a3a",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "harpy 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a88868",
+        "hair": "#3a3a4a",
+        "eyes": "#e08020"
+      }
+    },
+    {
+      "name": "harpy 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#d0b8a0",
+        "hair": "#8a6a4a",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "harpy 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#b89878",
+        "hair": "#6a2a2a",
+        "eyes": "#e08020"
+      }
+    },
+    {
+      "name": "harpy 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a07858",
+        "hair": "#2a2a2a",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "harpy 6",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#d8c0a8",
+        "hair": "#c8c0b0",
+        "eyes": "#e08020"
+      }
+    }
+  ]
+}

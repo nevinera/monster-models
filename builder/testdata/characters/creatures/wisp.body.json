@@ -1,0 +1,62 @@
+{
+  "skeleton": "slime",
+  "scale": 5,
+  "reach": 3.8,
+  "shape": {
+    "wisp": true
+  },
+  "look": {
+    "build": [
+      0.4,
+      0.8
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#0d0d0f",
+        "eyeWhites": "#f2f2eb"
+      },
+      "areas": {
+        "jelly": "jelly",
+        "eyes": "eyes",
+        "dark": "dark",
+        "eyeWhites": "eyeWhites"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "blue",
+      "pattern": "standard",
+      "colors": {
+        "jelly": "#7ad0ff",
+        "eyes": "#ffffff"
+      }
+    },
+    {
+      "name": "green",
+      "pattern": "standard",
+      "colors": {
+        "jelly": "#a0ffb0",
+        "eyes": "#f0fff0"
+      }
+    },
+    {
+      "name": "violet",
+      "pattern": "standard",
+      "colors": {
+        "jelly": "#c0a0ff",
+        "eyes": "#ffffff"
+      }
+    },
+    {
+      "name": "gold",
+      "pattern": "standard",
+      "colors": {
+        "jelly": "#ffd070",
+        "eyes": "#f0fff0"
+      }
+    }
+  ]
+}

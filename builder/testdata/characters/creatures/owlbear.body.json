@@ -1,0 +1,97 @@
+{
+  "skeleton": "ursine",
+  "scale": 1.41,
+  "reach": 3.5,
+  "shape": {
+    "H": 2.6,
+    "L": 2.5,
+    "w": 0.45,
+    "neck": [
+      0.15,
+      0.7
+    ],
+    "head": 1.6,
+    "muzzle": 0.3,
+    "pitch": 0.1,
+    "girth": [
+      1.5,
+      1.45
+    ],
+    "neckGirth": 1.8,
+    "limb": 2,
+    "hump": 0.2,
+    "ears": "pointed",
+    "tail": "stub",
+    "feet": "paw",
+    "beak": true,
+    "feathered": true
+  },
+  "look": {
+    "build": [
+      0.5,
+      0.8
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "beak": "bare",
+        "head": "back"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "brown",
+      "pattern": "standard",
+      "weight": 3,
+      "colors": {
+        "coat": "#6a5038",
+        "back": "#8a7050",
+        "belly": "#8a6849",
+        "bare": "#d8b850",
+        "eyes": "#f0c020"
+      }
+    },
+    {
+      "name": "tawny",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#7a6a50",
+        "back": "#5a4a3a",
+        "belly": "#9f8a68",
+        "bare": "#d8b850",
+        "eyes": "#f0c020"
+      }
+    },
+    {
+      "name": "snowy",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#e0dcd0",
+        "back": "#f0ece4",
+        "belly": "#d0c8b8",
+        "bare": "#d8b850",
+        "eyes": "#f0c020"
+      }
+    }
+  ]
+}

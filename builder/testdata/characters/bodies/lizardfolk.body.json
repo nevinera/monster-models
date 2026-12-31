@@ -1,0 +1,125 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.08,
+  "reach": 4.7,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.45,
+      0.65
+    ],
+    "limbs": [
+      0.45,
+      0.6
+    ],
+    "head": [
+      -0.16666666666666685,
+      -0.08266666666666656
+    ],
+    "ears": "round",
+    "muzzle": "reptile",
+    "tail": "reptile",
+    "hair": "bald",
+    "colors": {
+      "primary": [
+        "#6b5a3a",
+        "#3a5a4a"
+      ],
+      "secondary": [
+        "#4a4038"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "polearm",
+        "weaponStyle": "crude",
+        "offhand": "none",
+        "weight": 2
+      },
+      {
+        "weapon": "mace",
+        "weaponStyle": "crude",
+        "offhand": "shield",
+        "offhandStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "thrown",
+        "weaponStyle": "crude"
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "lizardfolk 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#4a7a4a",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "lizardfolk 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#3a6a5a",
+        "eyes": "#e06020"
+      }
+    },
+    {
+      "name": "lizardfolk 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#6a7a3a",
+        "eyes": "#c0e040"
+      }
+    },
+    {
+      "name": "lizardfolk 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a5a3a",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "lizardfolk 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#3a5a6a",
+        "eyes": "#e06020"
+      }
+    },
+    {
+      "name": "lizardfolk 6",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a6a3a",
+        "eyes": "#c0e040"
+      }
+    },
+    {
+      "name": "lizardfolk 7",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#4a4a5a",
+        "eyes": "#e0c040"
+      }
+    }
+  ]
+}

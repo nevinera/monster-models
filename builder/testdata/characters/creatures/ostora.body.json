@@ -1,0 +1,91 @@
+{
+  "skeleton": "strider",
+  "scale": 1.95,
+  "reach": 6,
+  "shape": {
+    "hip": 2.4,
+    "body": 1.15,
+    "fat": 0.62,
+    "neck": [
+      0.35,
+      1.7
+    ],
+    "head": 0.32,
+    "skull": 0.2,
+    "tail": 0.5,
+    "arms": 0,
+    "beak": true,
+    "feathered": true,
+    "kick": true
+  },
+  "look": {
+    "build": [
+      0.5,
+      0.8
+    ],
+    "head": [
+      0.4,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#140d0d",
+        "teeth": "#ebe6d1"
+      },
+      "areas": {
+        "hide": "hide",
+        "markings": "markings",
+        "claws": "claws",
+        "eyes": "eyes",
+        "dark": "dark",
+        "teeth": "teeth"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "dun",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "hide": "#8a7a6a",
+        "markings": "#d8c8a8",
+        "claws": "#5a4a3a",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "ash",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "hide": "#6a5a5a",
+        "markings": "#c0b0a0",
+        "claws": "#3a3a3a",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "sand",
+      "pattern": "standard",
+      "colors": {
+        "hide": "#b0986a",
+        "markings": "#e0d0b0",
+        "claws": "#5a4a3a",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "plum",
+      "pattern": "standard",
+      "colors": {
+        "hide": "#5a3a5a",
+        "markings": "#c0a0c0",
+        "claws": "#3a2a3a",
+        "eyes": "#e0c040"
+      }
+    }
+  ]
+}

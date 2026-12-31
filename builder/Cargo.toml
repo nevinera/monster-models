@@ -19,7 +19,12 @@ anyhow = "1.0.105"
 glam = { version = "0.30.10", features = ["bytemuck"] }
 serde_json = { version = "1.0.157", features = ["preserve_order"] }
 # The people's builders, which the creatures on a person's body and some beasts build on.
-character-models = { git = "file:///Users/delve-cluster/src/nev/delve/left/tmp/repos/character-models", rev = "ea3d186" }
+character-models = { git = "file:///Users/delve-cluster/src/nev/delve/left/tmp/repos/character-models", rev = "0976104" }
 # The reader the game draws the models with, which these builders write for.
-wanderdelve-models = { git = "file:///Users/delve-cluster/src/nev/delve/left", rev = "3a61e85f" }
+wanderdelve-models = { git = "file:///Users/delve-cluster/src/nev/delve/left", rev = "1565e632" }
 
+
+[dev-dependencies]
+# The glTF crate, to check the files read as glTF anywhere does.
+gltf = { version = "1.4.1", default-features = false, features = ["utils", "names", "extras"] }
+tempfile = "3.27.0"

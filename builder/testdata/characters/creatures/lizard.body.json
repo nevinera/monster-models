@@ -1,0 +1,148 @@
+{
+  "skeleton": "lizard",
+  "scale": 1.28,
+  "reach": 2.2,
+  "shape": {
+    "H": 0.6,
+    "L": 2,
+    "w": 0.35,
+    "neck": [
+      0.2,
+      0.75
+    ],
+    "head": 1,
+    "muzzle": 0.9,
+    "pitch": 0,
+    "girth": [
+      1.15,
+      0.62
+    ],
+    "neckGirth": 1.1,
+    "limb": 1.25,
+    "ears": "none",
+    "tail": "lizard",
+    "feet": "claw"
+  },
+  "look": {
+    "build": [
+      0.4,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back"
+      }
+    },
+    "banded": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": {
+          "color": "coat",
+          "marks": [
+            {
+              "kind": "stripes",
+              "color": "stripe",
+              "width": 0.05,
+              "gap": 0.07,
+              "wave": 0.3,
+              "break": 0.15
+            }
+          ]
+        },
+        "back": {
+          "color": "back",
+          "marks": [
+            {
+              "kind": "stripes",
+              "color": "stripe",
+              "width": 0.05,
+              "gap": 0.07,
+              "wave": 0.3,
+              "break": 0.15
+            }
+          ]
+        },
+        "crown": "back",
+        "lower": "belly",
+        "limbs": {
+          "color": "coat",
+          "marks": [
+            {
+              "kind": "stripes",
+              "color": "stripe",
+              "width": 0.05,
+              "gap": 0.07,
+              "wave": 0.3,
+              "break": 0.15,
+              "across": "horizontal"
+            }
+          ]
+        },
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "green",
+      "pattern": "standard",
+      "weight": 3,
+      "colors": {
+        "coat": "#4a6a3a",
+        "back": "#2a4a2a",
+        "belly": "#c8c090",
+        "eyes": "#e0c020"
+      }
+    },
+    {
+      "name": "desert",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#8a7a50",
+        "back": "#6a5a3a",
+        "belly": "#d0c49a",
+        "eyes": "#d08020"
+      }
+    },
+    {
+      "name": "banded",
+      "pattern": "banded",
+      "colors": {
+        "coat": "#3a3430",
+        "back": "#2a2622",
+        "belly": "#c8b080",
+        "stripe": "#d0903a",
+        "eyes": "#101010"
+      }
+    }
+  ]
+}

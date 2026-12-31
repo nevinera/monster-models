@@ -1,0 +1,141 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.18,
+  "reach": 5,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.55,
+      0.75
+    ],
+    "limbs": [
+      0.5,
+      0.7
+    ],
+    "shoulders": [
+      0.7,
+      0.9
+    ],
+    "head": [
+      -0.16666666666666685,
+      -0.08266666666666656
+    ],
+    "muzzle": "reptile",
+    "horns": "swept",
+    "wings": "bat",
+    "tail": "reptile",
+    "flesh": "shell",
+    "hair": "bald",
+    "colors": {
+      "primary": [
+        "#3a2a2a",
+        "#5a4a3a"
+      ],
+      "secondary": [
+        "#3a3430"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "fine",
+        "offhand": "shield",
+        "offhandStyle": "fine",
+        "armor": {
+          "chest": {
+            "type": "plate"
+          },
+          "shoulders": {
+            "type": "plate"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "polearm",
+        "weaponStyle": "fine",
+        "armor": {
+          "chest": {
+            "type": "chain"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "greatsword",
+        "weaponStyle": "fine",
+        "armor": {
+          "shoulders": {
+            "type": "plate"
+          }
+        }
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes",
+        "horn": "horn"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "drakel 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a2a1e",
+        "eyes": "#f0c020",
+        "horn": "#d8ccb0"
+      }
+    },
+    {
+      "name": "drakel 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#2a2a30",
+        "eyes": "#e06020",
+        "horn": "#3a3430"
+      }
+    },
+    {
+      "name": "drakel 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#2a4a7a",
+        "eyes": "#f0c020",
+        "horn": "#d8ccb0"
+      }
+    },
+    {
+      "name": "drakel 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#3a6a34",
+        "eyes": "#e06020",
+        "horn": "#3a3430"
+      }
+    },
+    {
+      "name": "drakel 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#9a6a2a",
+        "eyes": "#f0c020",
+        "horn": "#d8ccb0"
+      }
+    },
+    {
+      "name": "drakel 6",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#c8c8c4",
+        "eyes": "#60a0e0",
+        "horn": "#3a3430"
+      }
+    }
+  ]
+}

@@ -356,3 +356,15 @@ pub fn roles(look: &Look, bodies: &Bodies) -> Roles {
         ("death", Some("Death")),
     ]
 }
+
+#[cfg(test)]
+#[test]
+fn slimes_are_built_and_posed_as_the_old_client_did() {
+    super::tests::check(&["slime"]);
+}
+
+#[cfg(test)]
+#[test]
+fn every_slimes_body_is_sound_in_every_coloration() {
+    super::tests::check_rebuilt(&["slime"]);
+}

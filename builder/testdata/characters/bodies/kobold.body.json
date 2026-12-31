@@ -1,0 +1,150 @@
+{
+  "skeleton": "humanoid",
+  "scale": 0.52,
+  "reach": 2.3,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.25,
+      0.45
+    ],
+    "limbs": [
+      0.2,
+      0.35
+    ],
+    "head": [
+      -0.08266666666666656,
+      0.04333333333333317
+    ],
+    "legs": [
+      0.3,
+      0.4
+    ],
+    "ears": "round",
+    "muzzle": "reptile",
+    "horns": "small",
+    "tail": "reptile",
+    "hair": "bald",
+    "colors": {
+      "primary": [
+        "#6b5a3a",
+        "#5a4a3a"
+      ],
+      "secondary": [
+        "#4a4038"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "dagger",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "polearm",
+        "weaponStyle": "crude",
+        "armor": {
+          "head": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "thrown",
+        "weaponStyle": "crude"
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes",
+        "horn": "horn"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "kobold 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#9a5a3a",
+        "eyes": "#e0c040",
+        "horn": "#d8ccb0"
+      }
+    },
+    {
+      "name": "kobold 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a6a3a",
+        "eyes": "#d06020",
+        "horn": "#b0a080"
+      }
+    },
+    {
+      "name": "kobold 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a4a3a",
+        "eyes": "#c02a1a",
+        "horn": "#8a7a60"
+      }
+    },
+    {
+      "name": "kobold 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#6a6a4a",
+        "eyes": "#e0c040",
+        "horn": "#d8ccb0"
+      }
+    },
+    {
+      "name": "kobold 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a07040",
+        "eyes": "#d06020",
+        "horn": "#d8ccb0"
+      }
+    },
+    {
+      "name": "kobold 6",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a4a5a",
+        "eyes": "#c02a1a",
+        "horn": "#b0a080"
+      }
+    },
+    {
+      "name": "kobold 7",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a3a2a",
+        "eyes": "#e0c040",
+        "horn": "#8a7a60"
+      }
+    },
+    {
+      "name": "kobold 8",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#b08a50",
+        "eyes": "#d06020",
+        "horn": "#d8ccb0"
+      }
+    }
+  ]
+}

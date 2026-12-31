@@ -3020,3 +3020,9 @@ pub fn roles(look: &Look, bodies: &Bodies) -> Roles {
     }
     roles
 }
+
+#[cfg(test)]
+#[test]
+fn every_four_legged_body_is_sound_in_every_coloration() {
+    super::tests::check_rebuilt(&["canine", "feline", "ursine", "hoofed", "lizard", "pachyderm"]);
+}

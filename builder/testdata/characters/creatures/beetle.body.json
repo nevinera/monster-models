@@ -1,0 +1,131 @@
+{
+  "skeleton": "crawler",
+  "scale": 1.66,
+  "reach": 3,
+  "shape": {
+    "kind": "beetle",
+    "y": 1,
+    "legs": [
+      [
+        45,
+        0.5
+      ],
+      [
+        0,
+        -0.1
+      ],
+      [
+        -45,
+        -0.6
+      ]
+    ],
+    "hipOut": 0.5,
+    "reach": 1.55,
+    "rise": 0.5,
+    "thick": 1.4
+  },
+  "look": {
+    "build": [
+      0.5,
+      0.8
+    ],
+    "limbs": [
+      0.5,
+      0.8
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#120f0f",
+        "wings": "#d1dbe6"
+      },
+      "areas": {
+        "carapace": "carapace",
+        "markings": "markings",
+        "claws": "claws",
+        "eyes": "eyes",
+        "dark": "dark",
+        "wings": "wings"
+      }
+    },
+    "spotted": {
+      "colors": {
+        "dark": "#120f0f",
+        "wings": "#d1dbe6"
+      },
+      "areas": {
+        "carapace": {
+          "color": "carapace",
+          "marks": [
+            {
+              "kind": "spots",
+              "color": "spot",
+              "amount": 0.25,
+              "size": 0.08
+            }
+          ]
+        },
+        "markings": {
+          "color": "markings",
+          "marks": [
+            {
+              "kind": "spots",
+              "color": "spot",
+              "amount": 0.25,
+              "size": 0.08
+            }
+          ]
+        },
+        "claws": "claws",
+        "eyes": "eyes",
+        "dark": "dark",
+        "wings": "wings"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "black",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "carapace": "#1a1a1a",
+        "markings": "#2a5a3a",
+        "claws": "#2a2420",
+        "eyes": "#c0a020"
+      }
+    },
+    {
+      "name": "scarab",
+      "pattern": "standard",
+      "colors": {
+        "carapace": "#2a6a5a",
+        "markings": "#c0a030",
+        "claws": "#2a2420",
+        "eyes": "#c0a020"
+      }
+    },
+    {
+      "name": "bronze",
+      "pattern": "standard",
+      "colors": {
+        "carapace": "#6a4a20",
+        "markings": "#c08a30",
+        "claws": "#3a3028",
+        "eyes": "#d04020"
+      }
+    },
+    {
+      "name": "ladybird",
+      "pattern": "spotted",
+      "colors": {
+        "carapace": "#c02a1a",
+        "markings": "#c02a1a",
+        "claws": "#1a1414",
+        "spot": "#101010",
+        "eyes": "#101010"
+      }
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "skeleton": "hoofed",
+  "scale": 1.3,
+  "reach": 4,
+  "shape": {
+    "H": 3.3,
+    "L": 3.2,
+    "w": 0.42,
+    "neck": [
+      0.25,
+      0.9
+    ],
+    "head": 1.35,
+    "muzzle": 1.1,
+    "pitch": 0.6,
+    "girth": [
+      1.45,
+      1.45
+    ],
+    "neckGirth": 1.2,
+    "limb": 1.1,
+    "ears": "small",
+    "tail": "tuft",
+    "feet": "hoof",
+    "horns": "cow"
+  },
+  "look": {
+    "build": [
+      0.5,
+      0.75
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212",
+        "hoof": "#2d2828",
+        "horn": "#c7b899"
+      },
+      "areas": {
+        "everything": "coat",
+        "crown": "back",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "tuft": "back",
+        "hooves": "hoof",
+        "horns": "horn",
+        "jaw": "belly",
+        "muzzle": "belly",
+        "body": {
+          "color": "coat",
+          "marks": [
+            {
+              "kind": "patches",
+              "color": "back",
+              "amount": 0.45,
+              "size": 0.25
+            }
+          ]
+        }
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "piebald",
+      "pattern": "standard",
+      "weight": 3,
+      "colors": {
+        "coat": "#e8e0d0",
+        "back": "#2a2420",
+        "belly": "#ffffff",
+        "eyes": "#1a1010"
+      }
+    },
+    {
+      "name": "brown",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#a06a3a",
+        "back": "#8a5a30",
+        "belly": "#c08a58",
+        "eyes": "#1a1010"
+      }
+    },
+    {
+      "name": "black",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#2a2422",
+        "back": "#1e1a18",
+        "belly": "#3a3432",
+        "eyes": "#1a1010"
+      }
+    },
+    {
+      "name": "red and white",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#e8e0d0",
+        "back": "#8a3a20",
+        "belly": "#ffffff",
+        "eyes": "#1a1010"
+      }
+    }
+  ]
+}

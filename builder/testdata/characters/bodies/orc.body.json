@@ -1,0 +1,197 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.1,
+  "reach": 4.8,
+  "look": {
+    "build": [
+      0.65,
+      0.9
+    ],
+    "limbs": [
+      0.6,
+      0.8
+    ],
+    "shoulders": [
+      0.7,
+      0.95
+    ],
+    "jaw": [
+      0.7,
+      1
+    ],
+    "head": [
+      -0.20866666666666678,
+      -0.08266666666666656
+    ],
+    "ears": "pointed",
+    "nose": "broad",
+    "tusks": [
+      "small",
+      "large"
+    ],
+    "hair": [
+      "mohawk",
+      "topknot",
+      "bald",
+      "braids"
+    ],
+    "expression": [
+      "frown",
+      "neutral"
+    ],
+    "colors": {
+      "primary": [
+        "#5a4a3a",
+        "#6b3a2a"
+      ],
+      "secondary": [
+        "#3a3430",
+        "#4a4038"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "axe",
+        "weaponStyle": "savage",
+        "offhand": "shield",
+        "offhandStyle": "savage",
+        "armor": {
+          "chest": {
+            "type": "plate",
+            "style": "savage"
+          },
+          "shoulders": {
+            "type": "plate",
+            "style": "savage"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "greataxe",
+        "weaponStyle": "savage",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "savage"
+          },
+          "shoulders": {
+            "type": "leather",
+            "style": "savage"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "sword",
+        "weaponStyle": "crude",
+        "offhand": "axe",
+        "offhandStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "chain",
+            "style": "tattered"
+          }
+        }
+      },
+      {
+        "weapon": "staff",
+        "weaponStyle": "savage",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "savage"
+          },
+          "head": {
+            "type": "leather",
+            "style": "savage"
+          }
+        }
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "orc 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a7a3a",
+        "hair": "#1b1310",
+        "eyes": "#c02a1a"
+      }
+    },
+    {
+      "name": "orc 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#6a7a40",
+        "hair": "#2a1c14",
+        "eyes": "#d0a020"
+      }
+    },
+    {
+      "name": "orc 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a6a50",
+        "hair": "#3a2a1a",
+        "eyes": "#e06020"
+      }
+    },
+    {
+      "name": "orc 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#4a6a3a",
+        "hair": "#6a6a6a",
+        "eyes": "#c02a1a"
+      }
+    },
+    {
+      "name": "orc 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a5a48",
+        "hair": "#1b1310",
+        "eyes": "#d0a020"
+      }
+    },
+    {
+      "name": "orc 6",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a6a5a",
+        "hair": "#1b1310",
+        "eyes": "#e06020"
+      }
+    },
+    {
+      "name": "orc 7",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a5a3a",
+        "hair": "#2a1c14",
+        "eyes": "#c02a1a"
+      }
+    },
+    {
+      "name": "orc 8",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#6a4a3a",
+        "hair": "#3a2a1a",
+        "eyes": "#d0a020"
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "skeleton": "crawler",
+  "scale": 1.48,
+  "reach": 3.4,
+  "shape": {
+    "kind": "spider",
+    "y": 1.5,
+    "legs": [
+      [
+        65,
+        0.55
+      ],
+      [
+        25,
+        0.25
+      ],
+      [
+        -15,
+        -0.05
+      ],
+      [
+        -50,
+        -0.3
+      ]
+    ],
+    "hipOut": 0.4,
+    "reach": 3.3,
+    "rise": 1.4,
+    "thick": 0.7
+  },
+  "look": {
+    "build": [
+      0.4,
+      0.8
+    ],
+    "limbs": [
+      0.3,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#120f0f",
+        "wings": "#d1dbe6"
+      },
+      "areas": {
+        "carapace": "carapace",
+        "markings": "markings",
+        "claws": "claws",
+        "eyes": "eyes",
+        "dark": "dark",
+        "wings": "wings"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "widow",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "carapace": "#1a1a1a",
+        "markings": "#a03020",
+        "claws": "#2a2a2a",
+        "eyes": "#d02020"
+      }
+    },
+    {
+      "name": "wolf",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "carapace": "#4a3a2a",
+        "markings": "#6a6a6a",
+        "claws": "#5a4a3a",
+        "eyes": "#d02020"
+      }
+    },
+    {
+      "name": "tarantula",
+      "pattern": "standard",
+      "colors": {
+        "carapace": "#2a2420",
+        "markings": "#c07030",
+        "claws": "#5a4a3a",
+        "eyes": "#d02020"
+      }
+    },
+    {
+      "name": "cave",
+      "pattern": "standard",
+      "colors": {
+        "carapace": "#b8b0a0",
+        "markings": "#8a8070",
+        "claws": "#6a6050",
+        "eyes": "#d02020"
+      }
+    }
+  ]
+}

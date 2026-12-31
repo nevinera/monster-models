@@ -1,0 +1,94 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.83,
+  "reach": 7,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.95,
+      1
+    ],
+    "limbs": [
+      0.95,
+      1
+    ],
+    "shoulders": [
+      0.95,
+      1
+    ],
+    "waist": [
+      0.8,
+      1
+    ],
+    "arms": [
+      0.8,
+      0.9
+    ],
+    "legs": [
+      0.2,
+      0.3
+    ],
+    "head": [
+      -0.41866666666666674,
+      -0.3346666666666669
+    ],
+    "jaw": [
+      0.8,
+      1
+    ],
+    "flesh": "molten",
+    "horns": [
+      "none",
+      "small"
+    ],
+    "hair": "bald",
+    "expression": "grin",
+    "colors": {
+      "primary": [
+        "#3a3430"
+      ],
+      "secondary": [
+        "#3a3430"
+      ]
+    },
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes",
+        "horn": "horn"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "cindershaug 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#3a3430",
+        "eyes": "#a0ff40",
+        "horn": "#2a2a2a"
+      }
+    },
+    {
+      "name": "cindershaug 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#4a3a30",
+        "eyes": "#fff0a0",
+        "horn": "#2a2a2a"
+      }
+    },
+    {
+      "name": "cindershaug 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#2a2a2a",
+        "eyes": "#a0ff40",
+        "horn": "#2a2a2a"
+      }
+    }
+  ]
+}

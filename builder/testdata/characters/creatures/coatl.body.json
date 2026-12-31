@@ -1,0 +1,69 @@
+{
+  "skeleton": "serpent",
+  "scale": 1.7,
+  "reach": 4.1,
+  "shape": {
+    "r": 0.5,
+    "segment": 1.6,
+    "rise": 2.4,
+    "head": 1.1,
+    "markings": "diamonds",
+    "wings": true,
+    "crest": true
+  },
+  "look": {
+    "build": [
+      0.3,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#141212",
+        "teeth": "#ebe0c2"
+      },
+      "areas": {
+        "scales": "scales",
+        "belly": "belly",
+        "markings": "markings",
+        "eyes": "eyes",
+        "dark": "dark",
+        "teeth": "teeth"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "jade",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "scales": "#2a8a5a",
+        "belly": "#e0c040",
+        "markings": "#c03030",
+        "eyes": "#e0c020"
+      }
+    },
+    {
+      "name": "sky",
+      "pattern": "standard",
+      "colors": {
+        "scales": "#3a7a8a",
+        "belly": "#e0a040",
+        "markings": "#3050c0",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "sun",
+      "pattern": "standard",
+      "colors": {
+        "scales": "#d0a030",
+        "belly": "#e04020",
+        "markings": "#3060c0",
+        "eyes": "#101010"
+      }
+    }
+  ]
+}

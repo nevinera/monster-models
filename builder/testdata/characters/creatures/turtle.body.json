@@ -1,0 +1,85 @@
+{
+  "skeleton": "lizard",
+  "scale": 1.31,
+  "reach": 1.7,
+  "shape": {
+    "H": 0.75,
+    "L": 1.8,
+    "w": 0.55,
+    "neck": [
+      0.15,
+      0.85
+    ],
+    "head": 0.95,
+    "muzzle": 0.5,
+    "pitch": 0,
+    "girth": [
+      1.35,
+      0.8
+    ],
+    "neckGirth": 0.9,
+    "limb": 1.7,
+    "reach": 0.4,
+    "ears": "none",
+    "tail": "stub",
+    "feet": "claw",
+    "shell": true
+  },
+  "look": {
+    "build": [
+      0.4,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "shell": "back",
+        "plastron": {
+          "color": "belly",
+          "tone": 0.9
+        }
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "pond",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#6a7a4a",
+        "back": "#4a5a2a",
+        "belly": "#c8c090",
+        "eyes": "#1a1010"
+      }
+    },
+    {
+      "name": "snapping",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#5a5a48",
+        "back": "#3a3a30",
+        "belly": "#a8a080",
+        "eyes": "#c8a020"
+      }
+    }
+  ]
+}

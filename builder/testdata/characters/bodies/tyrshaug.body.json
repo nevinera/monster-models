@@ -1,0 +1,147 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.07,
+  "reach": 4.7,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.4,
+      0.6
+    ],
+    "limbs": [
+      0.4,
+      0.55
+    ],
+    "shoulders": [
+      0.55,
+      0.75
+    ],
+    "lower": "hocked",
+    "ears": "pointed",
+    "horns": "ram",
+    "tail": "thin",
+    "hair": [
+      "short",
+      "long",
+      "mohawk"
+    ],
+    "beard": [
+      "goatee",
+      "goatee",
+      "none"
+    ],
+    "expression": [
+      "grin",
+      "smirk"
+    ],
+    "colors": {
+      "primary": [
+        "#5a2a3a",
+        "#3a2a2a"
+      ],
+      "secondary": [
+        "#3a2a20",
+        "#4a3020",
+        "#2a2020"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "dagger",
+        "weaponStyle": "savage",
+        "offhand": "dagger",
+        "offhandStyle": "savage",
+        "weight": 2
+      },
+      {
+        "weapon": "staff",
+        "weaponStyle": "savage",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "savage"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "weapon": "bow",
+        "weaponStyle": "savage"
+      }
+    ],
+    "eyeStyle": "glare",
+    "head": -0.16666666666666685
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes",
+        "horn": "horn"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "tyrshaug 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a05a4a",
+        "hair": "#2a1c14",
+        "eyes": "#e0c040",
+        "horn": "#3a3028"
+      }
+    },
+    {
+      "name": "tyrshaug 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a4a6a",
+        "hair": "#1b1310",
+        "eyes": "#d03020",
+        "horn": "#5a4a3a"
+      }
+    },
+    {
+      "name": "tyrshaug 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#b07a5a",
+        "hair": "#5a2a2a",
+        "eyes": "#e0c040",
+        "horn": "#3a3028"
+      }
+    },
+    {
+      "name": "tyrshaug 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#6a3a3a",
+        "hair": "#2a1c14",
+        "eyes": "#d03020",
+        "horn": "#5a4a3a"
+      }
+    },
+    {
+      "name": "tyrshaug 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a5a3a",
+        "hair": "#1b1310",
+        "eyes": "#e0c040",
+        "horn": "#3a3028"
+      }
+    },
+    {
+      "name": "tyrshaug 6",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a4a5a",
+        "hair": "#5a2a2a",
+        "eyes": "#d03020",
+        "horn": "#5a4a3a"
+      }
+    }
+  ]
+}

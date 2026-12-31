@@ -1,0 +1,69 @@
+{
+  "skeleton": "serpent",
+  "scale": 1.1,
+  "reach": 1.3,
+  "shape": {
+    "r": 0.45,
+    "segment": 0.85,
+    "rise": 0.8,
+    "head": 1,
+    "markings": "bands",
+    "legs": true,
+    "fangs": true
+  },
+  "look": {
+    "build": [
+      0.4,
+      0.7
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#141212",
+        "teeth": "#ebe0c2"
+      },
+      "areas": {
+        "scales": "scales",
+        "belly": "belly",
+        "markings": "markings",
+        "eyes": "eyes",
+        "dark": "dark",
+        "teeth": "teeth"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "giant red",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "scales": "#7a3a1a",
+        "belly": "#c08040",
+        "markings": "#2a1a10",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "tiger",
+      "pattern": "standard",
+      "colors": {
+        "scales": "#5a2a1a",
+        "belly": "#b07030",
+        "markings": "#e0a040",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "black",
+      "pattern": "standard",
+      "colors": {
+        "scales": "#2a2420",
+        "belly": "#c08040",
+        "markings": "#c03020",
+        "eyes": "#101010"
+      }
+    }
+  ]
+}

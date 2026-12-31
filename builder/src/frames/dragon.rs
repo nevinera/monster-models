@@ -587,3 +587,9 @@ pub fn roles(look: &Look, bodies: &Bodies) -> Roles {
         ("death", Some("Death")),
     ]
 }
+
+#[cfg(test)]
+#[test]
+fn every_dragons_body_is_sound_in_every_coloration() {
+    super::tests::check_rebuilt(&["dragon"]);
+}

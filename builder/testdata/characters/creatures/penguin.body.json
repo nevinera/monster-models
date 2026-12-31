@@ -1,0 +1,56 @@
+{
+  "skeleton": "bird",
+  "scale": 1.26,
+  "reach": 3,
+  "shape": {
+    "tilt": 1.45,
+    "hip": 0.3,
+    "body": 1.9,
+    "fat": 0.6,
+    "neck": 0.15,
+    "span": 1,
+    "chord": 0.35,
+    "fingers": 0,
+    "beak": "straight",
+    "flipper": true,
+    "flightless": true
+  },
+  "look": {
+    "build": [
+      0.5,
+      0.9
+    ],
+    "head": [
+      0.4,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#0f0d0d",
+        "comb": "#c71f1a"
+      },
+      "areas": {
+        "plumage": "plumage",
+        "belly": "belly",
+        "beak": "beak",
+        "eyes": "eyes",
+        "dark": "dark",
+        "comb": "comb"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "emperor",
+      "pattern": "standard",
+      "colors": {
+        "plumage": "#1a1c22",
+        "belly": "#f0f0ec",
+        "beak": "#e08a20",
+        "eyes": "#101010"
+      }
+    }
+  ]
+}

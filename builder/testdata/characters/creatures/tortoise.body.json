@@ -1,0 +1,85 @@
+{
+  "skeleton": "lizard",
+  "scale": 1.81,
+  "reach": 2.9,
+  "shape": {
+    "H": 1.1,
+    "L": 2.2,
+    "w": 0.65,
+    "neck": [
+      0.25,
+      0.9
+    ],
+    "head": 1.05,
+    "muzzle": 0.45,
+    "pitch": 0.05,
+    "girth": [
+      1.45,
+      1
+    ],
+    "neckGirth": 1,
+    "limb": 2.3,
+    "reach": 0.35,
+    "ears": "none",
+    "tail": "stub",
+    "feet": "claw",
+    "shell": "high"
+  },
+  "look": {
+    "build": [
+      0.5,
+      0.7
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "shell": "back",
+        "plastron": {
+          "color": "belly",
+          "tone": 0.9
+        }
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "desert",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#8a7a5a",
+        "back": "#6a5030",
+        "belly": "#c0a878",
+        "eyes": "#1a1010"
+      }
+    },
+    {
+      "name": "forest",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#5a5a40",
+        "back": "#3a3a28",
+        "belly": "#a89870",
+        "eyes": "#1a1010"
+      }
+    }
+  ]
+}

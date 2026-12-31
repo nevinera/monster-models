@@ -1,0 +1,140 @@
+{
+  "skeleton": "humanoid",
+  "scale": 1.5,
+  "reach": 6,
+  "look": {
+    "unarmed": "claw",
+    "build": [
+      0.8,
+      1
+    ],
+    "limbs": [
+      0.75,
+      0.95
+    ],
+    "shoulders": [
+      0.9,
+      1
+    ],
+    "waist": [
+      0.6,
+      0.75
+    ],
+    "head": [
+      -0.12466666666666693,
+      -0.04066666666666663
+    ],
+    "ears": "round",
+    "muzzle": "bovine",
+    "horns": "bull",
+    "tail": "tuft",
+    "hair": [
+      "short"
+    ],
+    "colors": {
+      "primary": [
+        "#5a4a3a"
+      ],
+      "secondary": [
+        "#4a4038",
+        "#5a3a2a"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "greataxe",
+        "weaponStyle": "savage",
+        "armor": {
+          "shoulders": {
+            "type": "plate",
+            "style": "savage"
+          }
+        },
+        "weight": 3
+      },
+      {
+        "weapon": "maul",
+        "weaponStyle": "savage",
+        "armor": {
+          "legs": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes",
+        "horn": "horn"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "tauric 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a3a2a",
+        "hair": "#2a1c14",
+        "eyes": "#c02a1a",
+        "horn": "#d8ccb0"
+      }
+    },
+    {
+      "name": "tauric 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#3a2a22",
+        "hair": "#1b1310",
+        "eyes": "#c02a1a",
+        "horn": "#c8b898"
+      }
+    },
+    {
+      "name": "tauric 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a5a3a",
+        "hair": "#2a1c14",
+        "eyes": "#d0a020",
+        "horn": "#8a7a60"
+      }
+    },
+    {
+      "name": "tauric 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a7a6a",
+        "hair": "#5a4a3a",
+        "eyes": "#c02a1a",
+        "horn": "#d8ccb0"
+      }
+    },
+    {
+      "name": "tauric 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#2a2422",
+        "hair": "#2a1c14",
+        "eyes": "#c02a1a",
+        "horn": "#c8b898"
+      }
+    },
+    {
+      "name": "tauric 6",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#9a6a3a",
+        "hair": "#1b1310",
+        "eyes": "#d0a020",
+        "horn": "#8a7a60"
+      }
+    }
+  ]
+}

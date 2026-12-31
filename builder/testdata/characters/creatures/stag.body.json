@@ -1,0 +1,95 @@
+{
+  "skeleton": "hoofed",
+  "scale": 1.15,
+  "reach": 4.1,
+  "shape": {
+    "H": 3.3,
+    "L": 2.1,
+    "w": 0.3,
+    "neck": [
+      1.05,
+      0.75
+    ],
+    "head": 1.05,
+    "muzzle": 1.05,
+    "pitch": 0.45,
+    "girth": [
+      0.85,
+      0.9
+    ],
+    "neckGirth": 0.7,
+    "limb": 0.7,
+    "ears": "leaf",
+    "tail": "stub",
+    "feet": "hoof",
+    "antlers": true
+  },
+  "look": {
+    "build": [
+      0.4,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212",
+        "hoof": "#2d2828",
+        "antler": "#bfa680"
+      },
+      "areas": {
+        "everything": "coat",
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "hooves": "hoof",
+        "antlers": "antler"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "red",
+      "pattern": "standard",
+      "weight": 3,
+      "colors": {
+        "coat": "#8a5a34",
+        "back": "#5a3a22",
+        "belly": "#d8c4a4",
+        "eyes": "#1a1010"
+      }
+    },
+    {
+      "name": "dark",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "coat": "#6a4a30",
+        "back": "#3a2618",
+        "belly": "#a08868",
+        "eyes": "#1a1010"
+      }
+    },
+    {
+      "name": "white",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#ece8e0",
+        "back": "#d8d4cc",
+        "belly": "#f4f2ee",
+        "eyes": "#a03030",
+        "antler": "#e8e0c8"
+      }
+    }
+  ]
+}

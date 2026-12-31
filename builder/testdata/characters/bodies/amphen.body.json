@@ -1,0 +1,123 @@
+{
+  "skeleton": "humanoid",
+  "scale": 0.9,
+  "reach": 4.1,
+  "look": {
+    "build": [
+      0.4,
+      0.65
+    ],
+    "limbs": [
+      0.3,
+      0.5
+    ],
+    "legs": [
+      0.3,
+      0.4
+    ],
+    "arms": [
+      0.65,
+      0.8
+    ],
+    "head": [
+      -0.08266666666666656,
+      0.0013333333333332975
+    ],
+    "muzzle": "frog",
+    "hair": "bald",
+    "unarmed": "claw",
+    "colors": {
+      "primary": [
+        "#5a6a3a",
+        "#4a5a4a"
+      ],
+      "secondary": [
+        "#5a6a3a",
+        "#3a4a3a"
+      ]
+    },
+    "loadouts": [
+      {
+        "weapon": "polearm",
+        "weaponStyle": "crude",
+        "weight": 3
+      },
+      {
+        "weapon": "thrown",
+        "weaponStyle": "crude",
+        "weight": 2
+      },
+      {
+        "weapon": "dagger",
+        "weaponStyle": "crude",
+        "offhand": "shield",
+        "offhandStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      }
+    ],
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "eyes": "eyes"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "amphen 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a8a3a",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "amphen 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#4a7a5a",
+        "eyes": "#e06020"
+      }
+    },
+    {
+      "name": "amphen 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a8a3a",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "amphen 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#3a6a6a",
+        "eyes": "#e06020"
+      }
+    },
+    {
+      "name": "amphen 5",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#6a6a3a",
+        "eyes": "#e0c040"
+      }
+    },
+    {
+      "name": "amphen 6",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#4a5a8a",
+        "eyes": "#e06020"
+      }
+    }
+  ]
+}

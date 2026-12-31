@@ -1,0 +1,96 @@
+{
+  "skeleton": "humanoid",
+  "scale": 2.67,
+  "reach": 9.5,
+  "look": {
+    "build": [
+      0.7,
+      0.9
+    ],
+    "limbs": [
+      0.8,
+      1
+    ],
+    "shoulders": [
+      0.7,
+      0.9
+    ],
+    "arms": [
+      0.8,
+      0.9
+    ],
+    "legs": [
+      0.3,
+      0.4
+    ],
+    "head": [
+      -0.3346666666666669,
+      -0.25066666666666715
+    ],
+    "flesh": "bark",
+    "hair": "branches",
+    "expression": "frown",
+    "colors": {
+      "primary": [
+        "#5a4030",
+        "#4a3a2a"
+      ],
+      "secondary": [
+        "#4a3a2a"
+      ]
+    },
+    "eyeStyle": "glare"
+  },
+  "patterns": {
+    "standard": {
+      "areas": {
+        "skin": "skin",
+        "hair": "hair",
+        "eyes": "eyes",
+        "leaf": "leaf"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "treant 1",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a4030",
+        "hair": "#4a3a2a",
+        "eyes": "#c0e060",
+        "leaf": "#4a7a3a"
+      }
+    },
+    {
+      "name": "treant 2",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#6a5038",
+        "hair": "#5a4030",
+        "eyes": "#e0c040",
+        "leaf": "#5a8a3a"
+      }
+    },
+    {
+      "name": "treant 3",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#4a3a2a",
+        "hair": "#4a3a2a",
+        "eyes": "#c0e060",
+        "leaf": "#8a6a2a"
+      }
+    },
+    {
+      "name": "treant 4",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a4030",
+        "hair": "#5a4030",
+        "eyes": "#e0c040",
+        "leaf": "#3a6a3a"
+      }
+    }
+  ]
+}
