@@ -64,12 +64,12 @@ pub mod slime;
 pub mod strider;
 
 /// The areas faces are tagged with, the frame's own; KEEP keeps the color it was built in.
-const AREAS: [&str; 55] = [
+const AREAS: [&str; 56] = [
     "keep", "coat", "back", "belly", "face", "crown", "muzzle", "jaw", "nose", "ears", "legs", "shins",
     "paws", "hooves", "tail", "tailTip", "tuft", "horns", "antlers", "tusks", "mane", "spines", "trunk",
     "eyes", "pupils", "body", "shell", "plastron", "beak", "beard", "cap", "gills", "disc", "rim", "plumage",
     "dark", "comb", "ruff", "carapace", "markings", "claws", "wings", "abdomen", "banded", "elytra", "head",
-    "teeth", "hood", "fin", "fins", "skin", "wingbone", "sclera", "arms", "threads",
+    "teeth", "hood", "fin", "fins", "skin", "wingbone", "sclera", "arms", "threads", "hindwing",
 ];
 fn area(name: &str) -> u16 {
     AREAS.iter().position(|a| *a == name).expect("an area") as u16

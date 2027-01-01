@@ -533,6 +533,7 @@ pub fn mesh(sp: &CrawlerShape, painter: &Painter, bones: &[Bone]) -> BodyMesh {
                 }
             }
         }
+        "moth" => moth(&mut b, y, bd, body_k, eye_k, &at, &ix),
         "beetle" => {
             blob(
                 &mut b,
@@ -718,6 +719,167 @@ pub fn mesh(sp: &CrawlerShape, painter: &Painter, bones: &[Bone]) -> BodyMesh {
     let s = f64::from(sp.height / top.max(0.01));
     let coats = paint(&b, (y + 0.42, bd));
     finish(b, bones, s, painter, None, &coats)
+}
+
+/// A triangle seen from both sides, each side a hair out from the other so it's the one drawn.
+fn sheet(b: &mut Build, [p0, p1, p2]: [Vec3; 3], bone: u16) {
+    let out = (p1 - p0).cross(p2 - p0).normalize_or_zero() * 0.006;
+    b.tri([p0 + out, p1 + out, p2 + out], [0.5; 3], [one(bone); 3]);
+    b.tri([p0 - out, p2 - out, p1 - out], [0.5; 3], [one(bone); 3]);
+}
+
+/// A flat wing, seen from both sides: a fan of triangles from `middle` round its `edge`.
+fn wing(b: &mut Build, middle: Vec3, edge: &[Vec3], bone: u16, part: &str) {
+    b.part = area(part);
+    for k in 0..edge.len() {
+        sheet(b, [middle, edge[k], edge[(k + 1) % edge.len()]], bone);
+    }
+}
+
+/// A moth: a small furred head with great dark eyes and feathered feelers, a plump furred
+/// thorax with a ruff at its collar, a soft abdomen in rings tapering behind, and on each side
+/// a broad three-cornered forewing over a rounded hindwing, both on the wing's bone.
+#[allow(clippy::too_many_arguments)]
+fn moth(
+    b: &mut Build,
+    y: f32,
+    bd: f32,
+    body_k: f32,
+    eye_k: f32,
+    at: &dyn Fn(&str) -> Vec3,
+    ix: &dyn Fn(&str) -> u16,
+) {
+    let (pelvis, head, abdomen) = (ix("pelvis"), ix("head"), ix("abdomen"));
+    let fwd = Vec3::Z;
+    blob(
+        b,
+        Vec3::new(0.0, y + 0.05, 0.12),
+        fwd,
+        1.0,
+        0.42 * bd,
+        0.44 * bd,
+        0.5,
+        move |_| one(pelvis),
+        "ruff",
+    );
+    // Tufts of fur all round the thorax, thickest in a ruff round its collar.
+    b.part = area("ruff");
+    for (z, n, out) in [(0.48f32, 9, 0.16f32), (0.12, 7, 0.1), (-0.22, 7, 0.08)] {
+        for k in 0..n {
+            let a = PI * (0.15 + 1.7 * k as f32 / (n - 1) as f32) - PI * 0.5;
+            let dir = Vec3::new(a.sin(), a.cos(), 0.0);
+            let base = Vec3::new(0.0, y + 0.05, z) + dir * (0.33 * bd);
+            cone(
+                b,
+                base,
+                base + dir * out + Vec3::new(0.0, 0.0, -0.08),
+                0.16 * bd,
+                pelvis,
+            );
+        }
+    }
+    blob(
+        b,
+        Vec3::new(0.0, y + 0.02, 0.8),
+        fwd,
+        0.5,
+        0.27 * body_k,
+        0.27 * body_k,
+        0.5,
+        move |_| one(head),
+        "ruff",
+    );
+    // The abdomen, soft rings tapering to its tip, drooping a little.
+    for (k, [z, r]) in [
+        [-0.4f32, 0.34],
+        [-0.7, 0.33],
+        [-1.0, 0.3],
+        [-1.28, 0.25],
+        [-1.52, 0.19],
+        [-1.72, 0.12],
+    ]
+    .into_iter()
+    .enumerate()
+    {
+        b.part = area(if k % 2 == 0 { "carapace" } else { "markings" });
+        b.egg(
+            Vec3::new(0.0, y - 0.04 * k as f32, z),
+            Vec3::new(r * bd, r * bd * 0.95, 0.24),
+            Vec3::X,
+            Vec3::Y,
+            0.0,
+            [0.5; 3],
+            abdomen,
+            10,
+        );
+    }
+    for side in ["l", "r"] {
+        let s3 = if side == "l" { 1.0f32 } else { -1.0 };
+        bead(
+            b,
+            Vec3::new(s3 * 0.26, y + 0.05, 0.9),
+            0.16 * eye_k,
+            Vec3::new(s3, 0.2, 0.6),
+            head,
+        );
+        // Feathered feelers, a fine shaft with barbs either side growing then shrinking along it.
+        let shaft = [
+            Vec3::new(s3 * 0.1, y + 0.28, 0.95),
+            Vec3::new(s3 * 0.3, y + 0.75, 1.15),
+            Vec3::new(s3 * 0.58, y + 1.12, 1.05),
+            Vec3::new(s3 * 0.85, y + 1.3, 0.78),
+        ];
+        b.part = area("claws");
+        chain(b, &shaft, 0.035, 0.015, head);
+        let along = |f: f32| {
+            let g = f * 3.0;
+            let i = (g.floor() as usize).min(2);
+            shaft[i].lerp(shaft[i + 1], g - i as f32)
+        };
+        let n = 10;
+        for k in 1..n {
+            let f = k as f32 / n as f32;
+            let (p, q) = (along(f), along(f + 1.0 / n as f32));
+            let d = (q - p).normalize();
+            let flat = d.cross(Vec3::Y).normalize_or(Vec3::X);
+            let long = 0.24 * (PI * f).sin().powf(0.6);
+            for s in [-1.0f32, 1.0] {
+                let tip = p + (flat * s + d * 0.6).normalize() * long;
+                sheet(b, [p, q, tip], head);
+            }
+        }
+        // The wings, held a little raised: a broad forewing over a rounded hindwing.
+        let kw = ix(&format!("wing_{side}"));
+        let root = at(&format!("wing_{side}"));
+        let p = |x: f32, z: f32| root + Vec3::new(s3 * x, 0.15 * x, z);
+        let fore = [
+            p(0.0, 0.2),
+            p(0.9, 0.45),
+            p(1.8, 0.5),
+            p(2.45, 0.38),
+            p(2.4, -0.1),
+            p(2.1, -0.6),
+            p(1.7, -1.0),
+            p(0.9, -0.85),
+            p(0.05, -0.3),
+        ];
+        wing(b, p(1.2, -0.15), &fore, kw, "wings");
+        let down = Vec3::new(0.0, -0.04, 0.0);
+        let hind: Vec<Vec3> = [
+            (0.05, -0.2),
+            (0.9, -0.45),
+            (1.5, -0.7),
+            (1.75, -1.1),
+            (1.6, -1.5),
+            (1.15, -1.75),
+            (0.6, -1.65),
+            (0.25, -1.3),
+            (0.05, -0.7),
+        ]
+        .map(|(x, z)| p(x, z) + down)
+        .to_vec();
+        wing(b, p(0.85, -0.95) + down, &hind, kw, "hindwing");
+    }
 }
 
 fn paint(b: &Build, spider: (f32, f32)) -> Vec<Option<Coat>> {

@@ -1,0 +1,136 @@
+{
+  "skeleton": "crawler",
+  "scale": 0.35,
+  "reach": 1.6,
+  "shape": {
+    "kind": "moth",
+    "y": 4.6,
+    "legs": [
+      [35, 0.3],
+      [0, 0.12],
+      [-35, -0.06]
+    ],
+    "hipOut": 0.22,
+    "reach": 0.7,
+    "rise": -0.12,
+    "thick": 0.32,
+    "hover": true
+  },
+  "look": {
+    "build": [0.4, 0.7],
+    "limbs": [0.4, 0.6]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#120f0f"
+      },
+      "areas": {
+        "carapace": "carapace",
+        "markings": "markings",
+        "ruff": "ruff",
+        "claws": "claws",
+        "eyes": "eyes",
+        "dark": "dark",
+        "wings": "wings",
+        "hindwing": "hindwings"
+      }
+    },
+    "mottled": {
+      "colors": {
+        "dark": "#120f0f"
+      },
+      "areas": {
+        "carapace": "carapace",
+        "markings": "markings",
+        "ruff": "ruff",
+        "claws": "claws",
+        "eyes": "eyes",
+        "dark": "dark",
+        "wings": {
+          "color": "wings",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "mottle",
+              "amount": 0.45,
+              "size": 0.12
+            }
+          ]
+        },
+        "hindwing": "hindwings"
+      }
+    },
+    "eyed": {
+      "colors": {
+        "dark": "#120f0f"
+      },
+      "areas": {
+        "carapace": "carapace",
+        "markings": "markings",
+        "ruff": "ruff",
+        "claws": "claws",
+        "eyes": "eyes",
+        "dark": "dark",
+        "wings": "wings",
+        "hindwing": {
+          "color": "hindwings",
+          "marks": [
+            {
+              "kind": "spots",
+              "style": "rosette",
+              "color": "spot",
+              "amount": 0.45,
+              "size": 0.7
+            }
+          ]
+        }
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "bud moth",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "carapace": "#c4c89c",
+        "markings": "#a8b080",
+        "ruff": "#dcdcb8",
+        "claws": "#8a8660",
+        "eyes": "#1a1812",
+        "wings": "#cdd6a4",
+        "hindwings": "#e6e2c4"
+      }
+    },
+    {
+      "name": "dun",
+      "pattern": "mottled",
+      "colors": {
+        "carapace": "#7a6a58",
+        "markings": "#5e5244",
+        "ruff": "#8e7e6a",
+        "claws": "#4a4036",
+        "eyes": "#141010",
+        "wings": "#8c8070",
+        "mottle": "#5a4e42",
+        "hindwings": "#a29684"
+      }
+    },
+    {
+      "name": "dusky",
+      "pattern": "eyed",
+      "colors": {
+        "carapace": "#4a3e3a",
+        "markings": "#2a2220",
+        "ruff": "#5e5048",
+        "claws": "#2a2220",
+        "eyes": "#0e0c0c",
+        "wings": "#6a5850",
+        "hindwings": "#b07850",
+        "spot": "#141010"
+      }
+    }
+  ]
+}

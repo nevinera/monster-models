@@ -5,7 +5,8 @@
 //! back that opens in halves. A crab has two great pincers before a wide flat shell, its eyes on
 //! stalks; an ant (and a hivari, its great spined kin) a head, a narrow waist and a swollen
 //! abdomen, with jaws and feelers; a wasp an ant's body with wings, hovering with its legs
-//! hanging, a sting at its tail.
+//! hanging, a sting at its tail. A moth hovers too, on four great wings beating slowly, its
+//! thorax furred, its abdomen soft and its feelers feathered.
 //!
 //! A look gives its height (to the top of its knees or tail), build (thicker or thinner), limbs
 //! (its legs' thickness) and its coloration. Shapes are in the species' own feet, scaled so the
@@ -29,6 +30,14 @@ use super::{Joint, Pose, Posed, Roles, Shape, TAU, ease, hump, joint, mirrored, 
 const AREA_GROUPS: &[(&str, &[&str])] = &[(
     "everything",
     &["carapace", "markings", "claws", "eyes", "dark", "wings"],
+)];
+
+/// A moth's areas: a crawler's, with its fur and its hindwings.
+const MOTH_AREA_GROUPS: &[(&str, &[&str])] = &[(
+    "everything",
+    &[
+        "carapace", "markings", "claws", "eyes", "dark", "wings", "ruff", "hindwing",
+    ],
 )];
 
 const RAD: f64 = PI / 180.0;
@@ -122,7 +131,7 @@ fn joints(sp: &Sp) -> Vec<Joint> {
     let y = sp.y;
     let head_z = if sp.is("scorpion") {
         1.0
-    } else if sp.is("ant") {
+    } else if sp.is("ant") || sp.is("moth") {
         0.7
     } else {
         0.8
@@ -153,7 +162,9 @@ fn joints(sp: &Sp) -> Vec<Joint> {
     if sp.is("ant") {
         out.push(joint("jaw_l", Some("head"), [0.16, y - 0.05, 1.2]));
     }
-    if sp.hover {
+    if sp.is("moth") {
+        out.push(joint("wing_l", Some("pelvis"), [0.2, y + 0.28, 0.3]));
+    } else if sp.hover {
         out.push(joint("wing_l", Some("pelvis"), [0.12, y + 0.3, 0.2]));
     }
     if sp.is("scorpion") || sp.is("crab") {
@@ -212,7 +223,12 @@ pub fn mesh(look: &Look, bodies: &Bodies) -> Option<BodyMesh> {
         profile: sp.profile.map(|v| v as f32),
         palps: sp.palps,
     };
-    let painter = Painter::for_frame(look, bodies, AREA_GROUPS, 1.0);
+    let groups = if sp.is("moth") {
+        MOTH_AREA_GROUPS
+    } else {
+        AREA_GROUPS
+    };
+    let painter = Painter::for_frame(look, bodies, groups, 1.0);
     Some(crate::frames::beast::crawler::mesh(&shape, &painter, &canonical))
 }
 
@@ -522,7 +538,7 @@ fn crawler_poses(sp: &Sp) -> Vec<Posed> {
             }),
         );
     }
-    if sp.hover {
+    if sp.hover && !sp.is("moth") {
         // Flying: tipped forward, legs trailing.
         let flying = |name: &str, duration: f64, tip: f64, speed: f64| {
             posed(sp, name, duration, speed, move |sp, t| {
@@ -587,6 +603,9 @@ fn crawler_poses(sp: &Sp) -> Vec<Posed> {
             }),
         );
     }
+    if sp.is("moth") {
+        moth_poses(sp, &mut clips);
+    }
     if sp.is("scorpion") || sp.is("crab") {
         // Pincers out and snapping, the body pushed forward.
         set(
@@ -647,7 +666,126 @@ fn crawler_poses(sp: &Sp) -> Vec<Posed> {
     clips
 }
 
-/// A look's clips: a hovering crawler's wings beat through every one, but still once it's dead.
+/// A moth's own clips: it drifts and weaves rather than darting, buffets with its wings, shows
+/// them off, and spirals down when it dies.
+fn moth_poses(sp: &Sp, clips: &mut Vec<Posed>) {
+    // Hovering on the spot, wandering a little round it.
+    set(
+        clips,
+        posed(sp, "Idle_Loop", 2.4, 0.0, |sp, t| {
+            let u = t / 2.4;
+            let mut q = Pose::default();
+            all_legs(&mut q, sp, |i, _| {
+                [-0.1 + 0.05 * (TAU * u + i as f64).sin(), 0.0, 0.0]
+            });
+            q.turn("pelvis", [0.05, 0.12 * (TAU * u).sin(), 0.08 * (TAU * u).cos()])
+                .turn("abdomen", [0.06 * (TAU * u * 2.0).sin(), 0.0, 0.0])
+                .lift([
+                    0.25 * (TAU * u).sin(),
+                    0.12 * (TAU * u * 2.0).sin(),
+                    0.1 * (TAU * u).cos(),
+                ]);
+            q
+        }),
+    );
+    // Flying: tipped forward a little, weaving side to side and rising and falling as it goes.
+    let drifting = |name: &str, duration: f64, tip: f64, speed: f64, weave: f64| {
+        posed(sp, name, duration, speed, move |sp, t| {
+            let u = t / duration;
+            let mut q = Pose::default();
+            all_legs(&mut q, sp, |_, _| [-0.35, 0.0, 0.0]);
+            q.turn(
+                "pelvis",
+                [
+                    tip,
+                    0.2 * weave * (TAU * u).cos(),
+                    -0.15 * weave * (TAU * u).sin(),
+                ],
+            )
+            .turn("abdomen", [0.05 * (TAU * u * 2.0).sin(), 0.0, 0.0])
+            .lift([0.4 * weave * (TAU * u).sin(), 0.15 * (TAU * u * 2.0).sin(), 0.0]);
+            q
+        })
+    };
+    set(clips, drifting("Walk_Loop", 2.4, 0.1, 4.0, 1.0));
+    set(clips, drifting("Run_Fwd_Loop", 1.2, 0.2, 11.0, 0.6));
+    set(clips, drifting("Fly_Loop", 2.4, 0.15, 8.0, 1.0));
+    // Up and back, wings raised high, then a lunge at what's ahead, beating them down on it
+    // twice.
+    set(
+        clips,
+        posed(sp, "Buffet", 1.2, 0.0, |_, t| {
+            let u = t / 1.2;
+            let draw = hump(u, 0.0, 0.3, 0.32, 0.4);
+            let surge = hump(u, 0.32, 0.45, 0.7, 1.0);
+            let wings = 1.1 * draw - 0.55 * hump(u, 0.33, 0.42, 0.45, 0.52)
+                + 0.9 * hump(u, 0.5, 0.56, 0.58, 0.62)
+                - 0.55 * hump(u, 0.6, 0.66, 0.7, 0.8);
+            let mut q = Pose::default();
+            q.both("wing", [0.0, 0.0, wings])
+                .turn("pelvis", [-0.35 * draw + 0.3 * surge, 0.0, 0.0])
+                .turn("abdomen", [0.3 * draw - 0.2 * surge, 0.0, 0.0])
+                .lift([0.0, 0.3 * draw - 0.2 * surge, -0.3 * draw + 1.1 * surge]);
+            q
+        }),
+    );
+    // Rising, wings spread wide and trembling to show them, the abdomen curled up.
+    set(
+        clips,
+        posed(sp, "Display", 2.0, 0.0, |_, t| {
+            let u = t / 2.0;
+            let up = hump(u, 0.0, 0.25, 0.75, 1.0);
+            let mut q = Pose::default();
+            q.both(
+                "wing",
+                [
+                    0.0,
+                    0.0,
+                    (-0.15 + 0.12 * (TAU * u * 16.0).sin()) * up + 0.7 * (1.0 - up),
+                ],
+            )
+            .turn("pelvis", [-0.3 * up, 0.0, 0.0])
+            .turn("abdomen", [0.35 * up, 0.0, 0.0])
+            .lift([0.0, 0.5 * up, 0.0]);
+            q
+        }),
+    );
+    // Fluttering down in a spiral, landing flat with its wings spread and its legs curled.
+    set(
+        clips,
+        posed(sp, "Death", 2.4, 0.0, |sp, t| {
+            let u = t / 2.4;
+            let fall = ease(u / 0.7);
+            let curl = ease((u - 0.6) / 0.35);
+            let turning = 3.0 * PI * fall;
+            let round = 0.5 * (1.0 - fall);
+            let mut q = Pose::default();
+            all_legs(&mut q, sp, |_, _| [-0.2, -0.6 * curl, -curl]);
+            q.turn("pelvis", [0.2 * (1.0 - fall), turning, 0.25 * fall])
+                .turn("abdomen", [-0.1 * curl, 0.0, 0.0])
+                .lift([
+                    round * turning.sin(),
+                    -(sp.y - 0.3) * fall,
+                    round * (turning.cos() - 1.0),
+                ]);
+            q
+        }),
+    );
+}
+
+/// How a hovering crawler's wings beat in a clip: beats a second, how far, and how far its
+/// body bobs with them. A moth's are slow and wide, in a whole number of beats a loop.
+fn wingbeat(sp: &Sp, clip: &Posed) -> (f64, f64, f64) {
+    if !sp.is("moth") {
+        return (9.0, 0.6, 0.0);
+    }
+    let rate = if clip.name == "Run_Fwd_Loop" { 3.3 } else { 2.5 };
+    let beats = (clip.duration * rate).round().max(1.0);
+    (beats / clip.duration, 0.75, 0.1)
+}
+
+/// A look's clips: a hovering crawler's wings beat through every one, unless the clip moves them
+/// itself, but still once it's dead.
 pub fn clips(look: &Look, bodies: &Bodies) -> Vec<Posed> {
     let Some(sp) = crawler_of(look, bodies) else {
         return Vec::new();
@@ -657,10 +795,23 @@ pub fn clips(look: &Look, bodies: &Bodies) -> Vec<Posed> {
         for clip in &mut clips {
             let pose = std::mem::replace(&mut clip.pose, Box::new(|_| Pose::default()));
             let dead = clip.name == "Death";
+            let (rate, wide, bob) = wingbeat(&sp, clip);
+            // A moth's wings are held a little raised, beating up past it more than down.
+            let held = if sp.is("moth") { 0.3 } else { 0.0 };
+            let stop = if sp.is("moth") { 1.8 } else { 0.8 };
             clip.pose = Box::new(move |t| {
                 let mut q = pose(t);
-                let beat = if dead { 0.6 * (1.0 - t / 0.8).max(0.0) } else { 0.6 };
-                q.both("wing", [0.0, 0.0, beat * (TAU * t * 9.0).sin()]);
+                if q.get("wing_l").is_some() {
+                    return q;
+                }
+                let k = if dead { (1.0 - t / stop).max(0.0) } else { 1.0 };
+                let phase = TAU * t * rate;
+                q.both("wing", [0.0, 0.0, k * (held + wide * phase.sin())]);
+                if bob > 0.0 {
+                    // Lifted by each downstroke, as the wings sweep down.
+                    let [x, y, z] = q.pelvis.unwrap_or_default();
+                    q.lift([x, y - k * bob * (phase - 0.5).sin(), z]);
+                }
                 q
             });
         }
@@ -700,6 +851,10 @@ pub fn roles(look: &Look, bodies: &Bodies) -> Roles {
     } else if sp.is("crab") {
         over("attack", Some("Pinch"));
         over("bigAttack", Some("Crush"));
+    } else if sp.is("moth") {
+        over("fly", Some("Fly_Loop"));
+        over("attack", Some("Buffet"));
+        over("battleCry", Some("Display"));
     } else if sp.hover {
         over("fly", Some("Fly_Loop"));
         over("attack", Some("Sting"));
