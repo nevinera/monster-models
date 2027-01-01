@@ -922,6 +922,17 @@
       ]
     },
     {
+      "name": "grub",
+      "family": "serpent",
+      "model": "models/serpent/grub.glb",
+      "meta": "models/serpent/grub.json",
+      "colorations": [
+        "orchard",
+        "brown",
+        "spotted"
+      ]
+    },
+    {
       "name": "harpy",
       "family": "humanoid",
       "model": "models/humanoid/harpy.glb",
@@ -1230,6 +1241,17 @@
       "meta": "models/humanoid/moss-troll.json",
       "colorations": [
         "moss"
+      ]
+    },
+    {
+      "name": "moth",
+      "family": "crawler",
+      "model": "models/crawler/moth.glb",
+      "meta": "models/crawler/moth.json",
+      "colorations": [
+        "bud moth",
+        "dun",
+        "dusky"
       ]
     },
     {
