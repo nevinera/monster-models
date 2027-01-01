@@ -3,7 +3,9 @@
 //! wedge with eyes high on its sides under a heavy brow, a jaw on its own bone and small fangs.
 //! A cobra spreads a hood, a centipede runs on banded legs with fangs curling under its head, an
 //! eel has a fin down its back, a coatl has feathered wings and a crest, and a great worm's head
-//! is a round mouth ringed with teeth.
+//! is a round mouth ringed with teeth. A grub is fat and round in rings all along, its tail
+//! blunt, with a small round head, little mandibles, three pairs of pointed legs under its front
+//! and stubby feet along its belly.
 
 use std::f32::consts::{PI, TAU};
 
@@ -28,6 +30,7 @@ pub struct SerpentShape {
     pub wings: bool,
     pub crest: bool,
     pub maw: bool,
+    pub grub: bool,
     /// The scale from the species' feet to the look's.
     pub s: f64,
 }
@@ -66,7 +69,18 @@ pub fn mesh(sp: &SerpentShape, painter: &Painter, bones: &[Bone]) -> BodyMesh {
     spine.push((at("head"), ix("head"), 4.0));
     // Its girth k joints along: full from the neck's base back past the middle, narrowing a
     // little up the neck, and tapering down the tail to a point.
+    let grub = sp.grub;
     let girth = move |k: f32| {
+        if grub {
+            // Fat all along, a little narrower toward the head, the tail blunt.
+            return r * if k >= 0.0 {
+                1.0 - 0.07 * k
+            } else if k > -10.0 {
+                1.0
+            } else {
+                1.0 - 0.6 * (-k - 10.0).powi(2)
+            };
+        }
         r * if k >= 0.0 {
             1.0 - 0.07 * k
         } else if k > -3.0 {
@@ -83,14 +97,20 @@ pub fn mesh(sp: &SerpentShape, painter: &Painter, bones: &[Bone]) -> BodyMesh {
         let (own, other) = if kz <= 0.0 { (bz, ba) } else { (ba, bz) };
         let side = if (z - a).normalize().x.abs() < 0.9 { x } else { up };
         let toward_a = kz <= 0.0;
+        // A grub's body is in rings, each swelling between the joints.
+        let (rings, pinch): (&[f32], f32) = if grub {
+            (&[0.0, 0.2, 0.5, 0.8, 1.0], 0.86)
+        } else {
+            (&[0.0, 0.5, 1.0], 1.0)
+        };
         b.tube(
             a,
             z,
             side,
             12,
-            &[0.0, 0.5, 1.0],
+            rings,
             move |f| {
-                let g = girth(ka + (kz - ka) * f);
+                let g = girth(ka + (kz - ka) * f) * (pinch + (1.0 - pinch) * (PI * f).sin());
                 (g, g * 0.92)
             },
             |_| [0.5; 3],
@@ -101,14 +121,8 @@ pub fn mesh(sp: &SerpentShape, painter: &Painter, bones: &[Bone]) -> BodyMesh {
             false,
         );
         if kz < 4.0 {
-            b.ball(
-                z,
-                Vec3::new(girth(kz), girth(kz) * 0.92, girth(kz)),
-                0.0,
-                [0.5; 3],
-                bz,
-                12,
-            );
+            let g = girth(kz) * pinch;
+            b.ball(z, Vec3::new(g, g * 0.92, g), 0.0, [0.5; 3], bz, 12);
         }
     }
 
@@ -119,7 +133,22 @@ pub fn mesh(sp: &SerpentShape, painter: &Painter, bones: &[Bone]) -> BodyMesh {
     let top = face.cross(side_v).normalize();
     let (jh, jj) = (ix("head"), ix("jaw"));
     let hp = |sx: f32, dy: f32, dz: f32| head + (side_v * sx + top * dy + face * dz) * hs;
-    if sp.maw {
+    if grub {
+        // The tail's blunt end.
+        let g = girth(-11.0);
+        b.ball(
+            at("tail_end"),
+            Vec3::new(g, g * 0.92, g),
+            0.0,
+            [0.5; 3],
+            ix("body_10"),
+            10,
+        );
+    }
+    if grub {
+        grub_head(&mut b, &hp, hs, eye_k, jh, jj);
+        grub_legs(&mut b, &at, &ix, &girth);
+    } else if sp.maw {
         // A great worm: the body flares into a round mouth, dark within, ringed with teeth.
         b.part = area("body");
         let (back, front) = (hp(0.0, 0.0, -0.4), hp(0.0, 0.0, 0.5));
@@ -512,6 +541,102 @@ pub fn mesh(sp: &SerpentShape, painter: &Painter, bones: &[Bone]) -> BodyMesh {
     mesh
 }
 
+/// A grub's head: small and round, low at the front, with small simple eyes and a pair of
+/// mandibles on the jaw.
+fn grub_head(b: &mut Build, hp: &dyn Fn(f32, f32, f32) -> Vec3, hs: f32, eye_k: f32, jh: u16, jj: u16) {
+    b.part = area("head");
+    b.egg(
+        hp(0.0, -0.02, 0.15),
+        Vec3::new(0.55 * hs, 0.5 * hs, 0.5 * hs),
+        Vec3::X,
+        Vec3::Y,
+        0.0,
+        [0.5; 3],
+        jh,
+        12,
+    );
+    for s3 in [-1.0f32, 1.0] {
+        b.part = area("eyes");
+        b.egg(
+            hp(s3 * 0.34, 0.1, 0.5),
+            Vec3::splat(0.08 * hs * eye_k),
+            Vec3::X,
+            Vec3::Y,
+            0.0,
+            [0.5; 3],
+            jh,
+            6,
+        );
+        b.part = area("dark");
+        chain(
+            b,
+            &[
+                hp(s3 * 0.16, -0.3, 0.52),
+                hp(s3 * 0.14, -0.34, 0.66),
+                hp(s3 * 0.04, -0.34, 0.72),
+            ],
+            0.08 * hs,
+            0.02 * hs,
+            jj,
+        );
+    }
+}
+
+/// A grub's legs: three pairs of small pointed ones under its front, and stubby round feet
+/// under its belly, four pairs in the middle and one at the tail.
+fn grub_legs(b: &mut Build, at: &dyn Fn(&str) -> Vec3, ix: &dyn Fn(&str) -> u16, girth: &dyn Fn(f32) -> f32) {
+    for (n, k) in [("neck_01", 1.0f32), ("neck_02", 2.0), ("neck_03", 3.0)] {
+        let (c, bone, g) = (at(n), ix(n), girth(k));
+        for s3 in [-1.0f32, 1.0] {
+            let base = c + Vec3::new(s3 * 0.45 * g, -0.6 * g, 0.0);
+            let tip = Vec3::new(
+                c.x + s3 * 0.62 * g,
+                (0.06 * g).max(c.y - 1.15 * g),
+                c.z + 0.15 * g,
+            );
+            b.part = area("dark");
+            cone(b, base, tip, 0.17 * g, bone);
+        }
+    }
+    for (n, k) in [
+        ("body_03", -3.0f32),
+        ("body_04", -4.0),
+        ("body_05", -5.0),
+        ("body_06", -6.0),
+        ("body_10", -10.0),
+    ] {
+        let (c, bone, g) = (at(n), ix(n), girth(k));
+        for s3 in [-1.0f32, 1.0] {
+            let top = c + Vec3::new(s3 * 0.42 * g, -0.6 * g, 0.0);
+            let foot = Vec3::new(top.x + s3 * 0.05 * g, 0.12 * g, top.z);
+            b.part = area("legs");
+            b.tube(
+                top,
+                foot,
+                Vec3::X,
+                8,
+                &[0.0, 1.0],
+                move |f| {
+                    let w = g * (0.26 - 0.06 * f);
+                    (w, w)
+                },
+                |_| [0.5; 3],
+                move |_| one(bone),
+                false,
+            );
+            b.part = area("dark");
+            b.ball(
+                foot,
+                Vec3::new(0.22 * g, 0.12 * g, 0.22 * g),
+                0.0,
+                [0.5; 3],
+                bone,
+                8,
+            );
+        }
+    }
+}
+
 /// Where a point would be were the body laid out straight along +z from the tail: across it,
 /// up from it and along it, so marks band round the body and follow it up the neck.
 fn laid_out(spine: &[(Vec3, u16, f32)], p: Vec3) -> Vec3 {
@@ -606,6 +731,10 @@ fn paint(b: &Build, spine: &[(Vec3, u16, f32)], sp: &SerpentShape) -> Vec<Option
                     }
                 }
             }
+            "head" if sp.grub => {
+                shade = 0.8;
+                "scales"
+            }
             "head" if n.y < -0.5 => "belly",
             "head" => "scales",
             "jaw" if n.y < -0.2 => "belly",
@@ -614,6 +743,7 @@ fn paint(b: &Build, spine: &[(Vec3, u16, f32)], sp: &SerpentShape) -> Vec<Option
             "hood" if n.z > 0.3 && mid.x.abs() < sp.r * 1.1 => "belly",
             "hood" if n.z < -0.6 => "markings",
             "hood" => "scales",
+            "legs" if sp.grub => "belly",
             "legs" => "scales",
             "fin" => "markings",
             "wings" => "belly",

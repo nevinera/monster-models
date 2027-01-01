@@ -3,7 +3,9 @@
 //! the tip of the snout. A cobra spreads a hood from its neck. A centipede runs on a pair of short
 //! legs at every joint, fangs before its head; a great worm's head is a round mouth ringed with
 //! teeth, rearing up out of the sand; an eel has a fin along its back and swims; a coatl has
-//! feathered wings and a crest, and flies.
+//! feathered wings and a crest, and flies. A grub, a caterpillar, is fat and round along its
+//! whole length and stands a little off the ground on stubby feet, a small round head low at
+//! its front; it crawls by humps running forward along its back.
 //!
 //! A look gives its height (to the top of the raised head), build (thicker or thinner), head (its
 //! head's size) and its coloration. Shapes are in the species' own feet, scaled to the look's
@@ -42,6 +44,9 @@ fn joints(sp: &Shape) -> Vec<Joint> {
         sp.n("rise", f64::NAN),
     );
     let size = sp.n("head", f64::NAN);
+    if sp.truthy("grub") {
+        return grub_joints(r, segment, rise, size);
+    }
     let head = [0.0, r + rise, 2.7];
     let mut out = vec![
         joint("root", None, [0.0, 0.0, 0.0]),
@@ -91,8 +96,39 @@ fn joints(sp: &Shape) -> Vec<Joint> {
     out
 }
 
+/// A grub's skeleton: every joint a segment apart and all at the same height, its feet under
+/// it, the neck rising a little to the head.
+fn grub_joints(r: f64, segment: f64, rise: f64, size: f64) -> Vec<Joint> {
+    let y = r * (1.0 + GRUB_FEET);
+    let head = [0.0, y + rise, 3.7 * segment];
+    let mut out = vec![
+        joint("root", None, [0.0, 0.0, 0.0]),
+        joint("pelvis", Some("root"), [0.0, y, 0.0]),
+        joint("neck_01", Some("pelvis"), [0.0, y + 0.15 * rise, segment]),
+        joint("neck_02", Some("neck_01"), [0.0, y + 0.45 * rise, 2.0 * segment]),
+        joint("neck_03", Some("neck_02"), [0.0, y + 0.8 * rise, 3.0 * segment]),
+        joint("head", Some("neck_03"), head),
+        joint("jaw", Some("head"), add(head, mul([0.0, -0.2, 0.3], size))),
+        joint("mouth", Some("head"), add(head, mul([0.0, -0.2, 0.6], size))),
+    ];
+    for (i, name) in BODY.iter().enumerate() {
+        let parent = if i > 0 { BODY[i - 1] } else { "pelvis" };
+        out.push(joint(*name, Some(parent), [0.0, y, -segment * (i as f64 + 1.0)]));
+    }
+    out.push(joint(
+        "tail_end",
+        Some("body_10"),
+        [0.0, y - 0.1 * r, -segment * 10.6],
+    ));
+    out
+}
+
+/// How far a grub's body stands off the ground on its feet, against its girth.
+const GRUB_FEET: f64 = 0.3;
+
 fn tall_of(sp: &Shape) -> f64 {
-    sp.n("r", f64::NAN) + sp.n("rise", f64::NAN) + 0.3 * sp.n("head", f64::NAN)
+    let feet = if sp.truthy("grub") { GRUB_FEET } else { 0.0 };
+    sp.n("r", f64::NAN) * (1.0 + feet) + sp.n("rise", f64::NAN) + 0.3 * sp.n("head", f64::NAN)
 }
 
 /// The mesh of a look, and the scale its clips move the pelvis by.
@@ -115,6 +151,7 @@ pub fn mesh(look: &Look, bodies: &Bodies) -> Option<BodyMesh> {
         wings: sp.truthy("wings"),
         crest: sp.truthy("crest"),
         maw: sp.truthy("maw"),
+        grub: sp.truthy("grub"),
         s,
     };
     let painter = Painter::for_frame(look, bodies, AREA_GROUPS, look.height / s);
@@ -361,11 +398,126 @@ fn with_limbs(sp: &Shape, posed: Posed) -> Posed {
     }
 }
 
+/// A grub's body in humps running forward along it, at phase `u`, `humps` to a loop, each
+/// `high` (in the species' feet) and `long` joints long: each joint lifted as its hump passes,
+/// and each bone turned to carry the body over it, the head kept level.
+fn inch(u: f64, humps: f64, high: f64, long: f64, segment: f64) -> Pose {
+    let lag = PI / long;
+    // Joint j's height: j from the pelvis back, negative up the neck to the head.
+    let h = |j: f64| high * (TAU * humps * u + lag * (j + 4.0)).sin().max(0.0).powi(2);
+    // How far the stretch from joint a to joint b turns from level: up behind the pelvis lifts
+    // what's behind it, and down ahead of it lowers what's ahead.
+    let slope = |a: f64, b: f64| (h(b) - h(a)).atan2(segment) * if b > a { 1.0 } else { -1.0 };
+    let mut q = Pose::default();
+    // The pelvis sits between the stretch behind it and the one ahead.
+    let pelvis = 0.5 * (slope(0.0, 1.0) + slope(0.0, -1.0));
+    q.turn("pelvis", [pelvis, 0.0, 0.0]);
+    let mut was = pelvis;
+    for (i, name) in BODY.iter().enumerate() {
+        let j = i as f64 + 1.0;
+        let now = slope(j, j + 1.0);
+        q.turn(name, [now - was, 0.0, 0.0]);
+        was = now;
+    }
+    let mut was = pelvis;
+    for (i, name) in ["neck_01", "neck_02", "neck_03"].iter().enumerate() {
+        let j = -(i as f64 + 1.0);
+        let now = slope(j, j - 1.0);
+        q.turn(name, [now - was, 0.0, 0.0]);
+        was = now;
+    }
+    q.turn("head", [-was, 0.0, 0.0]);
+    q.lift([0.0, h(0.0), 0.0]);
+    q
+}
+
+/// A grub's clips: crawling in humps, rearing up with its mandibles wide, a bite, a flinch, and
+/// curling up on its side as it dies.
+fn grub_poses(sp: &Shape) -> Vec<Posed> {
+    let segment = sp.n("segment", f64::NAN);
+    let r = sp.n("r", f64::NAN);
+    vec![
+        Posed::new("Idle_Loop", 4.0, 0.0, move |t| {
+            let u = t / 4.0;
+            let mut q = inch(u, 1.0, 0.04 * r, 4.0, segment);
+            neck_bend(&mut q, 0.0, 0.3 * (TAU * u).sin());
+            q.turn("head", [0.1 * (TAU * u * 2.0).sin(), -0.2 * (TAU * u).sin(), 0.0])
+                .turn("jaw", [0.15 * (TAU * u * 2.0).sin().max(0.0), 0.0, 0.0]);
+            q
+        }),
+        Posed::new("Walk_Loop", 1.6, 1.4 * segment / 1.6 * 2.0, move |t| {
+            inch(t / 1.6, 1.0, 0.45 * r, 3.5, segment)
+        }),
+        Posed::new("Run_Fwd_Loop", 0.8, 1.6 * segment / 0.8 * 2.0, move |t| {
+            inch(t / 0.8, 1.0, 0.6 * r, 3.0, segment)
+        }),
+        // The front drawn up and back, then thrown down at what's ahead, mandibles snapping.
+        Posed::new("Bite", 0.9, 0.0, move |t| {
+            let u = t / 0.9;
+            let draw = hump(u, 0.0, 0.3, 0.32, 0.42);
+            let bite = hump(u, 0.32, 0.45, 0.6, 1.0);
+            let open = hump(u, 0.1, 0.3, 0.42, 0.5);
+            let mut q = Pose::default();
+            q.turn("pelvis", [-0.25 * draw + 0.1 * bite, 0.0, 0.0])
+                .turn("body_01", [0.25 * draw - 0.1 * bite, 0.0, 0.0]);
+            neck_bend(&mut q, -0.6 * draw + 0.8 * bite, 0.0);
+            q.turn("head", [0.3 * draw - 0.2 * bite, 0.0, 0.0])
+                .turn("jaw", [0.8 * open, 0.0, 0.0])
+                .lift([0.0, 0.0, (-0.3 * draw + 0.8 * bite) * segment]);
+            q
+        }),
+        // Its front third reared up off the ground, swaying, the true legs up and mandibles wide.
+        Posed::new("Rear", 2.2, 0.0, move |t| {
+            let u = t / 2.2;
+            let up = hump(u, 0.0, 0.25, 0.75, 1.0);
+            let sway = 0.25 * (TAU * u * 2.0).sin() * up;
+            let mut q = Pose::default();
+            q.turn("pelvis", [-0.55 * up, sway * 0.4, 0.0])
+                .turn("body_01", [0.55 * up, -sway * 0.4, 0.0]);
+            neck_bend(&mut q, -0.5 * up, sway);
+            q.turn("head", [0.75 * up, -sway, 0.0])
+                .turn("jaw", [0.7 * hump(u, 0.15, 0.3, 0.7, 0.8), 0.0, 0.0]);
+            q
+        }),
+        Posed::new("Hit", 0.55, 0.0, move |t| {
+            let q0 = hump(t / 0.55, 0.0, 0.2, 0.35, 1.0);
+            let mut q = Pose::default();
+            neck_bend(&mut q, -0.35 * q0, 0.4 * q0);
+            q.turn("head", [-0.2 * q0, 0.0, 0.0])
+                .turn("body_02", [0.0, 0.15 * q0, 0.0])
+                .turn("body_04", [0.0, -0.15 * q0, 0.0])
+                .lift([0.0, 0.0, -0.3 * q0 * segment]);
+            q
+        }),
+        // Over onto its side, curling round into a ring.
+        Posed::new("Death", 2.4, 0.0, move |t| {
+            let u = t / 2.4;
+            let roll = ease(u / 0.45);
+            let curl = ease((u - 0.2) / 0.6);
+            let writhe = hump(u, 0.05, 0.2, 0.35, 0.5) * (TAU * u * 4.0).sin();
+            let mut q = Pose::default();
+            q.turn("pelvis", [0.0, 0.2 * writhe, 1.35 * roll]);
+            for name in BODY {
+                q.turn(name, [0.0, 0.38 * curl + 0.1 * writhe, 0.0]);
+            }
+            for name in ["neck_01", "neck_02", "neck_03"] {
+                q.turn(name, [0.0, -0.38 * curl, 0.0]);
+            }
+            q.turn("head", [0.3 * curl, -0.3 * curl, 0.0])
+                .lift([0.0, -GRUB_FEET * r * roll, 0.0]);
+            q
+        }),
+    ]
+}
+
 /// A look's clips.
 pub fn clips(look: &Look, bodies: &Bodies) -> Vec<Posed> {
     let Some(sp) = serpent_of(look, bodies) else {
         return Vec::new();
     };
+    if sp.truthy("grub") {
+        return grub_poses(&sp);
+    }
     serpent_poses(&sp)
         .into_iter()
         .map(|p| with_limbs(&sp, p))
@@ -377,6 +529,22 @@ pub fn roles(look: &Look, bodies: &Bodies) -> Roles {
     let Some(sp) = serpent_of(look, bodies) else {
         return Vec::new();
     };
+    if sp.truthy("grub") {
+        return vec![
+            ("idle", Some("Idle_Loop")),
+            ("walk", Some("Walk_Loop")),
+            ("run", Some("Run_Fwd_Loop")),
+            ("fly", None),
+            ("attack", Some("Bite")),
+            ("bigAttack", None),
+            ("cast", None),
+            ("shoot", None),
+            ("breath", None),
+            ("battleCry", Some("Rear")),
+            ("hit", Some("Hit")),
+            ("death", Some("Death")),
+        ];
+    }
     let (big, cry) = if sp.truthy("maw") {
         ("Burrow", "Emerge")
     } else if sp.truthy("fin") {

@@ -1,0 +1,90 @@
+{
+  "skeleton": "serpent",
+  "scale": 0.155,
+  "reach": 1,
+  "shape": {
+    "r": 0.65,
+    "segment": 0.5,
+    "rise": 0.15,
+    "head": 0.6,
+    "markings": "bands",
+    "grub": true
+  },
+  "look": {
+    "build": [0.5, 0.8]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#1a1410",
+        "teeth": "#ebe0c2"
+      },
+      "areas": {
+        "scales": "scales",
+        "belly": "belly",
+        "markings": "markings",
+        "eyes": "eyes",
+        "dark": "dark",
+        "teeth": "teeth"
+      }
+    },
+    "spotted": {
+      "colors": {
+        "dark": "#1a1410",
+        "teeth": "#ebe0c2"
+      },
+      "areas": {
+        "scales": {
+          "color": "scales",
+          "marks": [
+            {
+              "kind": "spots",
+              "color": "spot",
+              "amount": 0.35,
+              "size": 0.45
+            }
+          ]
+        },
+        "belly": "belly",
+        "markings": "markings",
+        "eyes": "eyes",
+        "dark": "dark",
+        "teeth": "teeth"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "orchard",
+      "pattern": "standard",
+      "weight": 2,
+      "colors": {
+        "scales": "#8fb858",
+        "belly": "#c4d890",
+        "markings": "#e6cc44",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "brown",
+      "pattern": "standard",
+      "colors": {
+        "scales": "#7a5c3c",
+        "belly": "#a88a64",
+        "markings": "#4e3826",
+        "eyes": "#101010"
+      }
+    },
+    {
+      "name": "spotted",
+      "pattern": "spotted",
+      "colors": {
+        "scales": "#c8c078",
+        "belly": "#d8d4a0",
+        "markings": "#a0a858",
+        "spot": "#1a1810",
+        "eyes": "#101010"
+      }
+    }
+  ]
+}
