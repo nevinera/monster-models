@@ -2062,12 +2062,12 @@
       ]
     },
     {
-      "name": "ursol",
+      "name": "ursiv",
       "family": "humanoid",
-      "model": "models/humanoid/ursol.glb",
-      "meta": "models/humanoid/ursol.json",
+      "model": "models/humanoid/ursiv.glb",
+      "meta": "models/humanoid/ursiv.json",
       "colorations": [
-        "ursol 1"
+        "ursiv 1"
       ]
     },
     {

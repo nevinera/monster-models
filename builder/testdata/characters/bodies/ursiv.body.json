@@ -85,7 +85,7 @@
   },
   "colorations": [
     {
-      "name": "ursol 1",
+      "name": "ursiv 1",
       "pattern": "standard",
       "colors": {
         "skin": "#6a4a30",
@@ -94,7 +94,7 @@
       }
     },
     {
-      "name": "ursol 2",
+      "name": "ursiv 2",
       "pattern": "standard",
       "colors": {
         "skin": "#5a3e28",
@@ -103,7 +103,7 @@
       }
     },
     {
-      "name": "ursol 3",
+      "name": "ursiv 3",
       "pattern": "standard",
       "colors": {
         "skin": "#8a6a48",
@@ -112,7 +112,7 @@
       }
     },
     {
-      "name": "ursol 4",
+      "name": "ursiv 4",
       "pattern": "standard",
       "colors": {
         "skin": "#3a2a20",
@@ -121,7 +121,7 @@
       }
     },
     {
-      "name": "ursol 5",
+      "name": "ursiv 5",
       "pattern": "standard",
       "colors": {
         "skin": "#9a8a70",
@@ -130,7 +130,7 @@
       }
     },
     {
-      "name": "ursol 6",
+      "name": "ursiv 6",
       "pattern": "standard",
       "colors": {
         "skin": "#2a2420",

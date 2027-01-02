@@ -1,7 +1,7 @@
 {
-  "name": "ursol",
+  "name": "ursiv",
   "family": "humanoid",
-  "file": "ursol.glb",
+  "file": "ursiv.glb",
   "license": "CC0-1.0",
   "credits": [
     {
@@ -11,7 +11,7 @@
   ],
   "height": 2.2860000282526016,
   "colorations": [
-    "ursol 1"
+    "ursiv 1"
   ],
   "roles": null,
   "presets": null,
